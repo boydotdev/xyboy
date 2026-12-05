@@ -1,0 +1,233 @@
+<g id="wavestack_panel">
+  <!-- Unison copies, furthest first (paths 3 and 2), parked until Unison fans them out. -->
+  <path id="wavestack_node_3" transform="matrix(1 0 0 1 640 320)" d="M-56 0 L-52.3871 0 L-48.7742 0 L-45.1613 0 L-41.5484 0 L-37.9355 0 L-34.3226 0 L-30.7097 0 L-27.0968 0 L-23.4839 0 L-19.871 0 L-16.2581 0 L-12.6452 0 L-9.0323 0 L-5.4194 0 L-1.8065 0 L1.8065 0 L5.4194 0 L9.0323 0 L12.6452 0 L16.2581 0 L19.871 0 L23.4839 0 L27.0968 0 L30.7097 0 L34.3226 0 L37.9355 0 L41.5484 0 L45.1613 0 L48.7742 0 L52.3871 0 L56 0 L56 0.3 L52.3871 0.3 L48.7742 0.3 L45.1613 0.3 L41.5484 0.3 L37.9355 0.3 L34.3226 0.3 L30.7097 0.3 L27.0968 0.3 L23.4839 0.3 L19.871 0.3 L16.2581 0.3 L12.6452 0.3 L9.0323 0.3 L5.4194 0.3 L1.8065 0.3 L-1.8065 0.3 L-5.4194 0.3 L-9.0323 0.3 L-12.6452 0.3 L-16.2581 0.3 L-19.871 0.3 L-23.4839 0.3 L-27.0968 0.3 L-30.7097 0.3 L-34.3226 0.3 L-37.9355 0.3 L-41.5484 0.3 L-45.1613 0.3 L-48.7742 0.3 L-52.3871 0.3 L-56 0.3 Z" fill="none" stroke="#42413E" stroke-width="1"/>
+  <path id="wavestack_node_2" transform="matrix(1 0 0 1 640 320)" d="M-58 0 L-54.2581 0 L-50.5161 0 L-46.7742 0 L-43.0323 0 L-39.2903 0 L-35.5484 0 L-31.8065 0 L-28.0645 0 L-24.3226 0 L-20.5806 0 L-16.8387 0 L-13.0968 0 L-9.3548 0 L-5.6129 0 L-1.871 0 L1.871 0 L5.6129 0 L9.3548 0 L13.0968 0 L16.8387 0 L20.5806 0 L24.3226 0 L28.0645 0 L31.8065 0 L35.5484 0 L39.2903 0 L43.0323 0 L46.7742 0 L50.5161 0 L54.2581 0 L58 0 L58 0.3 L54.2581 0.3 L50.5161 0.3 L46.7742 0.3 L43.0323 0.3 L39.2903 0.3 L35.5484 0.3 L31.8065 0.3 L28.0645 0.3 L24.3226 0.3 L20.5806 0.3 L16.8387 0.3 L13.0968 0.3 L9.3548 0.3 L5.6129 0.3 L1.871 0.3 L-1.871 0.3 L-5.6129 0.3 L-9.3548 0.3 L-13.0968 0.3 L-16.8387 0.3 L-20.5806 0.3 L-24.3226 0.3 L-28.0645 0.3 L-31.8065 0.3 L-35.5484 0.3 L-39.2903 0.3 L-43.0323 0.3 L-46.7742 0.3 L-50.5161 0.3 L-54.2581 0.3 L-58 0.3 Z" fill="none" stroke="#8C8B86" stroke-width="1"/>
+  <!-- The cycle: its stems up from the floor (path 1), the sub's beads on the floor, its outline (path 0). -->
+  <path id="wavestack_node_1" transform="matrix(1 0 0 1 248 112)" d="M-59.15 0 L-58.9 -6 L-58.65 0 L-52.95 0 L-52.7 -6 L-52.45 0 L-46.75 0 L-46.5 -6 L-46.25 0 L-40.55 0 L-40.3 -6 L-40.05 0 L-34.35 0 L-34.1 -6 L-33.85 0 L-28.15 0 L-27.9 -6 L-27.65 0 L-21.95 0 L-21.7 -6 L-21.45 0 L-15.75 0 L-15.5 -6 L-15.25 0 L-9.55 0 L-9.3 -6 L-9.05 0 L-3.35 0 L-3.1 -6 L-2.85 0 L2.85 0 L3.1 -6 L3.35 0 L9.05 0 L9.3 -6 L9.55 0 L15.25 0 L15.5 -6 L15.75 0 L21.45 0 L21.7 -6 L21.95 0 L27.65 0 L27.9 -6 L28.15 0 L33.85 0 L34.1 -6 L34.35 0 L40.05 0 L40.3 -6 L40.55 0 L46.25 0 L46.5 -6 L46.75 0 L52.45 0 L52.7 -6 L52.95 0 L58.65 0 L58.9 -6 L59.15 0 L62 0 L20.6667 0 L-20.6667 0 L-62 0 Z" fill="none" stroke="#8C8B86" stroke-width="0.75"/>
+  <circle id="wavestack_node_180" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_181" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_182" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_183" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_184" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_185" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_186" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_187" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_188" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_189" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_190" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_191" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_192" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_193" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_194" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_195" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_196" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_197" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_198" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_node_199" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.65" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <path id="wavestack_node_0" transform="matrix(1 0 0 1 248 112)" d="M-62 0 L-58 0 L-54 0 L-50 0 L-46 0 L-42 0 L-38 0 L-34 0 L-30 0 L-26 0 L-22 0 L-18 0 L-14 0 L-10 0 L-6 0 L-2 0 L2 0 L6 0 L10 0 L14 0 L18 0 L22 0 L26 0 L30 0 L34 0 L38 0 L42 0 L46 0 L50 0 L54 0 L58 0 L62 0 L62 0.3 L58 0.3 L54 0.3 L50 0.3 L46 0.3 L42 0.3 L38 0.3 L34 0.3 L30 0.3 L26 0.3 L22 0.3 L18 0.3 L14 0.3 L10 0.3 L6 0.3 L2 0.3 L-2 0.3 L-6 0.3 L-10 0.3 L-14 0.3 L-18 0.3 L-22 0.3 L-26 0.3 L-30 0.3 L-34 0.3 L-38 0.3 L-42 0.3 L-46 0.3 L-50 0.3 L-54 0.3 L-58 0.3 L-62 0.3 Z" fill="none" stroke="#F2F1EC" stroke-width="1.75"/>
+  <!-- The filter LFO's lid. -->
+  <path id="wavestack_node_200" transform="matrix(1 0 0 1 640 320)" d="M-132 -2 L132 -2 L132 2 L-132 2 Z" fill="#3A7BFF" stroke="#3A7BFF" stroke-width="0.5"/>
+  <!-- The LFO lane's rails (open above, closed below), behind the dots. -->
+  <path id="wavestack_node_204" transform="matrix(1 0 0 1 640 320)" d="M-200 -0.4 L200 -0.4 L200 0.4 L-200 0.4 Z" fill="#4A4945" stroke="#4A4945" stroke-width="0.5"/>
+  <path id="wavestack_node_205" transform="matrix(1 0 0 1 640 320)" d="M-200 -0.4 L200 -0.4 L200 0.4 L-200 0.4 Z" fill="#4A4945" stroke="#4A4945" stroke-width="0.5"/>
+  <!-- The table strip / LFO lane: 176 dots. -->
+  <circle id="wavestack_node_4" transform="matrix(1 0 0 1 36 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_5" transform="matrix(1 0 0 1 38.3314 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_6" transform="matrix(1 0 0 1 40.6629 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_7" transform="matrix(1 0 0 1 42.9943 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_8" transform="matrix(1 0 0 1 45.3257 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_9" transform="matrix(1 0 0 1 47.6571 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_10" transform="matrix(1 0 0 1 49.9886 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_11" transform="matrix(1 0 0 1 52.32 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_12" transform="matrix(1 0 0 1 54.6514 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_13" transform="matrix(1 0 0 1 56.9829 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_14" transform="matrix(1 0 0 1 59.3143 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_15" transform="matrix(1 0 0 1 61.6457 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_16" transform="matrix(1 0 0 1 63.9771 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_17" transform="matrix(1 0 0 1 66.3086 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_18" transform="matrix(1 0 0 1 68.64 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_19" transform="matrix(1 0 0 1 70.9714 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_20" transform="matrix(1 0 0 1 73.3029 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_21" transform="matrix(1 0 0 1 75.6343 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_22" transform="matrix(1 0 0 1 77.9657 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_23" transform="matrix(1 0 0 1 80.2971 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_24" transform="matrix(1 0 0 1 82.6286 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_25" transform="matrix(1 0 0 1 84.96 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_26" transform="matrix(1 0 0 1 87.2914 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_27" transform="matrix(1 0 0 1 89.6229 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_28" transform="matrix(1 0 0 1 91.9543 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_29" transform="matrix(1 0 0 1 94.2857 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_30" transform="matrix(1 0 0 1 96.6171 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_31" transform="matrix(1 0 0 1 98.9486 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_32" transform="matrix(1 0 0 1 101.28 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_33" transform="matrix(1 0 0 1 103.6114 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_34" transform="matrix(1 0 0 1 105.9429 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_35" transform="matrix(1 0 0 1 108.2743 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_36" transform="matrix(1 0 0 1 110.6057 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_37" transform="matrix(1 0 0 1 112.9371 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_38" transform="matrix(1 0 0 1 115.2686 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_39" transform="matrix(1 0 0 1 117.6 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_40" transform="matrix(1 0 0 1 119.9314 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_41" transform="matrix(1 0 0 1 122.2629 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_42" transform="matrix(1 0 0 1 124.5943 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_43" transform="matrix(1 0 0 1 126.9257 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_44" transform="matrix(1 0 0 1 129.2571 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_45" transform="matrix(1 0 0 1 131.5886 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_46" transform="matrix(1 0 0 1 133.92 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_47" transform="matrix(1 0 0 1 136.2514 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_48" transform="matrix(1 0 0 1 138.5829 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_49" transform="matrix(1 0 0 1 140.9143 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_50" transform="matrix(1 0 0 1 143.2457 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_51" transform="matrix(1 0 0 1 145.5771 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_52" transform="matrix(1 0 0 1 147.9086 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_53" transform="matrix(1 0 0 1 150.24 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_54" transform="matrix(1 0 0 1 152.5714 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_55" transform="matrix(1 0 0 1 154.9029 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_56" transform="matrix(1 0 0 1 157.2343 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_57" transform="matrix(1 0 0 1 159.5657 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_58" transform="matrix(1 0 0 1 161.8971 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_59" transform="matrix(1 0 0 1 164.2286 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_60" transform="matrix(1 0 0 1 166.56 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_61" transform="matrix(1 0 0 1 168.8914 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_62" transform="matrix(1 0 0 1 171.2229 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_63" transform="matrix(1 0 0 1 173.5543 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_64" transform="matrix(1 0 0 1 175.8857 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_65" transform="matrix(1 0 0 1 178.2171 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_66" transform="matrix(1 0 0 1 180.5486 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_67" transform="matrix(1 0 0 1 182.88 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_68" transform="matrix(1 0 0 1 185.2114 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_69" transform="matrix(1 0 0 1 187.5429 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_70" transform="matrix(1 0 0 1 189.8743 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_71" transform="matrix(1 0 0 1 192.2057 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_72" transform="matrix(1 0 0 1 194.5371 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_73" transform="matrix(1 0 0 1 196.8686 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_74" transform="matrix(1 0 0 1 199.2 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_75" transform="matrix(1 0 0 1 201.5314 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_76" transform="matrix(1 0 0 1 203.8629 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_77" transform="matrix(1 0 0 1 206.1943 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_78" transform="matrix(1 0 0 1 208.5257 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_79" transform="matrix(1 0 0 1 210.8571 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_80" transform="matrix(1 0 0 1 213.1886 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_81" transform="matrix(1 0 0 1 215.52 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_82" transform="matrix(1 0 0 1 217.8514 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_83" transform="matrix(1 0 0 1 220.1829 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_84" transform="matrix(1 0 0 1 222.5143 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_85" transform="matrix(1 0 0 1 224.8457 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_86" transform="matrix(1 0 0 1 227.1771 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_87" transform="matrix(1 0 0 1 229.5086 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_88" transform="matrix(1 0 0 1 231.84 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_89" transform="matrix(1 0 0 1 234.1714 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_90" transform="matrix(1 0 0 1 236.5029 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_91" transform="matrix(1 0 0 1 238.8343 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_92" transform="matrix(1 0 0 1 241.1657 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_93" transform="matrix(1 0 0 1 243.4971 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_94" transform="matrix(1 0 0 1 245.8286 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_95" transform="matrix(1 0 0 1 248.16 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_96" transform="matrix(1 0 0 1 250.4914 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_97" transform="matrix(1 0 0 1 252.8229 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_98" transform="matrix(1 0 0 1 255.1543 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_99" transform="matrix(1 0 0 1 257.4857 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_100" transform="matrix(1 0 0 1 259.8171 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_101" transform="matrix(1 0 0 1 262.1486 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_102" transform="matrix(1 0 0 1 264.48 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_103" transform="matrix(1 0 0 1 266.8114 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_104" transform="matrix(1 0 0 1 269.1429 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_105" transform="matrix(1 0 0 1 271.4743 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_106" transform="matrix(1 0 0 1 273.8057 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_107" transform="matrix(1 0 0 1 276.1371 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_108" transform="matrix(1 0 0 1 278.4686 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_109" transform="matrix(1 0 0 1 280.8 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_110" transform="matrix(1 0 0 1 283.1314 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_111" transform="matrix(1 0 0 1 285.4629 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_112" transform="matrix(1 0 0 1 287.7943 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_113" transform="matrix(1 0 0 1 290.1257 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_114" transform="matrix(1 0 0 1 292.4571 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_115" transform="matrix(1 0 0 1 294.7886 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_116" transform="matrix(1 0 0 1 297.12 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_117" transform="matrix(1 0 0 1 299.4514 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_118" transform="matrix(1 0 0 1 301.7829 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_119" transform="matrix(1 0 0 1 304.1143 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_120" transform="matrix(1 0 0 1 306.4457 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_121" transform="matrix(1 0 0 1 308.7771 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_122" transform="matrix(1 0 0 1 311.1086 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_123" transform="matrix(1 0 0 1 313.44 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_124" transform="matrix(1 0 0 1 315.7714 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_125" transform="matrix(1 0 0 1 318.1029 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_126" transform="matrix(1 0 0 1 320.4343 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_127" transform="matrix(1 0 0 1 322.7657 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_128" transform="matrix(1 0 0 1 325.0971 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_129" transform="matrix(1 0 0 1 327.4286 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_130" transform="matrix(1 0 0 1 329.76 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_131" transform="matrix(1 0 0 1 332.0914 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_132" transform="matrix(1 0 0 1 334.4229 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_133" transform="matrix(1 0 0 1 336.7543 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_134" transform="matrix(1 0 0 1 339.0857 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_135" transform="matrix(1 0 0 1 341.4171 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_136" transform="matrix(1 0 0 1 343.7486 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_137" transform="matrix(1 0 0 1 346.08 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_138" transform="matrix(1 0 0 1 348.4114 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_139" transform="matrix(1 0 0 1 350.7429 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_140" transform="matrix(1 0 0 1 353.0743 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_141" transform="matrix(1 0 0 1 355.4057 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_142" transform="matrix(1 0 0 1 357.7371 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_143" transform="matrix(1 0 0 1 360.0686 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_144" transform="matrix(1 0 0 1 362.4 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_145" transform="matrix(1 0 0 1 364.7314 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_146" transform="matrix(1 0 0 1 367.0629 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_147" transform="matrix(1 0 0 1 369.3943 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_148" transform="matrix(1 0 0 1 371.7257 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_149" transform="matrix(1 0 0 1 374.0571 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_150" transform="matrix(1 0 0 1 376.3886 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_151" transform="matrix(1 0 0 1 378.72 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_152" transform="matrix(1 0 0 1 381.0514 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_153" transform="matrix(1 0 0 1 383.3829 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_154" transform="matrix(1 0 0 1 385.7143 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_155" transform="matrix(1 0 0 1 388.0457 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_156" transform="matrix(1 0 0 1 390.3771 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_157" transform="matrix(1 0 0 1 392.7086 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_158" transform="matrix(1 0 0 1 395.04 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_159" transform="matrix(1 0 0 1 397.3714 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_160" transform="matrix(1 0 0 1 399.7029 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_161" transform="matrix(1 0 0 1 402.0343 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_162" transform="matrix(1 0 0 1 404.3657 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_163" transform="matrix(1 0 0 1 406.6971 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_164" transform="matrix(1 0 0 1 409.0286 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_165" transform="matrix(1 0 0 1 411.36 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_166" transform="matrix(1 0 0 1 413.6914 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_167" transform="matrix(1 0 0 1 416.0229 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_168" transform="matrix(1 0 0 1 418.3543 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_169" transform="matrix(1 0 0 1 420.6857 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_170" transform="matrix(1 0 0 1 423.0171 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_171" transform="matrix(1 0 0 1 425.3486 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_172" transform="matrix(1 0 0 1 427.68 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_173" transform="matrix(1 0 0 1 430.0114 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_174" transform="matrix(1 0 0 1 432.3429 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_175" transform="matrix(1 0 0 1 434.6743 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_176" transform="matrix(1 0 0 1 437.0057 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_177" transform="matrix(1 0 0 1 439.3371 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_178" transform="matrix(1 0 0 1 441.6686 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_node_179" transform="matrix(1 0 0 1 444 196)" cx="0" cy="0" r="1.55" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <!-- The lane's Start tick, the strip's cursor and the lane's playhead. -->
+  <path id="wavestack_node_203" transform="matrix(1 0 0 1 640 320)" d="M-1 -21 L1 -21 L1 21 L-1 21 Z" fill="#F2F1EC" stroke="#F2F1EC" stroke-width="0.5"/>
+  <path id="wavestack_node_201" transform="matrix(1 0 0 1 45 210)" d="M-9 -1.5 L9 -1.5 L9 1.5 L-9 1.5 Z" fill="#F2F1EC" stroke="#F2F1EC" stroke-width="0.5"/>
+  <circle id="wavestack_node_202" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#F2F1EC" stroke="#F2F1EC" stroke-width="0.5"/>
+  <!-- The corner: the table's name, its warp mode, the filter LFO and the sub in words. -->
+  <text id="wavestack_text_0" transform="matrix(1 0 0 1 14 38)" fill="#F2F1EC" font-family="UniversNextPro-Light" font-size="14px">Shapes</text>
+  <text id="wavestack_text_1" transform="matrix(1 0 0 1 14 52)" fill="#8C8B86" font-family="UniversNextPro-Light" font-size="9px">WARP PWM</text>
+  <text id="wavestack_text_2" transform="matrix(1 0 0 1 14 66)" fill="#3A7BFF" font-family="UniversNextPro-Light" font-size="9px">LOOP 1.0HZ CLOSES</text>
+  <text id="wavestack_text_3" transform="matrix(1 0 0 1 14 78)" fill="#8C8B86" font-family="UniversNextPro-Light" font-size="9px">SUB -1 OCT</text>
+  <!-- Palette entries, parked off screen. -->
+  <circle id="wavestack_palette_0" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#F2F1EC" stroke="#F2F1EC" stroke-width="1.75"/>
+  <circle id="wavestack_palette_1" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#8C8B86" stroke="#8C8B86" stroke-width="0.75"/>
+  <circle id="wavestack_palette_2" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#8C8B86" stroke="#8C8B86" stroke-width="1"/>
+  <circle id="wavestack_palette_3" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#62615D" stroke="#62615D" stroke-width="1"/>
+  <circle id="wavestack_palette_4" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#42413E" stroke="#42413E" stroke-width="1"/>
+  <circle id="wavestack_palette_5" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#5E5D59" stroke="#5E5D59" stroke-width="0"/>
+  <circle id="wavestack_palette_6" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#F2F1EC" stroke="#F2F1EC" stroke-width="0.5"/>
+  <circle id="wavestack_palette_7" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#3A7BFF" stroke="#3A7BFF" stroke-width="0.5"/>
+  <circle id="wavestack_palette_8" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#4A4945" stroke="#4A4945" stroke-width="0.5"/>
+  <circle id="wavestack_palette_9" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#A9A8A2" stroke="#A9A8A2" stroke-width="0"/>
+  <circle id="wavestack_palette_10" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#F2F1EC" stroke="#F2F1EC" stroke-width="0"/>
+  <circle id="wavestack_palette_11" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#3A7BFF" stroke="#3A7BFF" stroke-width="0"/>
+  <circle id="wavestack_palette_12" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#4A4945" stroke="#4A4945" stroke-width="0"/>
+</g>

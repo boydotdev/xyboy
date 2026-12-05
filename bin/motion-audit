@@ -1,0 +1,6 @@
+#!/bin/bash
+# Motion audit (task 2738): note/knob response, gesture settle, flicker, stock raster cost and
+# mirror rate per machine screen. Usage: tools/finish/motion/README.md.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+exec "$HOME/Library/Application Support/OPXY-SDK/venv/bin/python3" tools/finish/motion/motion.py "$@"

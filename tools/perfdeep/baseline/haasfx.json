@@ -1,0 +1,261 @@
+{
+ "machine": "haasfx",
+ "kind": "fx",
+ "router": false,
+ "display": false,
+ "textBytes": 836,
+ "paths": {
+  "fx.process": {
+   "peak": 4681,
+   "mean": 2561,
+   "min": 588,
+   "n": 1472,
+   "peakCase": "preset-Left"
+  },
+  "fx.param-step": {
+   "peak": 2377,
+   "mean": 1483,
+   "min": 588,
+   "n": 30,
+   "peakCase": "lfo-square-dry"
+  }
+ },
+ "cases": {
+  "defaults": {
+   "hash": "7f46d64c65a6285b944f7f37",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "max": {
+   "hash": "0204a6a38968f76a0675dbb3",
+   "peak": 588,
+   "mean": 588
+  },
+  "zeros": {
+   "hash": "b2186c22fa78aac81785395b",
+   "peak": 588,
+   "mean": 588
+  },
+  "preset-Right": {
+   "hash": "32dce3d6231fe0beb99ccc5d",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "preset-Left": {
+   "hash": "eaced70a624b7506b5ffe247",
+   "peak": 4681,
+   "mean": 4681
+  },
+  "preset-Subtle Right": {
+   "hash": "9e969f8c95863b9549c42a19",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "preset-Subtle Left": {
+   "hash": "10169275a562863562386af9",
+   "peak": 4681,
+   "mean": 4681
+  },
+  "extreme-haas-0.000": {
+   "hash": "72b063f5373c31c0a9f9b0d1",
+   "peak": 588,
+   "mean": 588
+  },
+  "extreme-haas-1.000": {
+   "hash": "420f558819ad44e965d2390c",
+   "peak": 588,
+   "mean": 588
+  },
+  "extreme-haas-0.500": {
+   "hash": "66fa8a840b56db920c422c43",
+   "peak": 588,
+   "mean": 588
+  },
+  "extreme-dry-0.000": {
+   "hash": "e3f97bbe77c454b1c6c1a9dc",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "extreme-dry-1.000": {
+   "hash": "337d794f7ec0a0428818b55a",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "extreme-dry-0.500": {
+   "hash": "8582bd09ada70aa820afc6fe",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "silence-defaults": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "silence-max": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 588,
+   "mean": 588
+  },
+  "full-scale-defaults": {
+   "hash": "0cb7c01b044b11cc018961ef",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "full-scale-max": {
+   "hash": "0843e843ca0708425549cf1a",
+   "peak": 588,
+   "mean": 588
+  },
+  "tone-quiet-defaults": {
+   "hash": "cddb6e187a3a567a74054afa",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "tone-quiet-max": {
+   "hash": "dde4f066d4a3a623fe787efe",
+   "peak": 588,
+   "mean": 588
+  },
+  "sweep-00": {
+   "hash": "16b5c39d5008723bca8f9f18",
+   "peak": 4681,
+   "mean": 4681
+  },
+  "sweep-01": {
+   "hash": "9457d1963f8b637e056d4512",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "sweep-02": {
+   "hash": "29531b26e19406905af5cb71",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "sweep-03": {
+   "hash": "3bd96725320be989ac4edaf9",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "sweep-04": {
+   "hash": "a3aa4d6e0b51ab47403b60bf",
+   "peak": 4681,
+   "mean": 4681
+  },
+  "sweep-05": {
+   "hash": "d3391327c654cf5a86e16696",
+   "peak": 4681,
+   "mean": 4681
+  },
+  "sweep-06": {
+   "hash": "7f6c2a72c9fcb3f7bd15dd36",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "sweep-07": {
+   "hash": "c6d1456737debb432ee5f116",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "sweep-08": {
+   "hash": "7874e0ad16fc25d380254b7f",
+   "peak": 4681,
+   "mean": 4681
+  },
+  "sweep-09": {
+   "hash": "38095be49052e8b888b0466d",
+   "peak": 4681,
+   "mean": 4681
+  },
+  "sweep-10": {
+   "hash": "7a6ed1a5f840bd5e84101baa",
+   "peak": 4681,
+   "mean": 4681
+  },
+  "sweep-11": {
+   "hash": "a3370d734c54047a0705da30",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "sweep-12": {
+   "hash": "e8c2b54d08caea5024312aa9",
+   "peak": 4681,
+   "mean": 4681
+  },
+  "sweep-13": {
+   "hash": "8a6c8dcf6cf20dadaf01d06d",
+   "peak": 4681,
+   "mean": 4681
+  },
+  "sweep-14": {
+   "hash": "20141f98a1a238ae844c8825",
+   "peak": 2377,
+   "mean": 2377
+  },
+  "sweep-15": {
+   "hash": "31487e2247fbcb3cfa43b3f7",
+   "peak": 4681,
+   "mean": 4681
+  },
+  "lfo-square-haas": {
+   "hash": "37c5625fce6b50d8d595167f",
+   "peak": 588,
+   "mean": 588
+  },
+  "lfo-square-dry": {
+   "hash": "5fdf6d45cbaa10bcdef01850",
+   "peak": 2377,
+   "mean": 2377
+  }
+ },
+ "hotspots": {
+  "process": {
+   "case": "preset-Left",
+   "calls": 64,
+   "cyclesPerCall": 4681,
+   "functions": [
+    {
+     "function": "haasfx::process",
+     "cycles": 4676,
+     "share": 99.9,
+     "frame": 0,
+     "bytes": 264,
+     "classes": {
+      "call": 21,
+      "stack": 9,
+      "branch": 1733
+     },
+     "divideCallSites": 0,
+     "loops": [
+      {
+       "at": "+0xa0..+0xf0",
+       "cycles": 3200,
+       "insns": 36,
+       "stack": 0,
+       "mul32": 0,
+       "divide": 0,
+       "calls": 0
+      }
+     ]
+    },
+    {
+     "function": "_pd_fx_process",
+     "cycles": 5,
+     "share": 0.1,
+     "frame": null,
+     "bytes": 4,
+     "classes": {},
+     "divideCallSites": 0,
+     "loops": []
+    }
+   ]
+  }
+ },
+ "core": false,
+ "source": {
+  "sdk": "74a41be82ae5",
+  "sdkHeaders": "9c7b8ca1fc6c822a",
+  "xyboy": "0dea73c123c2",
+  "dirty": true
+ },
+ "seconds": 0.1
+}

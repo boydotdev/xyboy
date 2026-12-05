@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "sdk": "1.4",
+  "kind": "effect",
+  "description": "Stereo-linked three-band upward and downward compression on the send buses.",
+  "identity": {
+    "effect": 11,
+    "page": 21
+  },
+  "dryParameter": "dry"
+}

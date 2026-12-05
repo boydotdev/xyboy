@@ -1,0 +1,88 @@
+{
+ "machine": "scene",
+ "kind": "scene",
+ "paths": {
+  "scene.stock-busy": {
+   "peak": 364795,
+   "mean": 362646,
+   "peakPercent": 62.8,
+   "meanPercent": 62.5,
+   "tracks": "prism epiano organ axis dissolve hardsync simple prism",
+   "voices": 4,
+   "fx": "5+0"
+  },
+  "scene.ours-dense": {
+   "peak": 523107,
+   "mean": 518041,
+   "peakPercent": 90.1,
+   "meanPercent": 89.2,
+   "tracks": "hoover reese maul rupture lab808 wavestack hoover(max) reese(max)",
+   "voices": 4,
+   "fx": "ott+compactor"
+  },
+  "scene.mixed": {
+   "peak": 506028,
+   "mean": 503150,
+   "peakPercent": 87.2,
+   "meanPercent": 86.7,
+   "tracks": "prism epiano organ axis hoover(max) reese(max) maul wavestack(max)",
+   "voices": 4,
+   "fx": "ott+compactor"
+  },
+  "scene.ours-max-8voice": {
+   "peak": 603807,
+   "mean": 601933,
+   "peakPercent": 104,
+   "meanPercent": 103.7,
+   "tracks": "hoover(max) reese(max) maul(max) rupture(max) lab808(max) wavestack(max) hoover(max) reese(max)",
+   "voices": 8,
+   "fx": "ott+compactor"
+  },
+  "scene.ours-max-8voice-viper": {
+   "peak": 614460,
+   "mean": 612595,
+   "peakPercent": 105.9,
+   "meanPercent": 105.5,
+   "tracks": "hoover(max) reese(max) maul(max) rupture(max) lab808(max) wavestack(max) viper(max) viper(max)",
+   "voices": 8,
+   "fx": "ott+compactor"
+  }
+ },
+ "cases": {
+  "scene:stock-busy": {
+   "hash": "a9c098bf2b2913a6a37a2a35",
+   "peak": 364795,
+   "mean": 362646
+  },
+  "scene:ours-dense": {
+   "hash": "aa79605e90aa78e9e459ca13",
+   "peak": 523107,
+   "mean": 518041
+  },
+  "scene:mixed": {
+   "hash": "dd8ab27c7b474d9e445ff58d",
+   "peak": 506028,
+   "mean": 503150
+  },
+  "scene:ours-max-8voice": {
+   "hash": "de62ddb616fbdd9ddcfe35b3",
+   "peak": 603807,
+   "mean": 601933
+  },
+  "scene:ours-max-8voice-viper": {
+   "hash": "dd8a7b4a56be69330f886641",
+   "peak": 614460,
+   "mean": 612595
+  }
+ },
+ "hotspots": {},
+ "firmware": "e131c8c0edb42514",
+ "core": false,
+ "source": {
+  "sdk": "74a41be82ae5",
+  "sdkHeaders": "9c7b8ca1fc6c822a",
+  "xyboy": "0dea73c123c2",
+  "dirty": true
+ },
+ "seconds": 45.5
+}

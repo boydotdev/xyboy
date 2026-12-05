@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "id": "ott",
+  "name": "OTT",
+  "parameters": [
+    {
+      "id": "depth",
+      "label": "Depth",
+      "default": 0.65,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "time",
+      "label": "Time",
+      "default": 0.5,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 0.00020408163265306123,
+        "maximum": 0.02040816326530612
+      },
+      "display": "duration"
+    },
+    {
+      "id": "gain",
+      "label": "Gain",
+      "default": 0.6667,
+      "mapping": {
+        "kind": "anchors",
+        "values": [
+          0,
+          0.125,
+          0.25,
+          0.5,
+          1,
+          1.41,
+          2
+        ]
+      },
+      "display": "ratio"
+    },
+    {
+      "id": "dry",
+      "label": "Dry",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "up",
+      "label": "Up",
+      "default": 0.8,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "down",
+      "label": "Down",
+      "default": 0.85,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "low",
+      "label": "Low",
+      "default": 0.5,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 0.5,
+        "maximum": 2
+      },
+      "display": "ratio"
+    },
+    {
+      "id": "sensitivity",
+      "label": "Sens",
+      "default": 0.6666666666666666,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 1,
+        "maximum": 4096
+      },
+      "display": "ratio"
+    }
+  ],
+  "presets": {
+    "Gentle Lift": {
+      "depth": 0.25,
+      "time": 0.65,
+      "gain": 0.6333,
+      "dry": 0,
+      "up": 0.5,
+      "down": 0.6,
+      "low": 0.5,
+      "sensitivity": 0
+    },
+    "Dubstep": {
+      "depth": 0.85,
+      "time": 0.3,
+      "gain": 0.5667,
+      "dry": 0,
+      "up": 1,
+      "down": 1,
+      "low": 0.55,
+      "sensitivity": 0
+    },
+    "Drum Detail": {
+      "depth": 0.55,
+      "time": 0.55,
+      "gain": 0.6,
+      "dry": 0,
+      "up": 0.8,
+      "down": 0.7,
+      "low": 0.5,
+      "sensitivity": 0
+    },
+    "Parallel": {
+      "depth": 0.65,
+      "time": 0.4,
+      "gain": 0.46,
+      "dry": 1,
+      "up": 0.9,
+      "down": 0.85,
+      "low": 0.5,
+      "sensitivity": 0
+    },
+    "Bypass": {
+      "depth": 0,
+      "time": 0.5,
+      "gain": 0.6667,
+      "dry": 0,
+      "up": 0,
+      "down": 0,
+      "low": 0.5,
+      "sensitivity": 0
+    }
+  },
+  "resources": {}
+}

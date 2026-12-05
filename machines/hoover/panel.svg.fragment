@@ -1,0 +1,141 @@
+<g id="hoover_panel">
+<path id="hoover_node_0" transform="matrix(1 0 0 1 640 320)" d="M 95 50 L 112.625 50 L 103.9844 69.35 L 85.125 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_1" transform="matrix(1 0 0 1 640 320)" d="M 113.125 50 L 130.75 50 L 123.3438 69.35 L 104.4844 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_2" transform="matrix(1 0 0 1 640 320)" d="M 131.25 50 L 148.875 50 L 142.7031 69.35 L 123.8438 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_3" transform="matrix(1 0 0 1 640 320)" d="M 149.375 50 L 167 50 L 162.0625 69.35 L 143.2031 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_4" transform="matrix(1 0 0 1 640 320)" d="M 167.5 50 L 185.125 50 L 181.4219 69.35 L 162.5625 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_5" transform="matrix(1 0 0 1 640 320)" d="M 185.625 50 L 203.25 50 L 200.7812 69.35 L 181.9219 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_6" transform="matrix(1 0 0 1 640 320)" d="M 203.75 50 L 221.375 50 L 220.1406 69.35 L 201.2812 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_7" transform="matrix(1 0 0 1 640 320)" d="M 221.875 50 L 239.5 50 L 239.5 69.35 L 220.6406 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_8" transform="matrix(1 0 0 1 640 320)" d="M 240 50 L 257.625 50 L 258.8594 69.35 L 240 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_9" transform="matrix(1 0 0 1 640 320)" d="M 258.125 50 L 275.75 50 L 278.2188 69.35 L 259.3594 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_10" transform="matrix(1 0 0 1 640 320)" d="M 276.25 50 L 293.875 50 L 297.5781 69.35 L 278.7188 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_11" transform="matrix(1 0 0 1 640 320)" d="M 294.375 50 L 312 50 L 316.9375 69.35 L 298.0781 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_12" transform="matrix(1 0 0 1 640 320)" d="M 312.5 50 L 330.125 50 L 336.2969 69.35 L 317.4375 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_13" transform="matrix(1 0 0 1 640 320)" d="M 330.625 50 L 348.25 50 L 355.6562 69.35 L 336.7969 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_14" transform="matrix(1 0 0 1 640 320)" d="M 348.75 50 L 366.375 50 L 375.0156 69.35 L 356.1562 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_15" transform="matrix(1 0 0 1 640 320)" d="M 366.875 50 L 384.5 50 L 394.375 69.35 L 375.5156 69.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_16" transform="matrix(1 0 0 1 640 320)" d="M 85.125 69.75 L 103.9844 69.75 L 95.3438 89.1 L 75.25 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_17" transform="matrix(1 0 0 1 640 320)" d="M 104.4844 69.75 L 123.3438 69.75 L 115.9375 89.1 L 95.8438 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_18" transform="matrix(1 0 0 1 640 320)" d="M 123.8438 69.75 L 142.7031 69.75 L 136.5312 89.1 L 116.4375 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_19" transform="matrix(1 0 0 1 640 320)" d="M 143.2031 69.75 L 162.0625 69.75 L 157.125 89.1 L 137.0312 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_20" transform="matrix(1 0 0 1 640 320)" d="M 162.5625 69.75 L 181.4219 69.75 L 177.7188 89.1 L 157.625 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_21" transform="matrix(1 0 0 1 640 320)" d="M 181.9219 69.75 L 200.7812 69.75 L 198.3125 89.1 L 178.2188 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_22" transform="matrix(1 0 0 1 640 320)" d="M 201.2812 69.75 L 220.1406 69.75 L 218.9062 89.1 L 198.8125 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_23" transform="matrix(1 0 0 1 640 320)" d="M 220.6406 69.75 L 239.5 69.75 L 239.5 89.1 L 219.4062 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_24" transform="matrix(1 0 0 1 640 320)" d="M 240 69.75 L 258.8594 69.75 L 260.0938 89.1 L 240 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_25" transform="matrix(1 0 0 1 640 320)" d="M 259.3594 69.75 L 278.2188 69.75 L 280.6875 89.1 L 260.5938 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_26" transform="matrix(1 0 0 1 640 320)" d="M 278.7188 69.75 L 297.5781 69.75 L 301.2812 89.1 L 281.1875 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_27" transform="matrix(1 0 0 1 640 320)" d="M 298.0781 69.75 L 316.9375 69.75 L 321.875 89.1 L 301.7812 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_28" transform="matrix(1 0 0 1 640 320)" d="M 317.4375 69.75 L 336.2969 69.75 L 342.4688 89.1 L 322.375 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_29" transform="matrix(1 0 0 1 640 320)" d="M 336.7969 69.75 L 355.6562 69.75 L 363.0625 89.1 L 342.9688 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_30" transform="matrix(1 0 0 1 640 320)" d="M 356.1562 69.75 L 375.0156 69.75 L 383.6562 89.1 L 363.5625 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_31" transform="matrix(1 0 0 1 640 320)" d="M 375.5156 69.75 L 394.375 69.75 L 404.25 89.1 L 384.1562 89.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_32" transform="matrix(1 0 0 1 640 320)" d="M 75.25 89.5 L 95.3438 89.5 L 86.7031 108.85 L 65.375 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_33" transform="matrix(1 0 0 1 640 320)" d="M 95.8438 89.5 L 115.9375 89.5 L 108.5312 108.85 L 87.2031 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_34" transform="matrix(1 0 0 1 640 320)" d="M 116.4375 89.5 L 136.5312 89.5 L 130.3594 108.85 L 109.0312 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_35" transform="matrix(1 0 0 1 640 320)" d="M 137.0312 89.5 L 157.125 89.5 L 152.1875 108.85 L 130.8594 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_36" transform="matrix(1 0 0 1 640 320)" d="M 157.625 89.5 L 177.7188 89.5 L 174.0156 108.85 L 152.6875 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_37" transform="matrix(1 0 0 1 640 320)" d="M 178.2188 89.5 L 198.3125 89.5 L 195.8438 108.85 L 174.5156 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_38" transform="matrix(1 0 0 1 640 320)" d="M 198.8125 89.5 L 218.9062 89.5 L 217.6719 108.85 L 196.3438 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_39" transform="matrix(1 0 0 1 640 320)" d="M 219.4062 89.5 L 239.5 89.5 L 239.5 108.85 L 218.1719 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_40" transform="matrix(1 0 0 1 640 320)" d="M 240 89.5 L 260.0938 89.5 L 261.3281 108.85 L 240 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_41" transform="matrix(1 0 0 1 640 320)" d="M 260.5938 89.5 L 280.6875 89.5 L 283.1562 108.85 L 261.8281 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_42" transform="matrix(1 0 0 1 640 320)" d="M 281.1875 89.5 L 301.2812 89.5 L 304.9844 108.85 L 283.6562 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_43" transform="matrix(1 0 0 1 640 320)" d="M 301.7812 89.5 L 321.875 89.5 L 326.8125 108.85 L 305.4844 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_44" transform="matrix(1 0 0 1 640 320)" d="M 322.375 89.5 L 342.4688 89.5 L 348.6406 108.85 L 327.3125 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_45" transform="matrix(1 0 0 1 640 320)" d="M 342.9688 89.5 L 363.0625 89.5 L 370.4688 108.85 L 349.1406 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_46" transform="matrix(1 0 0 1 640 320)" d="M 363.5625 89.5 L 383.6562 89.5 L 392.2969 108.85 L 370.9688 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_47" transform="matrix(1 0 0 1 640 320)" d="M 384.1562 89.5 L 404.25 89.5 L 414.125 108.85 L 392.7969 108.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_48" transform="matrix(1 0 0 1 640 320)" d="M 65.375 109.25 L 86.7031 109.25 L 78.0625 128.6 L 55.5 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_49" transform="matrix(1 0 0 1 640 320)" d="M 87.2031 109.25 L 108.5312 109.25 L 101.125 128.6 L 78.5625 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_50" transform="matrix(1 0 0 1 640 320)" d="M 109.0312 109.25 L 130.3594 109.25 L 124.1875 128.6 L 101.625 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_51" transform="matrix(1 0 0 1 640 320)" d="M 130.8594 109.25 L 152.1875 109.25 L 147.25 128.6 L 124.6875 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_52" transform="matrix(1 0 0 1 640 320)" d="M 152.6875 109.25 L 174.0156 109.25 L 170.3125 128.6 L 147.75 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_53" transform="matrix(1 0 0 1 640 320)" d="M 174.5156 109.25 L 195.8438 109.25 L 193.375 128.6 L 170.8125 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_54" transform="matrix(1 0 0 1 640 320)" d="M 196.3438 109.25 L 217.6719 109.25 L 216.4375 128.6 L 193.875 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_55" transform="matrix(1 0 0 1 640 320)" d="M 218.1719 109.25 L 239.5 109.25 L 239.5 128.6 L 216.9375 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_56" transform="matrix(1 0 0 1 640 320)" d="M 240 109.25 L 261.3281 109.25 L 262.5625 128.6 L 240 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_57" transform="matrix(1 0 0 1 640 320)" d="M 261.8281 109.25 L 283.1562 109.25 L 285.625 128.6 L 263.0625 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_58" transform="matrix(1 0 0 1 640 320)" d="M 283.6562 109.25 L 304.9844 109.25 L 308.6875 128.6 L 286.125 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_59" transform="matrix(1 0 0 1 640 320)" d="M 305.4844 109.25 L 326.8125 109.25 L 331.75 128.6 L 309.1875 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_60" transform="matrix(1 0 0 1 640 320)" d="M 327.3125 109.25 L 348.6406 109.25 L 354.8125 128.6 L 332.25 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_61" transform="matrix(1 0 0 1 640 320)" d="M 349.1406 109.25 L 370.4688 109.25 L 377.875 128.6 L 355.3125 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_62" transform="matrix(1 0 0 1 640 320)" d="M 370.9688 109.25 L 392.2969 109.25 L 400.9375 128.6 L 378.375 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_63" transform="matrix(1 0 0 1 640 320)" d="M 392.7969 109.25 L 414.125 109.25 L 424 128.6 L 401.4375 128.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_64" transform="matrix(1 0 0 1 640 320)" d="M 55.5 129 L 78.0625 129 L 69.4219 148.35 L 45.625 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_65" transform="matrix(1 0 0 1 640 320)" d="M 78.5625 129 L 101.125 129 L 93.7188 148.35 L 69.9219 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_66" transform="matrix(1 0 0 1 640 320)" d="M 101.625 129 L 124.1875 129 L 118.0156 148.35 L 94.2188 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_67" transform="matrix(1 0 0 1 640 320)" d="M 124.6875 129 L 147.25 129 L 142.3125 148.35 L 118.5156 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_68" transform="matrix(1 0 0 1 640 320)" d="M 147.75 129 L 170.3125 129 L 166.6094 148.35 L 142.8125 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_69" transform="matrix(1 0 0 1 640 320)" d="M 170.8125 129 L 193.375 129 L 190.9062 148.35 L 167.1094 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_70" transform="matrix(1 0 0 1 640 320)" d="M 193.875 129 L 216.4375 129 L 215.2031 148.35 L 191.4062 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_71" transform="matrix(1 0 0 1 640 320)" d="M 216.9375 129 L 239.5 129 L 239.5 148.35 L 215.7031 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_72" transform="matrix(1 0 0 1 640 320)" d="M 240 129 L 262.5625 129 L 263.7969 148.35 L 240 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_73" transform="matrix(1 0 0 1 640 320)" d="M 263.0625 129 L 285.625 129 L 288.0938 148.35 L 264.2969 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_74" transform="matrix(1 0 0 1 640 320)" d="M 286.125 129 L 308.6875 129 L 312.3906 148.35 L 288.5938 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_75" transform="matrix(1 0 0 1 640 320)" d="M 309.1875 129 L 331.75 129 L 336.6875 148.35 L 312.8906 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_76" transform="matrix(1 0 0 1 640 320)" d="M 332.25 129 L 354.8125 129 L 360.9844 148.35 L 337.1875 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_77" transform="matrix(1 0 0 1 640 320)" d="M 355.3125 129 L 377.875 129 L 385.2812 148.35 L 361.4844 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_78" transform="matrix(1 0 0 1 640 320)" d="M 378.375 129 L 400.9375 129 L 409.5781 148.35 L 385.7812 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_79" transform="matrix(1 0 0 1 640 320)" d="M 401.4375 129 L 424 129 L 433.875 148.35 L 410.0781 148.35 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_80" transform="matrix(1 0 0 1 640 320)" d="M 45.625 148.75 L 69.4219 148.75 L 60.7812 168.1 L 35.75 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_81" transform="matrix(1 0 0 1 640 320)" d="M 69.9219 148.75 L 93.7188 148.75 L 86.3125 168.1 L 61.2812 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_82" transform="matrix(1 0 0 1 640 320)" d="M 94.2188 148.75 L 118.0156 148.75 L 111.8438 168.1 L 86.8125 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_83" transform="matrix(1 0 0 1 640 320)" d="M 118.5156 148.75 L 142.3125 148.75 L 137.375 168.1 L 112.3438 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_84" transform="matrix(1 0 0 1 640 320)" d="M 142.8125 148.75 L 166.6094 148.75 L 162.9062 168.1 L 137.875 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_85" transform="matrix(1 0 0 1 640 320)" d="M 167.1094 148.75 L 190.9062 148.75 L 188.4375 168.1 L 163.4062 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_86" transform="matrix(1 0 0 1 640 320)" d="M 191.4062 148.75 L 215.2031 148.75 L 213.9688 168.1 L 188.9375 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_87" transform="matrix(1 0 0 1 640 320)" d="M 215.7031 148.75 L 239.5 148.75 L 239.5 168.1 L 214.4688 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_88" transform="matrix(1 0 0 1 640 320)" d="M 240 148.75 L 263.7969 148.75 L 265.0312 168.1 L 240 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_89" transform="matrix(1 0 0 1 640 320)" d="M 264.2969 148.75 L 288.0938 148.75 L 290.5625 168.1 L 265.5312 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_90" transform="matrix(1 0 0 1 640 320)" d="M 288.5938 148.75 L 312.3906 148.75 L 316.0938 168.1 L 291.0625 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_91" transform="matrix(1 0 0 1 640 320)" d="M 312.8906 148.75 L 336.6875 148.75 L 341.625 168.1 L 316.5938 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_92" transform="matrix(1 0 0 1 640 320)" d="M 337.1875 148.75 L 360.9844 148.75 L 367.1562 168.1 L 342.125 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_93" transform="matrix(1 0 0 1 640 320)" d="M 361.4844 148.75 L 385.2812 148.75 L 392.6875 168.1 L 367.6562 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_94" transform="matrix(1 0 0 1 640 320)" d="M 385.7812 148.75 L 409.5781 148.75 L 418.2188 168.1 L 393.1875 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_95" transform="matrix(1 0 0 1 640 320)" d="M 410.0781 148.75 L 433.875 148.75 L 443.75 168.1 L 418.7188 168.1 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_96" transform="matrix(1 0 0 1 640 320)" d="M 35.75 168.5 L 60.7812 168.5 L 52.1406 187.85 L 25.875 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_97" transform="matrix(1 0 0 1 640 320)" d="M 61.2812 168.5 L 86.3125 168.5 L 78.9062 187.85 L 52.6406 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_98" transform="matrix(1 0 0 1 640 320)" d="M 86.8125 168.5 L 111.8438 168.5 L 105.6719 187.85 L 79.4062 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_99" transform="matrix(1 0 0 1 640 320)" d="M 112.3438 168.5 L 137.375 168.5 L 132.4375 187.85 L 106.1719 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_100" transform="matrix(1 0 0 1 640 320)" d="M 137.875 168.5 L 162.9062 168.5 L 159.2031 187.85 L 132.9375 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_101" transform="matrix(1 0 0 1 640 320)" d="M 163.4062 168.5 L 188.4375 168.5 L 185.9688 187.85 L 159.7031 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_102" transform="matrix(1 0 0 1 640 320)" d="M 188.9375 168.5 L 213.9688 168.5 L 212.7344 187.85 L 186.4688 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_103" transform="matrix(1 0 0 1 640 320)" d="M 214.4688 168.5 L 239.5 168.5 L 239.5 187.85 L 213.2344 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_104" transform="matrix(1 0 0 1 640 320)" d="M 240 168.5 L 265.0312 168.5 L 266.2656 187.85 L 240 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_105" transform="matrix(1 0 0 1 640 320)" d="M 265.5312 168.5 L 290.5625 168.5 L 293.0312 187.85 L 266.7656 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_106" transform="matrix(1 0 0 1 640 320)" d="M 291.0625 168.5 L 316.0938 168.5 L 319.7969 187.85 L 293.5312 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_107" transform="matrix(1 0 0 1 640 320)" d="M 316.5938 168.5 L 341.625 168.5 L 346.5625 187.85 L 320.2969 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_108" transform="matrix(1 0 0 1 640 320)" d="M 342.125 168.5 L 367.1562 168.5 L 373.3281 187.85 L 347.0625 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_109" transform="matrix(1 0 0 1 640 320)" d="M 367.6562 168.5 L 392.6875 168.5 L 400.0938 187.85 L 373.8281 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_110" transform="matrix(1 0 0 1 640 320)" d="M 393.1875 168.5 L 418.2188 168.5 L 426.8594 187.85 L 400.5938 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_111" transform="matrix(1 0 0 1 640 320)" d="M 418.7188 168.5 L 443.75 168.5 L 453.625 187.85 L 427.3594 187.85 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_112" transform="matrix(1 0 0 1 640 320)" d="M 25.875 188.25 L 52.1406 188.25 L 43.5 207.6 L 16 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_113" transform="matrix(1 0 0 1 640 320)" d="M 52.6406 188.25 L 78.9062 188.25 L 71.5 207.6 L 44 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_114" transform="matrix(1 0 0 1 640 320)" d="M 79.4062 188.25 L 105.6719 188.25 L 99.5 207.6 L 72 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_115" transform="matrix(1 0 0 1 640 320)" d="M 106.1719 188.25 L 132.4375 188.25 L 127.5 207.6 L 100 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_116" transform="matrix(1 0 0 1 640 320)" d="M 132.9375 188.25 L 159.2031 188.25 L 155.5 207.6 L 128 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_117" transform="matrix(1 0 0 1 640 320)" d="M 159.7031 188.25 L 185.9688 188.25 L 183.5 207.6 L 156 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_118" transform="matrix(1 0 0 1 640 320)" d="M 186.4688 188.25 L 212.7344 188.25 L 211.5 207.6 L 184 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_119" transform="matrix(1 0 0 1 640 320)" d="M 213.2344 188.25 L 239.5 188.25 L 239.5 207.6 L 212 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_120" transform="matrix(1 0 0 1 640 320)" d="M 240 188.25 L 266.2656 188.25 L 267.5 207.6 L 240 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_121" transform="matrix(1 0 0 1 640 320)" d="M 266.7656 188.25 L 293.0312 188.25 L 295.5 207.6 L 268 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_122" transform="matrix(1 0 0 1 640 320)" d="M 293.5312 188.25 L 319.7969 188.25 L 323.5 207.6 L 296 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_123" transform="matrix(1 0 0 1 640 320)" d="M 320.2969 188.25 L 346.5625 188.25 L 351.5 207.6 L 324 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_124" transform="matrix(1 0 0 1 640 320)" d="M 347.0625 188.25 L 373.3281 188.25 L 379.5 207.6 L 352 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_125" transform="matrix(1 0 0 1 640 320)" d="M 373.8281 188.25 L 400.0938 188.25 L 407.5 207.6 L 380 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_126" transform="matrix(1 0 0 1 640 320)" d="M 400.5938 188.25 L 426.8594 188.25 L 435.5 207.6 L 408 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_127" transform="matrix(1 0 0 1 640 320)" d="M 427.3594 188.25 L 453.625 188.25 L 463.5 207.6 L 436 207.6 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_128" transform="matrix(1 0 0 1 640 320)" d="M -4 2 L 0 -4 L 4 2 Z" fill="#181818" stroke="none"/>
+<path id="hoover_node_129" transform="matrix(1 0 0 1 640 320)" d="M -4 3 L 0 -3 L 4 3 L 2.5 3 L 0 -.5 L -2.5 3 Z" fill="#181818" stroke="none"/>
+<circle id="hoover_palette_0" cx="640" cy="120" r="1" fill="#181818" stroke="#181818" stroke-width="0"/>
+<circle id="hoover_palette_1" cx="640" cy="124" r="1" fill="#363636" stroke="#363636" stroke-width="0"/>
+<circle id="hoover_palette_2" cx="640" cy="128" r="1" fill="#545454" stroke="#545454" stroke-width="0"/>
+<circle id="hoover_palette_3" cx="640" cy="132" r="1" fill="#707070" stroke="#707070" stroke-width="0"/>
+<circle id="hoover_palette_4" cx="640" cy="136" r="1" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0"/>
+<circle id="hoover_palette_5" cx="640" cy="140" r="1" fill="#A6A6A6" stroke="#A6A6A6" stroke-width="0"/>
+<circle id="hoover_palette_6" cx="640" cy="144" r="1" fill="#F0F0F0" stroke="#F0F0F0" stroke-width="0"/>
+<circle id="hoover_palette_7" cx="640" cy="148" r="1" fill="#F0F0F0" stroke="#F0F0F0" stroke-width="0"/>
+<circle id="hoover_palette_8" cx="640" cy="152" r="1" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0"/>
+</g>

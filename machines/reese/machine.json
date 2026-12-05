@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "sdk": "1.2",
+  "kind": "synth",
+  "description": "Pitch-tracked beating saws over a clean sub, with growling grit. Beat: reference Hz at MIDI 36 (65.406 Hz), doubling per octave.",
+  "identity": {
+    "engine": 40,
+    "page": 88
+  },
+  "presetDefaults": {
+    "amp": {
+      "attack": 0,
+      "decay": 6554,
+      "sustain": 29491,
+      "release": 4915
+    }
+  }
+}

@@ -1,0 +1,321 @@
+{
+ "settings": {
+  "defaults": {
+   "level": {
+    "lufs": -17.6,
+    "momentary": -16.9,
+    "peak": -2.1,
+    "rms": -14.1,
+    "crest": 12,
+    "dc": -55.8,
+    "dcOfRms": 0.83,
+    "gain": 0.1,
+    "wetGain": 0.1,
+    "overs": 0
+   },
+   "tail": {
+    "kind": "quiet",
+    "toQuiet": 0,
+    "toZero": null,
+    "floor": -300,
+    "fallPerSecond": 0
+   },
+   "range": {
+    "84": {
+     "level": -13.4,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": -87.6
+    },
+    "96": {
+     "level": -19.4,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": -91.5
+    }
+   }
+  },
+  "preset:Right": {
+   "level": {
+    "lufs": -17.6,
+    "momentary": -16.9,
+    "peak": -2.1,
+    "rms": -14.1,
+    "crest": 12,
+    "dc": -55.8,
+    "dcOfRms": 0.83,
+    "gain": 0.1,
+    "wetGain": 0.1,
+    "overs": 0
+   },
+   "tail": {
+    "kind": "quiet",
+    "toQuiet": 0,
+    "toZero": null,
+    "floor": -300,
+    "fallPerSecond": 0
+   },
+   "range": {
+    "84": {
+     "level": -13.4,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": -87.6
+    },
+    "96": {
+     "level": -19.4,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": -91.5
+    }
+   }
+  },
+  "preset:Left": {
+   "level": {
+    "lufs": -17.6,
+    "momentary": -16.9,
+    "peak": -2,
+    "rms": -14.1,
+    "crest": 12.1,
+    "dc": -55.8,
+    "dcOfRms": 0.83,
+    "gain": 0.1,
+    "wetGain": 0.1,
+    "overs": 0
+   },
+   "tail": {
+    "kind": "quiet",
+    "toQuiet": 0,
+    "toZero": null,
+    "floor": -300,
+    "fallPerSecond": 0
+   },
+   "range": {
+    "84": {
+     "level": -13.4,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": -87.6
+    },
+    "96": {
+     "level": -19.4,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": -91.5
+    }
+   }
+  },
+  "preset:Subtle Right": {
+   "level": {
+    "lufs": -17.6,
+    "momentary": -16.9,
+    "peak": -2,
+    "rms": -14.1,
+    "crest": 12.1,
+    "dc": -55.6,
+    "dcOfRms": 0.84,
+    "gain": 0.1,
+    "wetGain": 0.1,
+    "overs": 0
+   },
+   "tail": {
+    "kind": "quiet",
+    "toQuiet": 0,
+    "toZero": null,
+    "floor": -300,
+    "fallPerSecond": 0
+   },
+   "range": {
+    "84": {
+     "level": -48.7,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": -87.6
+    },
+    "96": {
+     "level": -6.9,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": -91.5
+    }
+   }
+  },
+  "preset:Subtle Left": {
+   "level": {
+    "lufs": -17.5,
+    "momentary": -16.8,
+    "peak": -1.9,
+    "rms": -14.1,
+    "crest": 12.2,
+    "dc": -55.6,
+    "dcOfRms": 0.84,
+    "gain": 0.2,
+    "wetGain": 0.2,
+    "overs": 0
+   },
+   "tail": {
+    "kind": "quiet",
+    "toQuiet": 0,
+    "toZero": null,
+    "floor": -300,
+    "fallPerSecond": 0
+   },
+   "range": {
+    "84": {
+     "level": -48.6,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": -87.6
+    },
+    "96": {
+     "level": -6.9,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": -91.5
+    }
+   }
+  },
+  "max": {
+   "level": {
+    "lufs": -11.7,
+    "momentary": -10.9,
+    "peak": 4,
+    "rms": -8,
+    "crest": 12.1,
+    "dc": -49.2,
+    "dcOfRms": 0.87,
+    "gain": 6,
+    "wetGain": 0,
+    "overs": 0
+   },
+   "tail": {
+    "kind": "quiet",
+    "toQuiet": 0,
+    "toZero": null,
+    "floor": -300,
+    "fallPerSecond": 0
+   },
+   "range": {
+    "84": {
+     "level": -9.2,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": -87.6
+    },
+    "96": {
+     "level": -6.9,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": -91.5
+    }
+   }
+  }
+ },
+ "edges": {
+  "zeros": {
+   "lufs": -17.4,
+   "momentary": -17.4,
+   "peak": -2,
+   "rms": -13.9,
+   "crest": 11.9,
+   "dc": -50.5,
+   "dcOfRms": 1.48,
+   "gain": 0.3,
+   "overs": 0,
+   "asDefaults": false
+  },
+  "edge:haas=0": {
+   "lufs": -17.4,
+   "momentary": -17.4,
+   "peak": -2,
+   "rms": -13.9,
+   "crest": 11.9,
+   "dc": -50.5,
+   "dcOfRms": 1.48,
+   "gain": 0.3,
+   "overs": 0,
+   "asDefaults": false
+  },
+  "edge:haas=1": {
+   "lufs": -17.4,
+   "momentary": -17.4,
+   "peak": -2,
+   "rms": -13.9,
+   "crest": 11.9,
+   "dc": -50.5,
+   "dcOfRms": 1.48,
+   "gain": 0.3,
+   "overs": 0,
+   "asDefaults": false
+  },
+  "edge:dry=0": {
+   "lufs": -17.3,
+   "momentary": -17.3,
+   "peak": -2.1,
+   "rms": -14,
+   "crest": 11.9,
+   "dc": -49.7,
+   "dcOfRms": 1.64,
+   "gain": 0.4,
+   "overs": 0,
+   "asDefaults": true
+  },
+  "edge:dry=1": {
+   "lufs": -11.6,
+   "momentary": -11.6,
+   "peak": 3.7,
+   "rms": -8,
+   "crest": 11.7,
+   "dc": -44.1,
+   "dcOfRms": 1.57,
+   "gain": 6.1,
+   "overs": 0,
+   "asDefaults": false
+  }
+ },
+ "sweeps": {
+  "haas": {
+   "zipper": -0.3,
+   "worstEdge": 0.4,
+   "flatTravel": 10,
+   "flatTravelOthersMax": null
+  },
+  "dry": {
+   "zipper": 0,
+   "worstEdge": -0.5,
+   "flatTravel": 0,
+   "flatTravelOthersMax": null
+  }
+ },
+ "input": {
+  "lufs": -17.7,
+  "momentary": -17,
+  "peak": -2,
+  "rms": -14,
+  "crest": 12.1,
+  "dc": -55.2,
+  "dcOfRms": 0.87
+ },
+ "dryParameter": "dry",
+ "staticEdge": {
+  "edge": 0.3,
+  "worstEdge": -0.9
+ },
+ "kind": "fx",
+ "core": false,
+ "prepared": null,
+ "source": null,
+ "findings": []
+}

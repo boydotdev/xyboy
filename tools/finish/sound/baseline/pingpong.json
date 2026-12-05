@@ -1,0 +1,258 @@
+{
+ "settings": {
+  "defaults": {
+   "level": {
+    "lufs": -16.2,
+    "momentary": -15.5,
+    "peak": -1.5,
+    "rms": -13,
+    "crest": 11.5,
+    "dc": -49.7,
+    "dcOfRms": 1.46,
+    "gain": 1.5,
+    "wetGain": -6.3,
+    "overs": 0
+   },
+   "tail": {
+    "kind": "decaying",
+    "toQuiet": null,
+    "toZero": null,
+    "floor": -64.5,
+    "fallPerSecond": 11.2
+   },
+   "range": {
+    "84": {
+     "level": -300.7,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": null
+    },
+    "96": {
+     "level": -300.7,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": null
+    }
+   }
+  },
+  "max": {
+   "level": {
+    "lufs": -17.7,
+    "momentary": -17,
+    "peak": 0.4,
+    "rms": -14,
+    "crest": 14.4,
+    "dc": -53.7,
+    "dcOfRms": 1.04,
+    "gain": 0,
+    "wetGain": null,
+    "overs": 0
+   },
+   "tail": {
+    "kind": "settles",
+    "toQuiet": null,
+    "toZero": null,
+    "floor": -21.7,
+    "fallPerSecond": 0.5
+   },
+   "range": {
+    "84": {
+     "level": -300.7,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": null
+    },
+    "96": {
+     "level": -300.7,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": null
+    }
+   }
+  }
+ },
+ "edges": {
+  "zeros": {
+   "lufs": -23.6,
+   "momentary": -23.6,
+   "peak": -8,
+   "rms": -20,
+   "crest": 12.1,
+   "dc": -57.1,
+   "dcOfRms": 1.41,
+   "gain": -5.9,
+   "overs": 0,
+   "asDefaults": false
+  },
+  "edge:size=0": {
+   "lufs": -15.7,
+   "momentary": -15.7,
+   "peak": -1.9,
+   "rms": -12.3,
+   "crest": 10.4,
+   "dc": -45.5,
+   "dcOfRms": 2.19,
+   "gain": 2,
+   "overs": 0,
+   "asDefaults": false
+  },
+  "edge:size=1": {
+   "lufs": -17.4,
+   "momentary": -17.4,
+   "peak": -1.9,
+   "rms": -13.9,
+   "crest": 12,
+   "dc": -50.2,
+   "dcOfRms": 1.53,
+   "gain": 0.3,
+   "overs": 0,
+   "asDefaults": false
+  },
+  "edge:fine=0": {
+   "lufs": -16.8,
+   "momentary": -16.8,
+   "peak": -1.9,
+   "rms": -13.6,
+   "crest": 11.7,
+   "dc": -46.4,
+   "dcOfRms": 2.3,
+   "gain": 0.9,
+   "overs": 0,
+   "asDefaults": false
+  },
+  "edge:fine=1": {
+   "lufs": -17.4,
+   "momentary": -17.4,
+   "peak": -1.9,
+   "rms": -13.9,
+   "crest": 12,
+   "dc": -49.3,
+   "dcOfRms": 1.7,
+   "gain": 0.3,
+   "overs": 0,
+   "asDefaults": false
+  },
+  "edge:feedback=0": {
+   "lufs": -17.3,
+   "momentary": -17.3,
+   "peak": -1.9,
+   "rms": -13.2,
+   "crest": 11.3,
+   "dc": -47.1,
+   "dcOfRms": 2.03,
+   "gain": 0.4,
+   "overs": 0,
+   "asDefaults": true
+  },
+  "edge:feedback=1": {
+   "lufs": -17.3,
+   "momentary": -17.3,
+   "peak": -1.9,
+   "rms": -13.2,
+   "crest": 11.3,
+   "dc": -47.1,
+   "dcOfRms": 2.03,
+   "gain": 0.4,
+   "overs": 0,
+   "asDefaults": true
+  },
+  "edge:dry=0": {
+   "lufs": -30.4,
+   "momentary": -30.4,
+   "peak": -8,
+   "rms": -24.4,
+   "crest": 16.4,
+   "dc": -57.4,
+   "dcOfRms": 2.25,
+   "gain": -12.7,
+   "overs": 0,
+   "asDefaults": false
+  },
+  "edge:dry=1": {
+   "lufs": -17.3,
+   "momentary": -17.3,
+   "peak": -1.9,
+   "rms": -13.2,
+   "crest": 11.3,
+   "dc": -47.1,
+   "dcOfRms": 2.03,
+   "gain": 0.4,
+   "overs": 0,
+   "asDefaults": true
+  }
+ },
+ "sweeps": {
+  "size": {
+   "zipper": 0.3,
+   "worstEdge": 2.6,
+   "flatTravel": 80,
+   "flatTravelOthersMax": 100
+  },
+  "fine": {
+   "zipper": 0,
+   "worstEdge": -0.1,
+   "flatTravel": 100,
+   "flatTravelOthersMax": 100
+  },
+  "feedback": {
+   "zipper": 0,
+   "worstEdge": -0.2,
+   "flatTravel": 100,
+   "flatTravelOthersMax": 100
+  },
+  "dry": {
+   "zipper": -0.1,
+   "worstEdge": -0.5,
+   "flatTravel": 0,
+   "flatTravelOthersMax": null
+  }
+ },
+ "input": {
+  "lufs": -17.7,
+  "momentary": -17,
+  "peak": -1.9,
+  "rms": -14,
+  "crest": 12.1,
+  "dc": -54.8,
+  "dcOfRms": 0.91
+ },
+ "dryParameter": "dry",
+ "staticEdge": {
+  "edge": -0.2,
+  "worstEdge": -0.2
+ },
+ "kind": "fx",
+ "core": true,
+ "prepared": null,
+ "source": null,
+ "findings": [
+  {
+   "machine": "pingpong",
+   "sev": 3.07,
+   "setting": "sweep size",
+   "metric": "dead travel",
+   "value": "80% at defaults, 100% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note"
+  },
+  {
+   "machine": "pingpong",
+   "sev": 4.4,
+   "setting": "sweep fine",
+   "metric": "dead travel",
+   "value": "100% at defaults, 100% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note"
+  },
+  {
+   "machine": "pingpong",
+   "sev": 4.4,
+   "setting": "sweep feedback",
+   "metric": "dead travel",
+   "value": "100% at defaults, 100% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note"
+  }
+ ]
+}

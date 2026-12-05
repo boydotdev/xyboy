@@ -1,0 +1,837 @@
+{
+ "settings": {
+  "defaults": {
+   "level": {
+    "lufs": -23.3,
+    "momentary": -22.9,
+    "peak": -10.9,
+    "rms": -21.5,
+    "crest": 10.5,
+    "dc": -85.9,
+    "dcOfRms": 0.06,
+    "overHalf": -4.9
+   },
+   "dc": -76.3,
+   "tail": {
+    "kind": "sustains",
+    "seconds": 1
+   },
+   "range": {
+    "12": {
+     "lufs": -27.6,
+     "peak": -9
+    },
+    "24": {
+     "lufs": -23.3,
+     "peak": -7.5
+    },
+    "36": {
+     "lufs": -22.4,
+     "peak": -9.4
+    },
+    "48": {
+     "lufs": -23.3,
+     "peak": -11.9
+    },
+    "60": {
+     "lufs": -22.2,
+     "peak": -9.9
+    },
+    "72": {
+     "lufs": -21.3,
+     "peak": -12.2
+    },
+    "84": {
+     "lufs": -21,
+     "peak": -11.7,
+     "alias": -46.2,
+     "aliasHz": 15520,
+     "aliasEnergy": -43.7,
+     "nonHarmonic": -10.2
+    },
+    "96": {
+     "lufs": -19.1,
+     "peak": -9.5,
+     "alias": -45.8,
+     "aliasHz": 13496,
+     "aliasEnergy": -48.8,
+     "nonHarmonic": -6.1
+    },
+    "104": {
+     "lufs": -19.7,
+     "peak": -9.8
+    }
+   },
+   "poly": {
+    "voices": 8,
+    "sumPeak": 1.3,
+    "sumLufs": -12.5,
+    "overs": 40,
+    "voiceJump": 0,
+    "independent": true
+   },
+   "clicks": {
+    "on": null,
+    "retrigger": null,
+    "steal": null,
+    "off": null
+   }
+  },
+  "preset:Mentasm": {
+   "level": {
+    "lufs": -23.3,
+    "momentary": -22.9,
+    "peak": -10.9,
+    "rms": -21.5,
+    "crest": 10.5,
+    "dc": -85.9,
+    "dcOfRms": 0.06,
+    "overHalf": -4.9
+   },
+   "dc": -76.3,
+   "tail": {
+    "kind": "sustains",
+    "seconds": 1
+   },
+   "range": {
+    "12": {
+     "lufs": -27.6,
+     "peak": -9
+    },
+    "24": {
+     "lufs": -23.3,
+     "peak": -7.5
+    },
+    "36": {
+     "lufs": -22.4,
+     "peak": -9.4
+    },
+    "48": {
+     "lufs": -23.3,
+     "peak": -11.9
+    },
+    "60": {
+     "lufs": -22.2,
+     "peak": -9.9
+    },
+    "72": {
+     "lufs": -21.3,
+     "peak": -12.2
+    },
+    "84": {
+     "lufs": -21,
+     "peak": -11.7,
+     "alias": -46.2,
+     "aliasHz": 15520,
+     "aliasEnergy": -43.7,
+     "nonHarmonic": -10.2
+    },
+    "96": {
+     "lufs": -19.1,
+     "peak": -9.5,
+     "alias": -45.8,
+     "aliasHz": 13496,
+     "aliasEnergy": -48.8,
+     "nonHarmonic": -6.1
+    },
+    "104": {
+     "lufs": -19.7,
+     "peak": -9.8
+    }
+   },
+   "poly": {
+    "voices": 8,
+    "sumPeak": 1.3,
+    "sumLufs": -12.5,
+    "overs": 40,
+    "voiceJump": 0,
+    "independent": true
+   },
+   "clicks": {
+    "on": null,
+    "retrigger": null,
+    "steal": null,
+    "off": null
+   }
+  },
+  "preset:Dominator": {
+   "level": {
+    "lufs": -21.9,
+    "momentary": -21.6,
+    "peak": -11,
+    "rms": -19.9,
+    "crest": 8.9,
+    "dc": -70.7,
+    "dcOfRms": 0.29,
+    "overHalf": -5
+   },
+   "dc": -65.3,
+   "tail": {
+    "kind": "sustains",
+    "seconds": 1
+   },
+   "range": {
+    "12": {
+     "lufs": -27.4,
+     "peak": -8.9
+    },
+    "24": {
+     "lufs": -22.8,
+     "peak": -7.9
+    },
+    "36": {
+     "lufs": -20.2,
+     "peak": -8.3
+    },
+    "48": {
+     "lufs": -21.3,
+     "peak": -11
+    },
+    "60": {
+     "lufs": -22,
+     "peak": -13.9
+    },
+    "72": {
+     "lufs": -19.9,
+     "peak": -12.1
+    },
+    "84": {
+     "lufs": -19.8,
+     "peak": -11.3,
+     "alias": -46.5,
+     "aliasHz": 15881,
+     "aliasEnergy": -47.5,
+     "nonHarmonic": -18
+    },
+    "96": {
+     "lufs": -18.9,
+     "peak": -12.4,
+     "alias": -39.7,
+     "aliasHz": 10427,
+     "aliasEnergy": -39.2,
+     "nonHarmonic": -16.8
+    },
+    "104": {
+     "lufs": -18.5,
+     "peak": -10.8
+    }
+   },
+   "poly": {
+    "voices": 8,
+    "sumPeak": 0.8,
+    "sumLufs": -12,
+    "overs": 34,
+    "voiceJump": 0,
+    "independent": true
+   },
+   "clicks": {
+    "on": null,
+    "retrigger": null,
+    "steal": null,
+    "off": null
+   }
+  },
+  "preset:Rising": {
+   "level": {
+    "lufs": -23.7,
+    "momentary": -23.2,
+    "peak": -11,
+    "rms": -22.3,
+    "crest": 11.3,
+    "dc": -68.3,
+    "dcOfRms": 0.5,
+    "overHalf": -4.9
+   },
+   "dc": -67.3,
+   "tail": {
+    "kind": "sustains",
+    "seconds": 1
+   },
+   "range": {
+    "12": {
+     "lufs": -27.2,
+     "peak": -6.8
+    },
+    "24": {
+     "lufs": -24.7,
+     "peak": -9
+    },
+    "36": {
+     "lufs": -23.3,
+     "peak": -9.3
+    },
+    "48": {
+     "lufs": -24.1,
+     "peak": -12.7
+    },
+    "60": {
+     "lufs": -23.7,
+     "peak": -13.6
+    },
+    "72": {
+     "lufs": -21.5,
+     "peak": -10.8
+    },
+    "84": {
+     "lufs": -20.9,
+     "peak": -9.6,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": -0.1
+    },
+    "96": {
+     "lufs": -20.1,
+     "peak": -12.6,
+     "alias": 0,
+     "aliasHz": 2051,
+     "aliasEnergy": -2.4,
+     "nonHarmonic": 4.1
+    },
+    "104": {
+     "lufs": -19.4,
+     "peak": -11
+    }
+   },
+   "poly": {
+    "voices": 8,
+    "sumPeak": -0.7,
+    "sumLufs": -13.5,
+    "overs": 0,
+    "voiceJump": 0,
+    "independent": true
+   },
+   "clicks": {
+    "on": null,
+    "retrigger": null,
+    "steal": null,
+    "off": null
+   }
+  },
+  "preset:Pad": {
+   "level": {
+    "lufs": -23.7,
+    "momentary": -23,
+    "peak": -11.9,
+    "rms": -22.4,
+    "crest": 10.5,
+    "dc": -84.6,
+    "dcOfRms": 0.08,
+    "overHalf": -5.9
+   },
+   "dc": -81.2,
+   "tail": {
+    "kind": "sustains",
+    "seconds": 1
+   },
+   "range": {
+    "12": {
+     "lufs": -30.4,
+     "peak": -12
+    },
+    "24": {
+     "lufs": -27.3,
+     "peak": -10.7
+    },
+    "36": {
+     "lufs": -25,
+     "peak": -13
+    },
+    "48": {
+     "lufs": -24.2,
+     "peak": -13.3
+    },
+    "60": {
+     "lufs": -22.1,
+     "peak": -11.7
+    },
+    "72": {
+     "lufs": -21.6,
+     "peak": -9.7
+    },
+    "84": {
+     "lufs": -21.3,
+     "peak": -10.7,
+     "alias": -15.3,
+     "aliasHz": 4091,
+     "aliasEnergy": -19.8,
+     "nonHarmonic": -1.2
+    },
+    "96": {
+     "lufs": -20.5,
+     "peak": -11.1,
+     "alias": -11.8,
+     "aliasHz": 3155,
+     "aliasEnergy": -18.5,
+     "nonHarmonic": 2
+    },
+    "104": {
+     "lufs": -20.7,
+     "peak": -12.3
+    }
+   },
+   "poly": {
+    "voices": 8,
+    "sumPeak": -1.6,
+    "sumLufs": -14.1,
+    "overs": 0,
+    "voiceJump": 0,
+    "independent": true
+   },
+   "clicks": {
+    "on": null,
+    "retrigger": null,
+    "steal": null,
+    "off": null
+   }
+  },
+  "preset:Warehouse": {
+   "level": {
+    "lufs": -22.5,
+    "momentary": -21.9,
+    "peak": -7.4,
+    "rms": -21.3,
+    "crest": 13.8,
+    "dc": -62,
+    "dcOfRms": 0.91,
+    "overHalf": -1.4
+   },
+   "dc": -59,
+   "tail": {
+    "kind": "sustains",
+    "seconds": 1
+   },
+   "range": {
+    "12": {
+     "lufs": -20.9,
+     "peak": -6
+    },
+    "24": {
+     "lufs": -18.8,
+     "peak": -6
+    },
+    "36": {
+     "lufs": -17.3,
+     "peak": -6
+    },
+    "48": {
+     "lufs": -22.2,
+     "peak": -9.4
+    },
+    "60": {
+     "lufs": -22.2,
+     "peak": -15.3
+    },
+    "72": {
+     "lufs": -21.1,
+     "peak": -14
+    },
+    "84": {
+     "lufs": -20.4,
+     "peak": -14,
+     "alias": -27.5,
+     "aliasHz": 4786,
+     "aliasEnergy": -26.4,
+     "nonHarmonic": -8.9
+    },
+    "96": {
+     "lufs": -19.2,
+     "peak": -15.4,
+     "alias": -22.5,
+     "aliasHz": 6228,
+     "aliasEnergy": -23.9,
+     "nonHarmonic": -4.6
+    },
+    "104": {
+     "lufs": -19.1,
+     "peak": -15.7
+    }
+   },
+   "poly": {
+    "voices": 8,
+    "sumPeak": 0.2,
+    "sumLufs": -11.6,
+    "overs": 4,
+    "voiceJump": 0,
+    "independent": true
+   },
+   "clicks": {
+    "on": 0.8,
+    "retrigger": null,
+    "steal": null,
+    "off": null
+   }
+  },
+  "max": {
+   "level": {
+    "lufs": -19.5,
+    "momentary": -19.3,
+    "peak": -6,
+    "rms": -20.5,
+    "crest": 14.4,
+    "dc": -56.1,
+    "dcOfRms": 1.65,
+    "overHalf": 0
+   },
+   "dc": -53.3,
+   "tail": {
+    "kind": "sustains",
+    "seconds": 1
+   },
+   "range": {
+    "12": {
+     "lufs": -16.5,
+     "peak": -6
+    },
+    "24": {
+     "lufs": -18.4,
+     "peak": -6
+    },
+    "36": {
+     "lufs": -19.2,
+     "peak": -6.2
+    },
+    "48": {
+     "lufs": -20.3,
+     "peak": -14
+    },
+    "60": {
+     "lufs": -19.6,
+     "peak": -15.2
+    },
+    "72": {
+     "lufs": -19.4,
+     "peak": -15.3
+    },
+    "84": {
+     "lufs": -18.7,
+     "peak": -15.5,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": 10.4
+    },
+    "96": {
+     "lufs": -19.8,
+     "peak": -17,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": 13.6
+    },
+    "104": {
+     "lufs": -20.5,
+     "peak": -17.8
+    }
+   },
+   "poly": {
+    "voices": 8,
+    "sumPeak": 11.1,
+    "sumLufs": -10.3,
+    "overs": 92,
+    "voiceJump": 0,
+    "independent": true
+   },
+   "clicks": {
+    "on": null,
+    "retrigger": null,
+    "steal": null,
+    "off": null
+   }
+  }
+ },
+ "edges": {
+  "zeros": {
+   "lufs": -14,
+   "momentary": -14,
+   "peak": -7.5,
+   "rms": -12.2,
+   "crest": 4.8,
+   "dc": -51.6,
+   "dcOfRms": 1.07,
+   "overHalf": -1.4,
+   "asDefaults": false
+  },
+  "edge:morph=0": {
+   "lufs": -21.1,
+   "momentary": -21.1,
+   "peak": -9.1,
+   "rms": -19.4,
+   "crest": 10.3,
+   "dc": -82,
+   "dcOfRms": 0.07,
+   "overHalf": -3.1,
+   "asDefaults": false
+  },
+  "edge:morph=1": {
+   "lufs": -23.5,
+   "momentary": -23.5,
+   "peak": -10.1,
+   "rms": -22,
+   "crest": 11.8,
+   "dc": -68.8,
+   "dcOfRms": 0.45,
+   "overHalf": -4.1,
+   "asDefaults": false
+  },
+  "edge:stack=0": {
+   "lufs": -22.5,
+   "momentary": -22.5,
+   "peak": -12.6,
+   "rms": -21.9,
+   "crest": 9.4,
+   "dc": -80.9,
+   "dcOfRms": 0.11,
+   "overHalf": -6.5,
+   "asDefaults": false
+  },
+  "edge:stack=1": {
+   "lufs": -23.5,
+   "momentary": -23.5,
+   "peak": -11.8,
+   "rms": -22.1,
+   "crest": 10.3,
+   "dc": -71,
+   "dcOfRms": 0.36,
+   "overHalf": -5.7,
+   "asDefaults": false
+  },
+  "edge:dive=0": {
+   "lufs": -22.3,
+   "momentary": -22.3,
+   "peak": -7.5,
+   "rms": -19,
+   "crest": 11.5,
+   "dc": -55.6,
+   "dcOfRms": 1.49,
+   "overHalf": -1.5,
+   "asDefaults": false
+  },
+  "edge:dive=1": {
+   "lufs": -22.4,
+   "momentary": -22.4,
+   "peak": -11.5,
+   "rms": -21.7,
+   "crest": 10.2,
+   "dc": -81.8,
+   "dcOfRms": 0.1,
+   "overHalf": -5.4,
+   "asDefaults": false
+  },
+  "edge:ensemble=0": {
+   "lufs": -17.5,
+   "momentary": -17.5,
+   "peak": -7,
+   "rms": -16.2,
+   "crest": 9.2,
+   "dc": -72,
+   "dcOfRms": 0.16,
+   "overHalf": -1,
+   "asDefaults": false
+  },
+  "edge:ensemble=1": {
+   "lufs": -23.3,
+   "momentary": -23.3,
+   "peak": -11.6,
+   "rms": -22.1,
+   "crest": 10.4,
+   "dc": -67.7,
+   "dcOfRms": 0.52,
+   "overHalf": -5.6,
+   "asDefaults": false
+  },
+  "edge:noise=0": {
+   "lufs": -23.1,
+   "momentary": -23.1,
+   "peak": -10.9,
+   "rms": -21.4,
+   "crest": 10.5,
+   "dc": -85.4,
+   "dcOfRms": 0.06,
+   "overHalf": -4.9,
+   "asDefaults": true
+  },
+  "edge:noise=1": {
+   "lufs": -20.1,
+   "momentary": -20.1,
+   "peak": -6,
+   "rms": -20.1,
+   "crest": 14.1,
+   "dc": -91.8,
+   "dcOfRms": 0.03,
+   "overHalf": 0,
+   "asDefaults": false
+  },
+  "edge:haas=0": {
+   "lufs": -23.1,
+   "momentary": -23.1,
+   "peak": -10.9,
+   "rms": -21.4,
+   "crest": 10.5,
+   "dc": -85.4,
+   "dcOfRms": 0.06,
+   "overHalf": -4.9,
+   "asDefaults": true
+  },
+  "edge:haas=1": {
+   "lufs": -23.1,
+   "momentary": -23.1,
+   "peak": -10.9,
+   "rms": -21.4,
+   "crest": 10.5,
+   "dc": -85.4,
+   "dcOfRms": 0.06,
+   "overHalf": -4.9,
+   "asDefaults": true
+  },
+  "edge:drive=0": {
+   "lufs": -23.1,
+   "momentary": -23.1,
+   "peak": -10.9,
+   "rms": -21.4,
+   "crest": 10.5,
+   "dc": -85.4,
+   "dcOfRms": 0.06,
+   "overHalf": -4.9,
+   "asDefaults": true
+  },
+  "edge:drive=1": {
+   "lufs": -19.4,
+   "momentary": -19.4,
+   "peak": -6,
+   "rms": -18.1,
+   "crest": 12.1,
+   "dc": -46.7,
+   "dcOfRms": 3.73,
+   "overHalf": 0,
+   "asDefaults": false
+  }
+ },
+ "sweeps": {
+  "morph": {
+   "zipper": 0,
+   "worstEdge": 1.6,
+   "flatTravel": 30,
+   "flatTravelOthersMax": null
+  },
+  "stack": {
+   "zipper": -2.7,
+   "worstEdge": -1.1,
+   "flatTravel": 10,
+   "flatTravelOthersMax": null
+  },
+  "dive": {
+   "zipper": -2.8,
+   "worstEdge": -4.1,
+   "flatTravel": 30,
+   "flatTravelOthersMax": null
+  },
+  "ensemble": {
+   "zipper": 1.2,
+   "worstEdge": 3.6,
+   "flatTravel": 10,
+   "flatTravelOthersMax": null
+  },
+  "noise": {
+   "zipper": -0.7,
+   "worstEdge": 1.6,
+   "flatTravel": 0,
+   "flatTravelOthersMax": null
+  },
+  "haas": {
+   "zipper": -0.1,
+   "worstEdge": 4.6,
+   "flatTravel": 10,
+   "flatTravelOthersMax": null
+  },
+  "drive": {
+   "zipper": -1.6,
+   "worstEdge": -2.2,
+   "flatTravel": 10,
+   "flatTravelOthersMax": null
+  }
+ },
+ "staticEdge": {
+  "edge": 1.2,
+  "worstEdge": -0.1
+ },
+ "oneShot": false,
+ "kind": "synth",
+ "core": false,
+ "prepared": null,
+ "source": null,
+ "findings": [
+  {
+   "machine": "hoover",
+   "sev": 1.06,
+   "setting": "preset:Dominator",
+   "metric": "aliasing at C7",
+   "value": "-39.7 dB @ 10427 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)"
+  },
+  {
+   "machine": "hoover",
+   "sev": 9,
+   "setting": "preset:Rising",
+   "metric": "aliasing at C7",
+   "value": "0 dB @ 2051 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)"
+  },
+  {
+   "machine": "hoover",
+   "sev": 5.94,
+   "setting": "preset:Pad",
+   "metric": "aliasing at C6",
+   "value": "-15.3 dB @ 4091 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)"
+  },
+  {
+   "machine": "hoover",
+   "sev": 6.64,
+   "setting": "preset:Pad",
+   "metric": "aliasing at C7",
+   "value": "-11.8 dB @ 3155 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)"
+  },
+  {
+   "machine": "hoover",
+   "sev": 0.5,
+   "setting": "preset:Warehouse",
+   "metric": "DC",
+   "value": "-59 dBFS",
+   "why": "offset steals headroom and thumps on gate"
+  },
+  {
+   "machine": "hoover",
+   "sev": 7.7,
+   "setting": "preset:Warehouse",
+   "metric": "click at on",
+   "value": "0.8 dB re RMS",
+   "why": "the voice starts with a step (the OS attack hides it only if attack > 0)"
+  },
+  {
+   "machine": "hoover",
+   "sev": 3.5,
+   "setting": "preset:Warehouse",
+   "metric": "aliasing at C6",
+   "value": "-27.5 dB @ 4786 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)"
+  },
+  {
+   "machine": "hoover",
+   "sev": 4.5,
+   "setting": "preset:Warehouse",
+   "metric": "aliasing at C7",
+   "value": "-22.5 dB @ 6228 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)"
+  },
+  {
+   "machine": "hoover",
+   "sev": 3.35,
+   "setting": "max",
+   "metric": "DC",
+   "value": "-53.3 dBFS",
+   "why": "offset steals headroom and thumps on gate"
+  }
+ ]
+}

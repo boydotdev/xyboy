@@ -1,0 +1,5 @@
+# Milestone (a): boot to a running FreeRTOS scheduler, then show where boot stalls.
+run 400ms
+expect scheduler
+report
+stall

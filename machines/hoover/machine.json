@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "sdk": "1.2",
+  "kind": "synth",
+  "description": "The Alpha Juno hoover: a PWM-saw stacked in octaves, smeared by an ensemble, swooping into every note. Mentasm, Dominator, rave stabs.",
+  "identity": {
+    "engine": 41,
+    "page": 89
+  },
+  "presetDefaults": {
+    "amp": {
+      "attack": 0,
+      "decay": 8192,
+      "sustain": 32767,
+      "release": 8192
+    }
+  }
+}

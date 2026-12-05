@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "sdk": "1.2",
+  "kind": "synth",
+  "description": "A Viperactive sub: a bass wave that plays its own white noise, so the buzz is locked to the note, with drive and a low-pass on the wave alone.",
+  "identity": {
+    "engine": 49,
+    "page": 97
+  },
+  "presetDefaults": {
+    "amp": {
+      "attack": 0,
+      "decay": 6554,
+      "sustain": 32767,
+      "release": 3277
+    }
+  }
+}

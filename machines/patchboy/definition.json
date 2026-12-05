@@ -1,0 +1,247 @@
+{
+  "schema": 1,
+  "id": "patchboy",
+  "name": "Patchboy",
+  "parameters": [
+    {
+      "id": "chords",
+      "label": "Chords",
+      "default": 0.2143,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          "triads",
+          "7ths",
+          "9ths",
+          "sus",
+          "power",
+          "neo",
+          "jazz"
+        ]
+      },
+      "display": "enum"
+    },
+    {
+      "id": "voicing",
+      "label": "Voicing",
+      "default": 0.375,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          "close",
+          "drop2",
+          "open",
+          "spread"
+        ]
+      },
+      "display": "enum"
+    },
+    {
+      "id": "lead",
+      "label": "Lead",
+      "default": 0.9,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "strum",
+      "label": "Strum",
+      "default": 0.2,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "key",
+      "label": "Key",
+      "default": 0.0417,
+      "control": 0,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          "C",
+          "Db",
+          "D",
+          "Eb",
+          "E",
+          "F",
+          "Gb",
+          "G",
+          "Ab",
+          "A",
+          "Bb",
+          "B"
+        ]
+      },
+      "display": "enum"
+    },
+    {
+      "id": "scale",
+      "label": "Scale",
+      "default": 0.1,
+      "control": 1,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          "major",
+          "minor",
+          "dorian",
+          "mixolydian",
+          "harmonic"
+        ]
+      },
+      "display": "enum"
+    },
+    {
+      "id": "out",
+      "label": "Out",
+      "default": 0.0938,
+      "control": 2,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          "t1",
+          "t2",
+          "t3",
+          "t4",
+          "t5",
+          "t6",
+          "t7",
+          "t8",
+          "t9",
+          "t10",
+          "t11",
+          "t12",
+          "t13",
+          "t14",
+          "t15",
+          "t16"
+        ]
+      },
+      "display": "enum"
+    },
+    {
+      "id": "split",
+      "label": "Split",
+      "default": 0.3,
+      "control": 3,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          "chord",
+          "bass chord",
+          "bass chord top",
+          "voices",
+          "layer"
+        ]
+      },
+      "display": "enum"
+    }
+  ],
+  "presets": {
+    "Bass and Pad": {
+      "chords": 0.2143,
+      "voicing": 0.375,
+      "lead": 0.9,
+      "strum": 0.2,
+      "key": 0.0417,
+      "scale": 0.1,
+      "out": 0.0938,
+      "split": 0.3
+    },
+    "Pop Triads": {
+      "chords": 0.0714,
+      "voicing": 0.125,
+      "lead": 0.75,
+      "strum": 0.1,
+      "key": 0.0417,
+      "scale": 0.1,
+      "out": 0.0938,
+      "split": 0.3
+    },
+    "Neo Soul": {
+      "chords": 0.7857,
+      "voicing": 0.375,
+      "lead": 0.9,
+      "strum": 0.35,
+      "key": 0.0417,
+      "scale": 0.1,
+      "out": 0.0938,
+      "split": 0.3
+    },
+    "Jazz Comp": {
+      "chords": 0.9286,
+      "voicing": 0.375,
+      "lead": 1.0,
+      "strum": 0.15,
+      "key": 0.0417,
+      "scale": 0.1,
+      "out": 0.0938,
+      "split": 0.5
+    },
+    "Choir": {
+      "chords": 0.2143,
+      "voicing": 0.625,
+      "lead": 1.0,
+      "strum": 0.0,
+      "key": 0.0417,
+      "scale": 0.1,
+      "out": 0.0938,
+      "split": 0.7
+    },
+    "Power Layer": {
+      "chords": 0.6429,
+      "voicing": 0.125,
+      "lead": 0.0,
+      "strum": 0.0,
+      "key": 0.0417,
+      "scale": 0.1,
+      "out": 0.0938,
+      "split": 0.9
+    },
+    "Sus Strum": {
+      "chords": 0.5,
+      "voicing": 0.875,
+      "lead": 0.6,
+      "strum": 0.75,
+      "key": 0.0417,
+      "scale": 0.1,
+      "out": 0.0938,
+      "split": 0.1
+    },
+    "Minor Drama": {
+      "chords": 0.2143,
+      "voicing": 0.375,
+      "lead": 0.9,
+      "strum": 0.3,
+      "key": 0.0417,
+      "scale": 0.9,
+      "out": 0.0938,
+      "split": 0.5
+    }
+  },
+  "resources": {
+    "voiceBytes": 136,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 180,
+    "outputPeakQ31": 1073741824,
+    "router": 1,
+    "display": {
+      "stateBytes": 308,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 8,
+      "nodes": 100,
+      "texts": 4,
+      "palette": 10
+    }
+  }
+}

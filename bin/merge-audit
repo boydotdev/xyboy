@@ -1,0 +1,395 @@
+#!/usr/bin/env python3
+"""bin/merge-audit [--repo PATH] [--tip REF] [--notes FILE] [--out FILE] [--min-task N]
+
+Hunk-level merge-loss audit (task 2687). For every local task/* and publish/*
+branch from task N (default 2623) on, it takes the branch's own commits: those
+reachable from the branch but not from the commit it was created from (its
+oldest reflog entry, else its merge base with the canonical branch) and not from
+the canonical/upstream base refs, merges excluded. Each hunk of each such commit
+must still be present in TIP:
+
+  contained     every added run of lines appears contiguously in TIP's file
+                (deletion-only hunks: the old block is absent from TIP's file);
+  superseded    a later non-merge commit on the ancestry path changed exactly
+                those lines (git pickaxe on the block) - deliberate rewrite;
+  merge-dropped only a merge commit removed them - needs a note;
+  unexplained   nothing on the history accounts for the difference.
+
+Merge-dropped and unexplained hunks are failures unless --notes (JSON object,
+key "<commit-prefix>" or "<commit-prefix>:<path>", value = explanation) covers
+them. Trivial runs (blank lines and lone punctuation) are not checked.
+Exits 1 when any unexplained loss remains. Run once per repository:
+
+  bin/merge-audit --repo ~/code/xyboy   --tip task/2687 --notes docs/roundup-notes.json
+  bin/merge-audit --repo ~/code/open-xy --tip task/2687 --notes docs/roundup-notes.json
+"""
+import argparse, json, os, re, subprocess, sys
+from collections import OrderedDict
+
+BASE_REFS = ["main", "xyboy", "upstream/staging", "upstream/main"]
+
+
+def git(repo, *args, check=True):
+    p = subprocess.run(["git", "-C", repo, *args], capture_output=True)
+    if check and p.returncode:
+        raise SystemExit(f"git {' '.join(args)}: {p.stderr.decode(errors='replace')}")
+    return p.stdout.decode("utf-8", errors="surrogateescape") if p.returncode == 0 else None
+
+
+def ref_exists(repo, ref):
+    return git(repo, "rev-parse", "--verify", "-q", ref + "^{commit}", check=False) is not None
+
+
+def is_ancestor(repo, a, b):
+    return subprocess.run(["git", "-C", repo, "merge-base", "--is-ancestor", a, b]).returncode == 0
+
+
+def branch_start(repo, branch, bases):
+    log = git(repo, "reflog", "show", "--format=%H %gs", "refs/heads/" + branch, check=False) or ""
+    lines = [l for l in log.splitlines() if l.strip()]
+    if lines:
+        sha, _, msg = lines[-1].partition(" ")
+        if "Created from" in msg and is_ancestor(repo, sha, branch):
+            return sha, msg.split("Created from", 1)[1].strip()
+    for b in bases:
+        mb = git(repo, "merge-base", branch, b, check=False)
+        if mb:
+            return mb.strip(), f"merge-base {b}"
+    return None, "root"
+
+
+def trivial(line):
+    s = line.strip()
+    return not s or (len(s) <= 3 and not re.search(r"[A-Za-z0-9]", s))
+
+
+def parse_patch(text):
+    """Yield (old_path, new_path, binary, hunks); hunk = list of (tag, line)."""
+    files, cur = [], None
+    for raw in text.split("\n"):
+        if raw.startswith("diff --git "):
+            cur = {"old": None, "new": None, "binary": False, "hunks": []}
+            files.append(cur)
+            m = re.match(r"diff --git a/(.*) b/(.*)$", raw)
+            if m:
+                cur["old"], cur["new"] = m.group(1), m.group(2)
+        elif cur is None:
+            continue
+        elif raw.startswith("rename from "):
+            cur["old"] = raw[len("rename from "):]
+        elif raw.startswith("rename to "):
+            cur["new"] = raw[len("rename to "):]
+        elif raw.startswith("--- "):
+            cur["old"] = None if raw == "--- /dev/null" else raw[6:] if raw.startswith("--- a/") else cur["old"]
+        elif raw.startswith("+++ "):
+            cur["new"] = None if raw == "+++ /dev/null" else raw[6:] if raw.startswith("+++ b/") else cur["new"]
+        elif raw.startswith("Binary files ") or raw == "GIT binary patch":
+            cur["binary"] = True
+        elif raw.startswith("@@"):
+            cur["hunks"].append([])
+        elif cur["hunks"] and raw[:1] in (" ", "+", "-"):
+            cur["hunks"][-1].append((raw[0], raw[1:]))
+        elif cur["hunks"] and raw.startswith("\\"):
+            pass
+    return files
+
+
+def runs(hunk, tag):
+    out, run = [], []
+    for t, l in hunk:
+        if t == tag:
+            run.append(l)
+        elif run:
+            out.append(run); run = []
+    if run:
+        out.append(run)
+    return out
+
+
+def norm(line):
+    return " ".join(line.split())
+
+
+def contains(haystack, block):
+    """Block of lines appears contiguously in haystack (whitespace-normalised)."""
+    block = [norm(l) for l in block]
+    hay = [norm(l) for l in haystack]
+    n = len(block)
+    if n == 0:
+        return True
+    first = block[0]
+    for i in range(len(hay) - n + 1):
+        if hay[i] == first and hay[i:i + n] == block:
+            return True
+    return False
+
+
+def in_order(haystack, block):
+    """Every non-trivial line of block appears in haystack, in order (later commits
+    may have inserted lines between them)."""
+    want = [norm(l) for l in block if not trivial(l)]
+    j = 0
+    for l in haystack:
+        if j < len(want) and norm(l) == want[j]:
+            j += 1
+    return j == len(want)
+
+
+class Auditor:
+    def __init__(self, repo, tip, notes):
+        self.repo, self.tip, self.notes = repo, git(repo, "rev-parse", tip).strip(), notes
+        self.files, self.cache = {}, {}
+
+    def tip_lines(self, path):
+        if path not in self.files:
+            out = git(self.repo, "show", f"{self.tip}:{path}", check=False)
+            self.files[path] = None if out is None else out.split("\n")
+        return self.files[path]
+
+    def moved(self, path):
+        """Tip paths with the same file name, longest shared path suffix first
+        (e.g. machines/testsaw/engine.cpp -> research/testsaw/engine.cpp)."""
+        if not hasattr(self, "tree"):
+            self.tree = git(self.repo, "ls-tree", "-r", "--name-only", self.tip).split("\n")
+        parts = path.split("/")
+        def shared(c):
+            q, n = c.split("/"), 0
+            while n < min(len(q), len(parts)) and q[-1 - n] == parts[-1 - n]:
+                n += 1
+            return n
+        cands = [c for c in self.tree if c and c != path and c.rsplit("/", 1)[-1] == parts[-1]]
+        return sorted(cands, key=lambda c: -shared(c))[:3]
+
+    def history(self, commit):
+        """(range args, ancestry?) for commits after COMMIT that lead to TIP."""
+        if is_ancestor(self.repo, commit, self.tip):
+            return ["--ancestry-path", f"{commit}..{self.tip}"]
+        mb = (git(self.repo, "merge-base", commit, self.tip, check=False) or "").strip()
+        return [f"{mb}..{self.tip}"] if mb else [self.tip]
+
+    def removals(self, commit, path):
+        """Oldest-first [(sha, set of normalised removed lines)] of non-merge commits
+        after COMMIT touching PATH (following renames)."""
+        key = (commit, path)
+        if key not in self.cache:
+            out = git(self.repo, "log", "--reverse", "--no-merges", "-M", "--format=@@COMMIT %H", "-p", "-U0",
+                      "--no-color", *self.history(commit), "--", path, *self.moved(path), check=False) or ""
+            res, cur = [], None
+            for l in out.split("\n"):
+                if l.startswith("@@COMMIT "):
+                    cur = (l[9:], set(), set()); res.append(cur)
+                elif cur and l.startswith("-") and not l.startswith("---"):
+                    cur[1].add(norm(l[1:]))
+                elif cur and l.startswith("+") and not l.startswith("+++"):
+                    cur[2].add(norm(l[1:]))
+            self.cache[key] = res
+        return self.cache[key]
+
+    def merges(self, commit, path):
+        key = ("m", commit, path)
+        if key not in self.cache:
+            out = git(self.repo, "log", "--reverse", "--merges", "--full-history", "--format=%H %P",
+                      *self.history(commit), "--", path, check=False) or ""
+            self.cache[key] = [l.split() for l in out.splitlines() if l.strip()]
+        return self.cache[key]
+
+    def file_at(self, rev, path):
+        key = ("f", rev, path)
+        if key not in self.cache:
+            out = git(self.repo, "show", f"{rev}:{path}", check=False)
+            self.cache[key] = None if out is None else set(norm(l) for l in out.split("\n"))
+        return self.cache[key]
+
+    def classify(self, commit, path, block, deleted=False):
+        """Explain why BLOCK (lines COMMIT added to PATH) is absent from TIP, or with
+        DELETED, why lines COMMIT deleted are back."""
+        tip = self.tip_lines(path)
+        if tip is None:  # file moved: judge against its new home
+            tip = next((self.tip_lines(c) for c in self.moved(path)), None)
+        tip = tip or []
+        have = set(norm(l) for l in tip)
+        lines = [norm(l) for l in block if not trivial(l)]
+        pick = [l for l in lines if (l in have) == deleted]
+        absent = bool(pick)
+        if not pick and not deleted:
+            # Every line exists somewhere: take the first that breaks the in-order match.
+            j = 0
+            for l in tip:
+                if j < len(lines) and norm(l) == lines[j]:
+                    j += 1
+            pick = lines[j:j + 1]
+        line = (pick or lines)[0]
+        hist = self.removals(commit, path)
+        for sha, removed, added in hist:
+            if line in (added if deleted else removed):
+                return ("superseded", sha)
+        if not absent:
+            # Lines all still exist but no longer in this order/adjacency: the oldest
+            # later commit that rewrote any of them.
+            for sha, removed, added in hist:
+                if set(lines) & (added if deleted else removed):
+                    return ("superseded", sha)
+        for sha, *parents in self.merges(commit, path):
+            after = self.file_at(sha, path) or set()
+            before = [self.file_at(p, path) or set() for p in parents]
+            if deleted and line in after and not all(line in b for b in before):
+                return ("merge-dropped", sha)
+            if not deleted and line not in after and any(line in b for b in before):
+                return ("merge-dropped", sha)
+        return ("unexplained", None)
+
+    def note(self, commit, path):
+        for key in (f"{commit[:7]}:{path}", commit[:7], f"{commit}:{path}", commit):
+            if key in self.notes:
+                return self.notes[key]
+        for k, v in self.notes.items():
+            c, _, p = k.partition(":")
+            if commit.startswith(c) and (not p or p == path):
+                return v
+        return None
+
+    def audit_commit(self, commit):
+        patch = git(self.repo, "show", "--format=", "-M", "--no-color", "-U3", "--no-ext-diff", commit)
+        results = []
+        for f in parse_patch(patch):
+            path = f["new"] or f["old"]
+            if f["binary"]:
+                if f["new"] is None:
+                    present = self.tip_lines(f["old"]) is not None
+                    st = ("contained", None) if not present else ("unexplained", None)
+                else:
+                    want = (git(self.repo, "rev-parse", f"{commit}:{f['new']}", check=False) or "").strip()
+                    have = (git(self.repo, "rev-parse", f"{self.tip}:{f['new']}", check=False) or "").strip()
+                    if want == have:
+                        st = ("contained", None)
+                    elif not have and any((git(self.repo, "rev-parse", f"{self.tip}:{c}", check=False) or "").strip() == want
+                                          for c in self.moved(f["new"])):
+                        st = ("moved", next(c for c in self.moved(f["new"]) if (git(self.repo, "rev-parse", f"{self.tip}:{c}", check=False) or "").strip() == want))
+                    else:
+                        out = git(self.repo, "log", "--no-merges", "--format=%H", "--ancestry-path",
+                                  f"{commit}..{self.tip}", "--", f["new"], check=False) or ""
+                        shas = out.split()
+                        st = ("superseded", shas[-1]) if shas else ("unexplained", None)
+                results.append((path, "binary", *st))
+                continue
+            if f["new"] is None:  # file deleted by this commit
+                st = ("contained", None) if self.tip_lines(f["old"]) is None else self.classify(
+                    commit, f["old"], [l for h in f["hunks"] for t, l in h if t == "-"][:20], deleted=True)
+                results.append((path, "delete-file", *st))
+                continue
+            lines = self.tip_lines(f["new"])
+            for i, h in enumerate(f["hunks"]):
+                adds = [r for r in runs(h, "+") if not all(trivial(l) for l in r)]
+                if adds:
+                    missing = [r for r in adds if lines is None or not (contains(lines, r) or in_order(lines, r))]
+                    if not missing:
+                        results.append((path, i, "contained", None)); continue
+                    if lines is None:
+                        moved = [c for c in self.moved(path)
+                                 if all(contains(self.tip_lines(c), r) or in_order(self.tip_lines(c), r) for r in adds)]
+                        if moved:
+                            results.append((path, i, "moved", moved[0])); continue
+                    # Classify on the first missing run (with its first non-trivial line as fallback).
+                    st = self.classify(commit, path, [l for r in missing for l in r])
+                    results.append((path, i, *st))
+                else:
+                    dels = [r for r in runs(h, "-") if not all(trivial(l) for l in r)]
+                    if not dels:
+                        results.append((path, i, "contained", None)); continue
+                    old = [l for t, l in h if t in (" ", "-")]
+                    if lines is None or not contains(lines, old):
+                        results.append((path, i, "contained", None)); continue
+                    st = self.classify(commit, path, [l for r in dels for l in r], deleted=True)
+                    results.append((path, i, *st))
+        return results
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--repo", default=".")
+    ap.add_argument("--tip", default="HEAD")
+    ap.add_argument("--notes")
+    ap.add_argument("--out")
+    ap.add_argument("--min-task", type=int, default=2623)
+    a = ap.parse_args()
+    repo = os.path.abspath(os.path.expanduser(a.repo))
+    notes = json.load(open(a.notes)) if a.notes else {}
+    au = Auditor(repo, a.tip, notes)
+    bases = [b for b in BASE_REFS if ref_exists(repo, b)]
+    refs = git(repo, "for-each-ref", "--format=%(refname:short)", "refs/heads/task", "refs/heads/publish").split()
+    def num(r):
+        m = re.match(r"(?:task|publish)/(\d+)", r)
+        return int(m.group(1)) if m else 0
+    refs = sorted([r for r in refs if num(r) >= a.min_task and r != a.tip],
+                  key=lambda r: (num(r), r))
+    name = os.path.basename(repo.rstrip("/"))
+    out = [f"### {name} — tip `{a.tip}` = `{au.tip[:9]}`", "",
+           "| branch | started from | own commits | hunks | status |", "|---|---|---|---|---|"]
+    detail, seen, failures, listed = [], {}, 0, set()
+    for r in refs:
+        start, origin = branch_start(repo, r, bases)
+        excl = [f"^{start}"] if start else []
+        excl += [f"^{b}" for b in bases if b not in ("main", "xyboy") or True]
+        commits = git(repo, "rev-list", "--reverse", "--no-merges", r, *excl).split()
+        counts = OrderedDict(contained=0, superseded=0, noted=0, failed=0)
+        statuses, moves = [], set()
+        for c in commits:
+            if c not in seen:
+                seen[c] = au.audit_commit(c)
+            subj = git(repo, "log", "-1", "--format=%s", c).strip()
+            for path, hunk, st, ref in seen[c]:
+                first = (c, path, hunk) not in listed
+                listed.add((c, path, hunk))
+                if st in ("contained", "moved"):
+                    counts["contained"] += 1
+                    if st == "moved":
+                        moves.add(ref)
+                    continue
+                if st == "superseded":
+                    counts["superseded"] += 1
+                    s = git(repo, "log", "-1", "--format=%h %s", ref).strip()
+                    statuses.append(f"superseded by {ref[:9]}")
+                    if first:
+                        detail.append(f"- {r} `{c[:9]}` {path} #{hunk}: superseded by `{s[:90]}`")
+                    continue
+                n = au.note(c, path)
+                where = f" in merge `{ref[:9]}`" if ref else ""
+                if n:
+                    counts["noted"] += 1
+                    statuses.append(n.split(":")[0])
+                    if first:
+                        detail.append(f"- {r} `{c[:9]}` {path} #{hunk}: {st}{where} — {n}")
+                else:
+                    counts["failed"] += 1; failures += 1
+                    statuses.append("**LOST?**")
+                    detail.append(f"- **{r} `{c[:9]}` ({subj[:60]}) {path} #{hunk}: {st.upper()}{where}**")
+        total = sum(counts.values())
+        if counts["failed"]:
+            status = f"**{counts['failed']} unexplained**"
+        elif not commits:
+            status = "no own commits"
+        else:
+            sup = sorted(set(s for s in statuses if s.startswith("superseded")))
+            others = sorted(set(s for s in statuses if not s.startswith("superseded")))
+            status = "; ".join(["contained"] * (counts["contained"] > 0) + sup + others) or "contained"
+            if moves:
+                status += f" (incl. {len(moves)} file(s) moved, e.g. `{sorted(moves)[0]}`)"
+        out.append(f"| {r} | `{start[:9] if start else '-'}` ({origin}) | {len(commits)} | {total} | {status} |")
+    tally = {}
+    for res in seen.values():
+        for path, hunk, st, ref in res:
+            tally[st] = tally.get(st, 0) + 1
+    out += ["", f"Distinct commits audited: {len(seen)}; hunks: " +
+            ", ".join(f"{k} {v}" for k, v in sorted(tally.items())) +
+            f". Unexplained after notes: **{failures}**.", ""]
+    if detail:
+        out += ["<details><summary>Non-contained hunks</summary>", "", *detail, "", "</details>", ""]
+    text = "\n".join(out)
+    if a.out:
+        open(a.out, "w").write(text)
+    print(text)
+    sys.exit(1 if failures else 0)
+
+
+if __name__ == "__main__":
+    main()

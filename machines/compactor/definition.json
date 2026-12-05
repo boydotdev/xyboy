@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "id": "compactor",
+  "name": "Compactor",
+  "parameters": [
+    {
+      "id": "limit",
+      "label": "Limit",
+      "default": 0.65,
+      "mapping": {
+        "kind": "anchors",
+        "values": [
+          0.0009765625,
+          0.001953125,
+          0.00390625,
+          0.0078125,
+          0.015625,
+          0.03125,
+          0.0625,
+          0.125,
+          0.25,
+          0.5,
+          1
+        ]
+      },
+      "display": "percent"
+    },
+    {
+      "id": "range",
+      "label": "Range",
+      "default": 0.4285714286,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0.25,
+        "maximum": 2
+      },
+      "display": "percent"
+    },
+    {
+      "id": "release",
+      "label": "Release",
+      "default": 0.15,
+      "mapping": {
+        "kind": "power",
+        "maximum": 1,
+        "exponent": 2
+      },
+      "display": "duration"
+    },
+    {
+      "id": "dry",
+      "label": "Dry",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "ahead",
+      "label": "Ahead",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 0.0014512471655328798
+      },
+      "display": "duration"
+    },
+    {
+      "id": "hold",
+      "label": "Hold",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 0.1
+      },
+      "display": "duration"
+    },
+    {
+      "id": "stereo",
+      "label": "Stereo",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "mode",
+      "label": "Mode",
+      "default": 0,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          "Clip",
+          "Duck",
+          "Key",
+          "Bypass"
+        ]
+      },
+      "display": "enum"
+    }
+  ],
+  "presets": {
+    "Peak Clip": {
+      "limit": 0.75,
+      "range": 0.428571,
+      "release": 0.0,
+      "dry": 0,
+      "ahead": 0,
+      "hold": 0,
+      "stereo": 0,
+      "mode": 0
+    },
+    "Soft Catch": {
+      "limit": 0.6,
+      "range": 0.428571,
+      "release": 0.35,
+      "dry": 0,
+      "ahead": 0.5,
+      "hold": 0.15,
+      "stereo": 0,
+      "mode": 0
+    },
+    "Kick Duck": {
+      "limit": 0.65,
+      "range": 0.428571,
+      "release": 0.1,
+      "dry": 0,
+      "ahead": 0,
+      "hold": 0,
+      "stereo": 0,
+      "mode": 0.375
+    },
+    "Smooth Duck": {
+      "limit": 0.6,
+      "range": 0.5,
+      "release": 0.5,
+      "dry": 0,
+      "ahead": 0.5,
+      "hold": 0.15,
+      "stereo": 0,
+      "mode": 0.375
+    },
+    "Key Send": {
+      "limit": 0.65,
+      "range": 0.428571,
+      "release": 0.0,
+      "dry": 1,
+      "ahead": 0,
+      "hold": 0,
+      "stereo": 0,
+      "mode": 0.625
+    },
+    "Bypass": {
+      "limit": 0.65,
+      "range": 0.428571,
+      "release": 0.0,
+      "dry": 0,
+      "ahead": 0,
+      "hold": 0,
+      "stereo": 0,
+      "mode": 0.875
+    }
+  },
+  "resources": {
+    "bufferBytes": 1024,
+    "sidechain": 1
+  }
+}

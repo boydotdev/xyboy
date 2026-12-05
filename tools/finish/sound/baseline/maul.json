@@ -1,0 +1,779 @@
+{
+ "settings": {
+  "defaults": {
+   "level": {
+    "lufs": -14,
+    "momentary": -13.1,
+    "peak": -6.2,
+    "rms": -13.5,
+    "crest": 7.3,
+    "dc": -87.3,
+    "dcOfRms": 0.02,
+    "overHalf": -0.2
+   },
+   "dc": -82.7,
+   "tail": {
+    "kind": "sustains",
+    "seconds": 1
+   },
+   "range": {
+    "12": {
+     "lufs": -18.3,
+     "peak": -7.3
+    },
+    "24": {
+     "lufs": -15.8,
+     "peak": -7
+    },
+    "36": {
+     "lufs": -13.1,
+     "peak": -6.3
+    },
+    "48": {
+     "lufs": -12.2,
+     "peak": -6.2
+    },
+    "60": {
+     "lufs": -12,
+     "peak": -6.2
+    },
+    "72": {
+     "lufs": -13.8,
+     "peak": -7.7
+    },
+    "84": {
+     "lufs": -11.1,
+     "peak": -6.6,
+     "alias": -52.4,
+     "aliasHz": 15838,
+     "aliasEnergy": -47.5,
+     "nonHarmonic": -23.7
+    },
+    "96": {
+     "lufs": -20.9,
+     "peak": -16.2,
+     "alias": -48.7,
+     "aliasHz": 12710,
+     "aliasEnergy": -47.4,
+     "nonHarmonic": -34.9
+    },
+    "104": {
+     "lufs": -9.8,
+     "peak": -7.7
+    }
+   },
+   "poly": {
+    "voices": 8,
+    "sumPeak": 7.6,
+    "sumLufs": -3.3,
+    "overs": 1469,
+    "voiceJump": 0,
+    "independent": true
+   },
+   "clicks": {
+    "on": null,
+    "retrigger": null,
+    "steal": null,
+    "off": null
+   }
+  },
+  "preset:Jawbreaker": {
+   "level": {
+    "lufs": -14,
+    "momentary": -13.1,
+    "peak": -6.2,
+    "rms": -13.5,
+    "crest": 7.3,
+    "dc": -87.3,
+    "dcOfRms": 0.02,
+    "overHalf": -0.2
+   },
+   "dc": -82.7,
+   "tail": {
+    "kind": "sustains",
+    "seconds": 1
+   },
+   "range": {
+    "12": {
+     "lufs": -18.3,
+     "peak": -7.3
+    },
+    "24": {
+     "lufs": -15.8,
+     "peak": -7
+    },
+    "36": {
+     "lufs": -13.1,
+     "peak": -6.3
+    },
+    "48": {
+     "lufs": -12.2,
+     "peak": -6.2
+    },
+    "60": {
+     "lufs": -12,
+     "peak": -6.2
+    },
+    "72": {
+     "lufs": -13.8,
+     "peak": -7.7
+    },
+    "84": {
+     "lufs": -11.1,
+     "peak": -6.6,
+     "alias": -52.4,
+     "aliasHz": 15838,
+     "aliasEnergy": -47.5,
+     "nonHarmonic": -23.7
+    },
+    "96": {
+     "lufs": -20.9,
+     "peak": -16.2,
+     "alias": -48.7,
+     "aliasHz": 12710,
+     "aliasEnergy": -47.4,
+     "nonHarmonic": -34.9
+    },
+    "104": {
+     "lufs": -9.8,
+     "peak": -7.7
+    }
+   },
+   "poly": {
+    "voices": 8,
+    "sumPeak": 7.6,
+    "sumLufs": -3.3,
+    "overs": 1469,
+    "voiceJump": 0,
+    "independent": true
+   },
+   "clicks": {
+    "on": null,
+    "retrigger": null,
+    "steal": null,
+    "off": null
+   }
+  },
+  "preset:Acid Goblin": {
+   "level": {
+    "lufs": -12.9,
+    "momentary": -12.8,
+    "peak": -6.5,
+    "rms": -12.6,
+    "crest": 6.1,
+    "dc": -92.3,
+    "dcOfRms": 0.01,
+    "overHalf": -0.5
+   },
+   "dc": -86,
+   "tail": {
+    "kind": "sustains",
+    "seconds": 1
+   },
+   "range": {
+    "12": {
+     "lufs": -17.2,
+     "peak": -6.6
+    },
+    "24": {
+     "lufs": -15.3,
+     "peak": -6.5
+    },
+    "36": {
+     "lufs": -14.2,
+     "peak": -6.6
+    },
+    "48": {
+     "lufs": -12.8,
+     "peak": -6.9
+    },
+    "60": {
+     "lufs": -11.7,
+     "peak": -7.3
+    },
+    "72": {
+     "lufs": -13.1,
+     "peak": -9.2
+    },
+    "84": {
+     "lufs": -15.7,
+     "peak": -10.3,
+     "alias": -44,
+     "aliasHz": 899,
+     "aliasEnergy": -39.3,
+     "nonHarmonic": -34.8
+    },
+    "96": {
+     "lufs": -20.1,
+     "peak": -10.9,
+     "alias": -43.7,
+     "aliasHz": 14799,
+     "aliasEnergy": -43,
+     "nonHarmonic": -34.8
+    },
+    "104": {
+     "lufs": -10.9,
+     "peak": -8.9
+    }
+   },
+   "poly": {
+    "voices": 8,
+    "sumPeak": 8.3,
+    "sumLufs": -3.1,
+    "overs": 1883,
+    "voiceJump": 0,
+    "independent": true
+   },
+   "clicks": {
+    "on": null,
+    "retrigger": null,
+    "steal": null,
+    "off": null
+   }
+  },
+  "preset:Double Bite": {
+   "level": {
+    "lufs": -13,
+    "momentary": -12.7,
+    "peak": -6,
+    "rms": -12.4,
+    "crest": 6.4,
+    "dc": -82.2,
+    "dcOfRms": 0.03,
+    "overHalf": 0
+   },
+   "dc": -74.9,
+   "tail": {
+    "kind": "sustains",
+    "seconds": 1
+   },
+   "range": {
+    "12": {
+     "lufs": -15.1,
+     "peak": -6
+    },
+    "24": {
+     "lufs": -14,
+     "peak": -6
+    },
+    "36": {
+     "lufs": -12.8,
+     "peak": -6
+    },
+    "48": {
+     "lufs": -12.4,
+     "peak": -6
+    },
+    "60": {
+     "lufs": -13.1,
+     "peak": -6
+    },
+    "72": {
+     "lufs": -12.2,
+     "peak": -6
+    },
+    "84": {
+     "lufs": -13.8,
+     "peak": -6.5,
+     "alias": -40.1,
+     "aliasHz": 14799,
+     "aliasEnergy": -31.9,
+     "nonHarmonic": -26.1
+    },
+    "96": {
+     "lufs": -19.9,
+     "peak": -13.5,
+     "alias": -37.1,
+     "aliasHz": 14799,
+     "aliasEnergy": -33.3,
+     "nonHarmonic": -28.9
+    },
+    "104": {
+     "lufs": -8.8,
+     "peak": -6.7
+    }
+   },
+   "poly": {
+    "voices": 8,
+    "sumPeak": 7.9,
+    "sumLufs": -4.3,
+    "overs": 949,
+    "voiceJump": 0,
+    "independent": true
+   },
+   "clicks": {
+    "on": null,
+    "retrigger": null,
+    "steal": null,
+    "off": null
+   }
+  },
+  "max": {
+   "level": {
+    "lufs": -9.5,
+    "momentary": -9.2,
+    "peak": -6,
+    "rms": -10.5,
+    "crest": 4.5,
+    "dc": -80.6,
+    "dcOfRms": 0.03,
+    "overHalf": 0
+   },
+   "dc": -71.1,
+   "tail": {
+    "kind": "sustains",
+    "seconds": 1
+   },
+   "range": {
+    "12": {
+     "lufs": -15.4,
+     "peak": -6
+    },
+    "24": {
+     "lufs": -13.1,
+     "peak": -6
+    },
+    "36": {
+     "lufs": -11.4,
+     "peak": -6
+    },
+    "48": {
+     "lufs": -9.9,
+     "peak": -6
+    },
+    "60": {
+     "lufs": -10.1,
+     "peak": -6
+    },
+    "72": {
+     "lufs": -12,
+     "peak": -6
+    },
+    "84": {
+     "lufs": -13.9,
+     "peak": -6,
+     "alias": -18.9,
+     "aliasHz": 11660,
+     "aliasEnergy": -11.2,
+     "nonHarmonic": -8.7
+    },
+    "96": {
+     "lufs": -11.6,
+     "peak": -7.2,
+     "alias": -24.2,
+     "aliasHz": 12705,
+     "aliasEnergy": -21.3,
+     "nonHarmonic": -16
+    },
+    "104": {
+     "lufs": -6.2,
+     "peak": -6
+    }
+   },
+   "poly": {
+    "voices": 8,
+    "sumPeak": 8.9,
+    "sumLufs": -1.1,
+    "overs": 2208,
+    "voiceJump": 0,
+    "independent": true
+   },
+   "clicks": {
+    "on": null,
+    "retrigger": null,
+    "steal": -0.6,
+    "off": null
+   }
+  }
+ },
+ "edges": {
+  "zeros": {
+   "lufs": -18,
+   "momentary": -18,
+   "peak": -8.7,
+   "rms": -16.8,
+   "crest": 8,
+   "dc": -77.2,
+   "dcOfRms": 0.1,
+   "overHalf": -2.7,
+   "asDefaults": false
+  },
+  "edge:bite=0": {
+   "lufs": -12.1,
+   "momentary": -12.1,
+   "peak": -6.5,
+   "rms": -11.7,
+   "crest": 5.2,
+   "dc": -84,
+   "dcOfRms": 0.02,
+   "overHalf": -0.5,
+   "asDefaults": false
+  },
+  "edge:bite=1": {
+   "lufs": -10.6,
+   "momentary": -10.6,
+   "peak": -6.2,
+   "rms": -10.4,
+   "crest": 4.2,
+   "dc": -66.2,
+   "dcOfRms": 0.16,
+   "overHalf": -0.1,
+   "asDefaults": false
+  },
+  "edge:jaw=0": {
+   "lufs": -13.5,
+   "momentary": -13.5,
+   "peak": -6.2,
+   "rms": -13.5,
+   "crest": 7.3,
+   "dc": -69.1,
+   "dcOfRms": 0.17,
+   "overHalf": -0.2,
+   "asDefaults": false
+  },
+  "edge:jaw=1": {
+   "lufs": -13.2,
+   "momentary": -13.2,
+   "peak": -6.2,
+   "rms": -13.5,
+   "crest": 7.4,
+   "dc": -72.4,
+   "dcOfRms": 0.11,
+   "overHalf": -0.1,
+   "asDefaults": false
+  },
+  "edge:motion=0": {
+   "lufs": -14.1,
+   "momentary": -14.1,
+   "peak": -6.2,
+   "rms": -13.7,
+   "crest": 7.4,
+   "dc": -68.4,
+   "dcOfRms": 0.18,
+   "overHalf": -0.2,
+   "asDefaults": false
+  },
+  "edge:motion=1": {
+   "lufs": -13.7,
+   "momentary": -13.7,
+   "peak": -6.3,
+   "rms": -13.2,
+   "crest": 6.9,
+   "dc": -65.9,
+   "dcOfRms": 0.23,
+   "overHalf": -0.2,
+   "asDefaults": false
+  },
+  "edge:crush=0": {
+   "lufs": -13.6,
+   "momentary": -13.6,
+   "peak": -7,
+   "rms": -12.6,
+   "crest": 5.7,
+   "dc": -68.9,
+   "dcOfRms": 0.15,
+   "overHalf": -0.9,
+   "asDefaults": false
+  },
+  "edge:crush=1": {
+   "lufs": -12.1,
+   "momentary": -12.1,
+   "peak": -6,
+   "rms": -11.6,
+   "crest": 5.5,
+   "dc": -69.5,
+   "dcOfRms": 0.13,
+   "overHalf": 0,
+   "asDefaults": false
+  },
+  "edge:ratio=x0.5": {
+   "lufs": -12.9,
+   "momentary": -12.9,
+   "peak": -6,
+   "rms": -12.7,
+   "crest": 6.6,
+   "dc": -58,
+   "dcOfRms": 0.54,
+   "overHalf": 0,
+   "asDefaults": false
+  },
+  "edge:ratio=x1": {
+   "lufs": -11.9,
+   "momentary": -11.9,
+   "peak": -6.2,
+   "rms": -11.5,
+   "crest": 5.3,
+   "dc": -62.1,
+   "dcOfRms": 0.3,
+   "overHalf": -0.2,
+   "asDefaults": false
+  },
+  "edge:ratio=x1.5": {
+   "lufs": -12.8,
+   "momentary": -12.8,
+   "peak": -6.1,
+   "rms": -12.4,
+   "crest": 6.4,
+   "dc": -60.8,
+   "dcOfRms": 0.38,
+   "overHalf": 0,
+   "asDefaults": false
+  },
+  "edge:ratio=x2": {
+   "lufs": -13.1,
+   "momentary": -13.1,
+   "peak": -6.2,
+   "rms": -13.1,
+   "crest": 6.9,
+   "dc": -68.4,
+   "dcOfRms": 0.17,
+   "overHalf": -0.2,
+   "asDefaults": true
+  },
+  "edge:ratio=x3": {
+   "lufs": -11.8,
+   "momentary": -11.8,
+   "peak": -6.2,
+   "rms": -11.5,
+   "crest": 5.2,
+   "dc": -59.6,
+   "dcOfRms": 0.39,
+   "overHalf": -0.2,
+   "asDefaults": false
+  },
+  "edge:ratio=x4": {
+   "lufs": -11.3,
+   "momentary": -11.3,
+   "peak": -6.2,
+   "rms": -10.9,
+   "crest": 4.7,
+   "dc": -64.8,
+   "dcOfRms": 0.2,
+   "overHalf": -0.2,
+   "asDefaults": false
+  },
+  "edge:ratio=x6": {
+   "lufs": -11,
+   "momentary": -11,
+   "peak": -6.2,
+   "rms": -10.8,
+   "crest": 4.7,
+   "dc": -69.9,
+   "dcOfRms": 0.11,
+   "overHalf": -0.1,
+   "asDefaults": false
+  },
+  "edge:ratio=x8": {
+   "lufs": -11.3,
+   "momentary": -11.3,
+   "peak": -6.2,
+   "rms": -11.5,
+   "crest": 5.2,
+   "dc": -71.6,
+   "dcOfRms": 0.1,
+   "overHalf": -0.2,
+   "asDefaults": false
+  },
+  "edge:throat=0": {
+   "lufs": -13,
+   "momentary": -13,
+   "peak": -6.2,
+   "rms": -12.6,
+   "crest": 6.4,
+   "dc": -69.3,
+   "dcOfRms": 0.15,
+   "overHalf": -0.2,
+   "asDefaults": false
+  },
+  "edge:throat=1": {
+   "lufs": -12.6,
+   "momentary": -12.6,
+   "peak": -6.2,
+   "rms": -13.3,
+   "crest": 7.1,
+   "dc": -67.1,
+   "dcOfRms": 0.2,
+   "overHalf": -0.2,
+   "asDefaults": false
+  },
+  "edge:shape=jab": {
+   "lufs": -14.2,
+   "momentary": -14.2,
+   "peak": -6.3,
+   "rms": -13.7,
+   "crest": 7.5,
+   "dc": -68.8,
+   "dcOfRms": 0.18,
+   "overHalf": -0.2,
+   "asDefaults": false
+  },
+  "edge:shape=yowl": {
+   "lufs": -13.1,
+   "momentary": -13.1,
+   "peak": -6.2,
+   "rms": -13.1,
+   "crest": 6.9,
+   "dc": -68.4,
+   "dcOfRms": 0.17,
+   "overHalf": -0.2,
+   "asDefaults": true
+  },
+  "edge:shape=twice": {
+   "lufs": -13.3,
+   "momentary": -13.3,
+   "peak": -6.2,
+   "rms": -13.3,
+   "crest": 7.1,
+   "dc": -68.4,
+   "dcOfRms": 0.17,
+   "overHalf": -0.2,
+   "asDefaults": false
+  },
+  "edge:shape=hold": {
+   "lufs": -10.5,
+   "momentary": -10.5,
+   "peak": -6.1,
+   "rms": -11.3,
+   "crest": 5.2,
+   "dc": -68.4,
+   "dcOfRms": 0.14,
+   "overHalf": -0.1,
+   "asDefaults": false
+  },
+  "edge:sub=0": {
+   "lufs": -11.8,
+   "momentary": -11.8,
+   "peak": -7.9,
+   "rms": -11.9,
+   "crest": 4,
+   "dc": -115.5,
+   "dcOfRms": 0,
+   "overHalf": -1.9,
+   "asDefaults": false
+  },
+  "edge:sub=1": {
+   "lufs": -12.7,
+   "momentary": -12.7,
+   "peak": -6,
+   "rms": -12.2,
+   "crest": 6.2,
+   "dc": -62,
+   "dcOfRms": 0.32,
+   "overHalf": 0,
+   "asDefaults": false
+  }
+ },
+ "sweeps": {
+  "bite": {
+   "zipper": 1.1,
+   "worstEdge": 3.1,
+   "flatTravel": 10,
+   "flatTravelOthersMax": null
+  },
+  "jaw": {
+   "zipper": 0.5,
+   "worstEdge": 0.4,
+   "flatTravel": 20,
+   "flatTravelOthersMax": null
+  },
+  "motion": {
+   "zipper": -0.2,
+   "worstEdge": 0,
+   "flatTravel": 20,
+   "flatTravelOthersMax": null
+  },
+  "crush": {
+   "zipper": -1.4,
+   "worstEdge": -1,
+   "flatTravel": 0,
+   "flatTravelOthersMax": null
+  },
+  "throat": {
+   "zipper": 0.6,
+   "worstEdge": 0.5,
+   "flatTravel": 10,
+   "flatTravelOthersMax": null
+  },
+  "sub": {
+   "zipper": 0,
+   "worstEdge": -0.9,
+   "flatTravel": 10,
+   "flatTravelOthersMax": null
+  }
+ },
+ "staticEdge": {
+  "edge": 0.1,
+  "worstEdge": -1.1
+ },
+ "oneShot": false,
+ "kind": "synth",
+ "core": false,
+ "prepared": null,
+ "source": null,
+ "findings": [
+  {
+   "machine": "maul",
+   "sev": 0.2,
+   "setting": "preset:Acid Goblin",
+   "metric": "aliasing at C6",
+   "value": "-44 dB @ 899 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)"
+  },
+  {
+   "machine": "maul",
+   "sev": 0.26,
+   "setting": "preset:Acid Goblin",
+   "metric": "aliasing at C7",
+   "value": "-43.7 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)"
+  },
+  {
+   "machine": "maul",
+   "sev": 0.98,
+   "setting": "preset:Double Bite",
+   "metric": "aliasing at C6",
+   "value": "-40.1 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)"
+  },
+  {
+   "machine": "maul",
+   "sev": 1.58,
+   "setting": "preset:Double Bite",
+   "metric": "aliasing at C7",
+   "value": "-37.1 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)"
+  },
+  {
+   "machine": "maul",
+   "sev": 7.35,
+   "setting": "max",
+   "metric": "click at steal",
+   "value": "-0.6 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself"
+  },
+  {
+   "machine": "maul",
+   "sev": 5.22,
+   "setting": "max",
+   "metric": "aliasing at C6",
+   "value": "-18.9 dB @ 11660 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)"
+  },
+  {
+   "machine": "maul",
+   "sev": 4.16,
+   "setting": "max",
+   "metric": "aliasing at C7",
+   "value": "-24.2 dB @ 12705 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)"
+  },
+  {
+   "machine": "maul",
+   "sev": 1.83,
+   "setting": "presets",
+   "metric": "level vs core",
+   "value": "+7.7 LU",
+   "why": "median preset loudness (loudest 400 ms) vs the core synths' median"
+  }
+ ]
+}

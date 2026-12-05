@@ -1,0 +1,17 @@
+#!/bin/bash
+# Reproduce the old round-join failure, then exercise bevelled strokes.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+timeline='length 0.2; 0.05 on C2; 0.05-0.15 ramp bite 0 1; 0.05-0.15 ramp jaw 0 1; 0.05-0.15 ramp crush 0 1; 0.05-0.15 ramp ratio 0 1'
+log=$(mktemp "${TMPDIR:-/private/tmp}/maul-renderer.XXXXXX")
+trap 'rm -f "$log"' EXIT
+if node tools/screens/stock-paths.mjs < tools/screens/fixtures/maul-round-failure.json >"$log" 2>&1; then
+  echo 'Expected the old round-join pose to exceed the stock raster limit' >&2
+  exit 1
+fi
+rg -q 'stock log: alloc failed, too many blocks.*args 128, 128' "$log"
+echo 'Original round-join pose: reproduced stock raster limit'
+PATH_JOIN=2 node tools/screens/stock-paths.mjs < tools/screens/fixtures/maul-round-failure.json >"$log"
+echo 'Same pose with bevel joins: passed'
+./bin/check-stock-paths machines/maul "$timeline" >"$log"
+tail -1 "$log"

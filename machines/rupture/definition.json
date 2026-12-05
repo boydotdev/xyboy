@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "id": "rupture",
+  "name": "Rupture",
+  "parameters": [
+    {
+      "id": "metal",
+      "label": "Metal",
+      "default": 0.65,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "tear",
+      "label": "Tear",
+      "default": 0.55,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "strike",
+      "label": "Strike",
+      "default": 0.5,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 20,
+        "maximum": 1200
+      },
+      "display": "duration"
+    },
+    {
+      "id": "heat",
+      "label": "Heat",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 24
+      },
+      "display": "ratio"
+    },
+    {
+      "id": "hollow",
+      "label": "Hollow",
+      "default": 0.25,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          "neg",
+          "pos"
+        ]
+      },
+      "display": "enum",
+      "control": 0
+    },
+    {
+      "id": "body",
+      "label": "Body",
+      "default": 0.5833,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          "x1",
+          "x2",
+          "x3",
+          "x4",
+          "x6",
+          "x8"
+        ]
+      },
+      "display": "enum",
+      "control": 1
+    },
+    {
+      "id": "pattern",
+      "label": "Pattern",
+      "default": 0.125,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          "slam",
+          "twice",
+          "roll",
+          "ring"
+        ]
+      },
+      "display": "enum",
+      "control": 2
+    },
+    {
+      "id": "sub",
+      "label": "Sub",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent",
+      "control": 3
+    }
+  ],
+  "presets": {
+    "Scrap Cannon": {
+      "metal": 0.65,
+      "tear": 0.55,
+      "strike": 0.5,
+      "heat": 0.5,
+      "hollow": 0.25,
+      "body": 0.5833,
+      "pattern": 0.125,
+      "sub": 0.5
+    },
+    "Rivet Knock": {
+      "metal": 0.2,
+      "tear": 0.3,
+      "strike": 0.35,
+      "heat": 0.33,
+      "hollow": 0.25,
+      "body": 0.0833,
+      "pattern": 0.125,
+      "sub": 0.5
+    },
+    "Bell Plate": {
+      "metal": 0.8,
+      "tear": 0.25,
+      "strike": 0.55,
+      "heat": 0.25,
+      "hollow": 0.75,
+      "body": 0.25,
+      "pattern": 0.125,
+      "sub": 0.4
+    },
+    "Faceplate": {
+      "metal": 0.85,
+      "tear": 0.35,
+      "strike": 0.6446,
+      "heat": 0.75,
+      "hollow": 0.75,
+      "body": 0.4167,
+      "pattern": 0.375,
+      "sub": 0.5833
+    },
+    "Tin Drone": {
+      "metal": 0.75,
+      "tear": 0.4,
+      "strike": 0.6,
+      "heat": 0.5,
+      "hollow": 0.25,
+      "body": 0.5833,
+      "pattern": 0.875,
+      "sub": 0.5
+    },
+    "Laser Teeth": {
+      "metal": 0.5,
+      "tear": 0.95,
+      "strike": 0.2879,
+      "heat": 0.5,
+      "hollow": 0.25,
+      "body": 0.9167,
+      "pattern": 0.625,
+      "sub": 0.4167
+    }
+  },
+  "resources": {
+    "voiceBytes": 1120,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 260,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 21,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+"""Restore and verify xyboy's optional Tailscale Serve endpoint."""
+import json
+import os
+import subprocess
+import urllib.request
+
+expected_host = os.environ.get('XYBOY_TAILNET_HOST', '').strip()
+if not expected_host:
+    raise SystemExit('Set XYBOY_TAILNET_HOST (e.g. host.tailnet.ts.net) to configure Tailscale Serve.')
+
+cli = '/Applications/Tailscale.app/Contents/MacOS/Tailscale'
+status = json.loads(subprocess.check_output([cli, 'status', '--json'], text=True))
+if status.get('BackendState') != 'Running':
+    raise SystemExit('Local builder is published, but Tailscale is not Running. Restore Tailscale, then run bin/ensure-tailnet.')
+name = status.get('Self', {}).get('DNSName', '').rstrip('.')
+if name != expected_host:
+    raise SystemExit(f'Refusing to publish on unexpected tailnet identity: {name!r}')
+with urllib.request.urlopen('http://127.0.0.1:4861/kit.json', timeout=5) as response:
+    expected = response.read()
+subprocess.run([cli, 'serve', '--bg', '--https=8461', 'http://127.0.0.1:4861'], check=True)
+with urllib.request.urlopen(f'https://{expected_host}:8461/kit.json', timeout=15) as response:
+    if response.read() != expected:
+        raise SystemExit('Tailnet collection does not match the loopback service')
+print(f'Verified https://{expected_host}:8461/#preview/machines')

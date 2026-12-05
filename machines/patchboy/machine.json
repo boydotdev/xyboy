@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "sdk": "1.2",
+  "kind": "synth",
+  "description": "A chord player: each key plays its own voice-led chord, and the chord's notes go to other tracks (root to a bass track, the rest to a pad), MIDI out included.",
+  "identity": {
+    "engine": 46,
+    "page": 94
+  },
+  "sources": [
+    "router.cpp"
+  ],
+  "presetDefaults": {
+    "amp": {
+      "attack": 0,
+      "decay": 16384,
+      "sustain": 26214,
+      "release": 6554
+    }
+  }
+}

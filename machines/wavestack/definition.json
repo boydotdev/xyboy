@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "id": "wavestack",
+  "name": "Wavestack",
+  "parameters": [
+    {
+      "id": "table",
+      "label": "Table",
+      "default": 0.03125,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "position",
+      "label": "Position",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "warp",
+      "label": "Warp",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "unison",
+      "label": "Unison",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "mode",
+      "label": "LFO",
+      "default": 0.0,
+      "control": 0,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          "off",
+          "sub",
+          "sub2",
+          "loop+",
+          "loop",
+          "pump",
+          "once+",
+          "env",
+          "once"
+        ]
+      },
+      "display": "enum"
+    },
+    {
+      "id": "rate",
+      "label": "Rate",
+      "default": 0.5,
+      "control": 1,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 0.05,
+        "maximum": 20
+      },
+      "display": "percent"
+    },
+    {
+      "id": "depth",
+      "label": "Depth",
+      "default": 0.75,
+      "control": 2,
+      "mapping": {
+        "kind": "linear",
+        "minimum": -1,
+        "maximum": 1
+      },
+      "display": "bipolar"
+    },
+    {
+      "id": "start",
+      "label": "Start",
+      "default": 0.0,
+      "control": 3,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    }
+  ],
+  "presets": {
+    "Init Saw": {
+      "table": 0.03125,
+      "position": 0.5,
+      "warp": 0,
+      "unison": 0,
+      "mode": 0.0,
+      "rate": 0.4,
+      "depth": 0.5,
+      "start": 0.0
+    },
+    "Super Saw": {
+      "table": 0.03125,
+      "position": 0.5,
+      "warp": 0,
+      "unison": 1,
+      "mode": 0.0,
+      "rate": 0.4,
+      "depth": 0.5,
+      "start": 0.0
+    },
+    "Sync Lead": {
+      "table": 0.03125,
+      "position": 0.55,
+      "warp": 0.4,
+      "unison": 0.2,
+      "mode": 0.0,
+      "rate": 0.4,
+      "depth": 0.5,
+      "start": 0.0
+    },
+    "PWM Pad": {
+      "table": 0.09375,
+      "position": 0.35,
+      "warp": 0.25,
+      "unison": 0.65,
+      "mode": 0.0,
+      "rate": 0.4,
+      "depth": 0.5,
+      "start": 0.0
+    },
+    "Vox Lead": {
+      "table": 0.15625,
+      "position": 0.3,
+      "warp": 0.35,
+      "unison": 0.2,
+      "mode": 0.0,
+      "rate": 0.4,
+      "depth": 0.5,
+      "start": 0.0
+    },
+    "Harmonic Sweep": {
+      "table": 0.21875,
+      "position": 0.5,
+      "warp": 0.1,
+      "unison": 0.35,
+      "mode": 0.0,
+      "rate": 0.4,
+      "depth": 0.5,
+      "start": 0.0
+    },
+    "Bit Crush": {
+      "table": 0.28125,
+      "position": 0.3,
+      "warp": 0.55,
+      "unison": 0,
+      "mode": 0.0,
+      "rate": 0.4,
+      "depth": 0.5,
+      "start": 0.0
+    },
+    "Growl Bass": {
+      "table": 0.34375,
+      "position": 0.6,
+      "warp": 0.45,
+      "unison": 0.25,
+      "mode": 0.0,
+      "rate": 0.4,
+      "depth": 0.5,
+      "start": 0.0
+    },
+    "Glass Bells": {
+      "table": 0.40625,
+      "position": 0.5,
+      "warp": 0.25,
+      "unison": 0.3,
+      "mode": 0.0,
+      "rate": 0.4,
+      "depth": 0.5,
+      "start": 0.0
+    },
+    "Folded": {
+      "table": 0.46875,
+      "position": 0.4,
+      "warp": 0.3,
+      "unison": 0,
+      "mode": 0.0,
+      "rate": 0.4,
+      "depth": 0.5,
+      "start": 0.0
+    },
+    "Wah Pad": {
+      "table": 0.09375,
+      "position": 0.35,
+      "warp": 0.0,
+      "unison": 0.6,
+      "mode": 0.5,
+      "rate": 0.42,
+      "depth": 0.85,
+      "start": 0.0
+    },
+    "Pluck": {
+      "table": 0.03125,
+      "position": 0.5,
+      "warp": 0.2,
+      "unison": 0.0,
+      "mode": 0.9,
+      "rate": 0.55,
+      "depth": 0.92,
+      "start": 0.0
+    },
+    "Swell": {
+      "table": 0.09375,
+      "position": 0.4,
+      "warp": 0.0,
+      "unison": 0.8,
+      "mode": 0.9,
+      "rate": 0.2,
+      "depth": 0.1,
+      "start": 0.0
+    },
+    "Sub Saw": {
+      "table": 0.03125,
+      "position": 0.5,
+      "warp": 0.0,
+      "unison": 0.45,
+      "mode": 0.1667,
+      "rate": 0.4,
+      "depth": 0.5,
+      "start": 0.0
+    },
+    "Sub Pluck": {
+      "table": 0.03125,
+      "position": 0.5,
+      "warp": 0.2,
+      "unison": 0.0,
+      "mode": 0.8333,
+      "rate": 0.55,
+      "depth": 0.92,
+      "start": 0.0
+    },
+    "Pump Pad": {
+      "table": 0.09375,
+      "position": 0.35,
+      "warp": 0.0,
+      "unison": 0.6,
+      "mode": 0.6111,
+      "rate": 0.6,
+      "depth": 0.7,
+      "start": 0.0
+    }
+  },
+  "resources": {
+    "voiceBytes": 4172,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 76,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 206,
+      "texts": 4,
+      "palette": 13
+    }
+  }
+}

@@ -1,0 +1,2667 @@
+{
+ "coreReference": {
+  "lufs": -20.6,
+  "sumPeak": 12
+ },
+ "thresholds": {
+  "overHalf": 0.1,
+  "dc": -60,
+  "click": -30,
+  "offClick": -30,
+  "zipper": 3,
+  "worstEdge": 12,
+  "line": -45,
+  "nonHarm": -30,
+  "jump": 1,
+  "spread": 6,
+  "flat": 34,
+  "coreGap": 4,
+  "sumOver": 0
+ },
+ "machines": {
+  "compactor": {
+   "kind": "fx",
+   "core": false,
+   "inputLufs": -17.7,
+   "defaultsGain": -12.1,
+   "peak": 4,
+   "tail": "quiet",
+   "toQuiet": 0,
+   "alias": -44.4,
+   "zipper": 0.2,
+   "findings": 5
+  },
+  "hoover": {
+   "kind": "synth",
+   "core": false,
+   "defaultsLufs": -23.3,
+   "defaultsMomentary": -22.9,
+   "presetMomentaryMin": -23.2,
+   "presetMomentaryMax": -21.6,
+   "presetMin": -23.7,
+   "presetMax": -21.9,
+   "spread": 1.8,
+   "peak": -6,
+   "crest": 10.5,
+   "dc": -53.3,
+   "clickOn": 0.8,
+   "clickRetrig": null,
+   "clickSteal": null,
+   "clickOff": null,
+   "zipper": 1.2,
+   "alias": 0,
+   "lowToC3": 0,
+   "tail": "sustains",
+   "sumPeak": 11.1,
+   "voiceJump": 0,
+   "findings": 9
+  },
+  "lab808": {
+   "kind": "synth",
+   "core": false,
+   "defaultsLufs": -19.9,
+   "defaultsMomentary": -16,
+   "presetMomentaryMin": -19.6,
+   "presetMomentaryMax": -12.9,
+   "presetMin": -22,
+   "presetMax": -13.2,
+   "spread": 8.8,
+   "peak": -8.4,
+   "crest": 8.9,
+   "dc": -66,
+   "clickOn": null,
+   "clickRetrig": null,
+   "clickSteal": 2.2,
+   "clickOff": null,
+   "zipper": 4.7,
+   "alias": -41.9,
+   "lowToC3": -6.8,
+   "tail": "sustains",
+   "sumPeak": 7.6,
+   "voiceJump": 0,
+   "findings": 13
+  },
+  "maul": {
+   "kind": "synth",
+   "core": false,
+   "defaultsLufs": -14,
+   "defaultsMomentary": -13.1,
+   "presetMomentaryMin": -13.1,
+   "presetMomentaryMax": -12.7,
+   "presetMin": -14,
+   "presetMax": -12.9,
+   "spread": 1.1,
+   "peak": -6,
+   "crest": 7.3,
+   "dc": -71.1,
+   "clickOn": null,
+   "clickRetrig": null,
+   "clickSteal": -0.6,
+   "clickOff": null,
+   "zipper": 1.1,
+   "alias": -18.9,
+   "lowToC3": -3.6,
+   "tail": "sustains",
+   "sumPeak": 8.9,
+   "voiceJump": 0,
+   "findings": 8
+  },
+  "ott": {
+   "kind": "fx",
+   "core": false,
+   "inputLufs": -17.7,
+   "defaultsGain": -20,
+   "peak": 0.8,
+   "tail": "quiet",
+   "toQuiet": 0,
+   "alias": null,
+   "zipper": 0.1,
+   "findings": 1
+  },
+  "patchboy": {
+   "kind": "synth",
+   "core": false,
+   "defaultsLufs": -23.5,
+   "defaultsMomentary": -23.4,
+   "presetMomentaryMin": -25.3,
+   "presetMomentaryMax": -21,
+   "presetMin": -25.4,
+   "presetMax": -21,
+   "spread": 4.4,
+   "peak": -7.2,
+   "crest": 10.5,
+   "dc": -75.4,
+   "clickOn": null,
+   "clickRetrig": 5,
+   "clickSteal": 5,
+   "clickOff": null,
+   "zipper": 0,
+   "alias": null,
+   "lowToC3": -2.8,
+   "tail": "sustains",
+   "sumPeak": 4.3,
+   "voiceJump": 0,
+   "findings": 21
+  },
+  "reese": {
+   "kind": "synth",
+   "core": false,
+   "defaultsLufs": -15.9,
+   "defaultsMomentary": -15.9,
+   "presetMomentaryMin": -16.3,
+   "presetMomentaryMax": -13.7,
+   "presetMin": -17.1,
+   "presetMax": -13.8,
+   "spread": 3.3,
+   "peak": -6.2,
+   "crest": 5.6,
+   "dc": -42.9,
+   "clickOn": null,
+   "clickRetrig": null,
+   "clickSteal": null,
+   "clickOff": null,
+   "zipper": 3.9,
+   "alias": -16.8,
+   "lowToC3": -4.1,
+   "tail": "sustains",
+   "sumPeak": 9.5,
+   "voiceJump": 0,
+   "findings": 19
+  },
+  "rupture": {
+   "kind": "synth",
+   "core": false,
+   "defaultsLufs": -18.1,
+   "defaultsMomentary": -17.1,
+   "presetMomentaryMin": -18.5,
+   "presetMomentaryMax": -14.8,
+   "presetMin": -19.9,
+   "presetMax": -14.8,
+   "spread": 5.1,
+   "peak": -6,
+   "crest": 11.1,
+   "dc": -58,
+   "clickOn": null,
+   "clickRetrig": null,
+   "clickSteal": null,
+   "clickOff": null,
+   "zipper": 3.6,
+   "alias": -14,
+   "lowToC3": -1.9,
+   "tail": "sustains",
+   "sumPeak": 8.6,
+   "voiceJump": 0,
+   "findings": 18
+  },
+  "spectral": {
+   "kind": "sample",
+   "core": false,
+   "defaultsLufs": -22.9,
+   "defaultsMomentary": -22.6,
+   "presetMomentaryMin": -23.9,
+   "presetMomentaryMax": -21.7,
+   "presetMin": -24,
+   "presetMax": -21.9,
+   "spread": 2.1,
+   "peak": -8.1,
+   "crest": 11.1,
+   "dc": -61.7,
+   "clickOn": null,
+   "clickRetrig": null,
+   "clickSteal": 0.9,
+   "clickOff": null,
+   "zipper": 0.4,
+   "alias": -55.6,
+   "lowToC3": -3.1,
+   "tail": "sustains",
+   "sumPeak": 0,
+   "voiceJump": 0,
+   "findings": 9
+  },
+  "viper": {
+   "kind": "synth",
+   "core": false,
+   "defaultsLufs": -15.6,
+   "defaultsMomentary": -15.5,
+   "presetMomentaryMin": -17.5,
+   "presetMomentaryMax": -13.8,
+   "presetMin": -17.5,
+   "presetMax": -13.9,
+   "spread": 3.6,
+   "peak": -6.1,
+   "crest": 6.1,
+   "dc": -65.2,
+   "clickOn": -26.2,
+   "clickRetrig": null,
+   "clickSteal": 2.2,
+   "clickOff": -37.5,
+   "zipper": 0,
+   "alias": -21.8,
+   "lowToC3": -4.6,
+   "tail": "sustains",
+   "sumPeak": 9.4,
+   "voiceJump": 0,
+   "findings": 9
+  },
+  "wavefile": {
+   "kind": "sample",
+   "core": false,
+   "defaultsLufs": -19.3,
+   "defaultsMomentary": -19.3,
+   "presetMomentaryMin": -22,
+   "presetMomentaryMax": -14,
+   "presetMin": -25.9,
+   "presetMax": -14,
+   "spread": 11.9,
+   "peak": -8.1,
+   "crest": 4.4,
+   "dc": -40.3,
+   "clickOn": null,
+   "clickRetrig": -19.2,
+   "clickSteal": 6.3,
+   "clickOff": -35.8,
+   "zipper": 4.9,
+   "alias": -22.5,
+   "lowToC3": -1.4,
+   "tail": "sustains",
+   "sumPeak": 9.1,
+   "voiceJump": 0,
+   "findings": 41
+  },
+  "wavestack": {
+   "kind": "synth",
+   "core": false,
+   "defaultsLufs": -14.6,
+   "defaultsMomentary": -14.6,
+   "presetMomentaryMin": -21.3,
+   "presetMomentaryMax": -13.1,
+   "presetMin": -21.4,
+   "presetMax": -13.1,
+   "spread": 8.3,
+   "peak": -6,
+   "crest": 5.2,
+   "dc": -40.4,
+   "clickOn": null,
+   "clickRetrig": null,
+   "clickSteal": 4.5,
+   "clickOff": -42.8,
+   "zipper": 2.3,
+   "alias": -20,
+   "lowToC3": -4.4,
+   "tail": "sustains",
+   "sumPeak": 8.7,
+   "voiceJump": 0,
+   "findings": 38
+  },
+  "fm2op": {
+   "kind": "synth",
+   "core": true,
+   "defaultsLufs": -21,
+   "defaultsMomentary": -20.6,
+   "presetMomentaryMin": -22.3,
+   "presetMomentaryMax": -20.6,
+   "presetMin": -22.7,
+   "presetMax": -21,
+   "spread": 1.7,
+   "peak": -18.1,
+   "crest": 1.7,
+   "dc": -66.6,
+   "clickOn": -9.9,
+   "clickRetrig": 0.4,
+   "clickSteal": 0.8,
+   "clickOff": null,
+   "zipper": 0,
+   "alias": -1.4,
+   "lowToC3": -5.5,
+   "tail": "sustains",
+   "sumPeak": -0.7,
+   "voiceJump": 0,
+   "findings": 20
+  },
+  "karplus": {
+   "kind": "synth",
+   "core": true,
+   "defaultsLufs": -9,
+   "defaultsMomentary": -7.1,
+   "presetMomentaryMin": -17.8,
+   "presetMomentaryMax": -4.7,
+   "presetMin": -20.7,
+   "presetMax": -5.6,
+   "spread": 15.1,
+   "peak": -6,
+   "crest": 3.7,
+   "dc": -37.7,
+   "clickOn": 5.1,
+   "clickRetrig": -8,
+   "clickSteal": -1.6,
+   "clickOff": null,
+   "zipper": 0.5,
+   "alias": -12.8,
+   "lowToC3": 1.2,
+   "tail": "sustains",
+   "sumPeak": 12,
+   "voiceJump": 0,
+   "findings": 10
+  },
+  "macroosc": {
+   "kind": "synth",
+   "core": true,
+   "defaultsLufs": -20.7,
+   "defaultsMomentary": -20.6,
+   "presetMomentaryMin": -30.9,
+   "presetMomentaryMax": -20.6,
+   "presetMin": -34.4,
+   "presetMax": -20.7,
+   "spread": 13.7,
+   "peak": -12.9,
+   "crest": 5.5,
+   "dc": -37.2,
+   "clickOn": 5.6,
+   "clickRetrig": null,
+   "clickSteal": 7.1,
+   "clickOff": null,
+   "zipper": 3.6,
+   "alias": 0,
+   "lowToC3": -3.8,
+   "tail": "sustains",
+   "sumPeak": 4.2,
+   "voiceJump": 0,
+   "findings": 15
+  },
+  "pingpong": {
+   "kind": "fx",
+   "core": true,
+   "inputLufs": -17.7,
+   "defaultsGain": 1.5,
+   "peak": 0.4,
+   "tail": "decaying",
+   "toQuiet": null,
+   "alias": null,
+   "zipper": 0.3,
+   "findings": 3
+  },
+  "ringmod": {
+   "kind": "fx",
+   "core": true,
+   "inputLufs": -17.7,
+   "defaultsGain": -0.1,
+   "peak": -2.1,
+   "tail": "quiet",
+   "toQuiet": 0,
+   "alias": 0,
+   "zipper": 0,
+   "findings": 2
+  },
+  "timestretch": {
+   "kind": "sample",
+   "core": true,
+   "defaultsLufs": -23.3,
+   "defaultsMomentary": -20.9,
+   "presetMomentaryMin": -20.9,
+   "presetMomentaryMax": -20.9,
+   "presetMin": -23.3,
+   "presetMax": -23.3,
+   "spread": 0,
+   "peak": -9.7,
+   "crest": 12.4,
+   "dc": -75.8,
+   "clickOn": -14.6,
+   "clickRetrig": -0.8,
+   "clickSteal": -0.7,
+   "clickOff": null,
+   "zipper": 35.9,
+   "alias": null,
+   "lowToC3": 0,
+   "tail": "sustains",
+   "sumPeak": 8.4,
+   "voiceJump": 0,
+   "findings": 7
+  },
+  "haasfx": {
+   "kind": "fx",
+   "core": false,
+   "inputLufs": -17.7,
+   "defaultsGain": 0.1,
+   "peak": 4,
+   "tail": "quiet",
+   "toQuiet": 0,
+   "alias": null,
+   "zipper": 0,
+   "findings": 0
+  }
+ },
+ "findings": [
+  {
+   "machine": "timestretch",
+   "sev": 17.45,
+   "setting": "sweep start",
+   "metric": "zipper",
+   "value": "+35.9 dB at block edges",
+   "why": "per-block parameter steps audible as a buzz",
+   "core": true
+  },
+  {
+   "machine": "macroosc",
+   "sev": 11.4,
+   "setting": "defaults",
+   "metric": "DC",
+   "value": "-37.2 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": true
+  },
+  {
+   "machine": "macroosc",
+   "sev": 11.4,
+   "setting": "preset:Classic",
+   "metric": "DC",
+   "value": "-37.2 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": true
+  },
+  {
+   "machine": "karplus",
+   "sev": 11.15,
+   "setting": "preset:Twelve",
+   "metric": "DC",
+   "value": "-37.7 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": true
+  },
+  {
+   "machine": "wavefile",
+   "sev": 9.85,
+   "setting": "max",
+   "metric": "DC",
+   "value": "-40.3 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 9.8,
+   "setting": "max",
+   "metric": "DC",
+   "value": "-40.4 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": false
+  },
+  {
+   "machine": "macroosc",
+   "sev": 9.28,
+   "setting": "max",
+   "metric": "click at steal",
+   "value": "7.1 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "wavefile",
+   "sev": 9.07,
+   "setting": "preset:Swell",
+   "metric": "click at steal",
+   "value": "6.3 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "hoover",
+   "sev": 9,
+   "setting": "preset:Rising",
+   "metric": "aliasing at C7",
+   "value": "0 dB @ 2051 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "macroosc",
+   "sev": 9,
+   "setting": "max",
+   "metric": "aliasing at C7",
+   "value": "0 dB @ 420 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": true
+  },
+  {
+   "machine": "ringmod",
+   "sev": 9,
+   "setting": "max",
+   "metric": "aliasing at C6",
+   "value": "0 dB @ 5141 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": true
+  },
+  {
+   "machine": "ringmod",
+   "sev": 9,
+   "setting": "max",
+   "metric": "aliasing at C7",
+   "value": "0 dB @ 2003 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": true
+  },
+  {
+   "machine": "macroosc",
+   "sev": 8.9,
+   "setting": "defaults",
+   "metric": "click at on",
+   "value": "5.6 dB re RMS",
+   "why": "the voice starts with a step (the OS attack hides it only if attack > 0)",
+   "core": true
+  },
+  {
+   "machine": "macroosc",
+   "sev": 8.9,
+   "setting": "preset:Classic",
+   "metric": "click at on",
+   "value": "5.6 dB re RMS",
+   "why": "the voice starts with a step (the OS attack hides it only if attack > 0)",
+   "core": true
+  },
+  {
+   "machine": "karplus",
+   "sev": 8.78,
+   "setting": "preset:Felt",
+   "metric": "click at on",
+   "value": "5.1 dB re RMS",
+   "why": "the voice starts with a step (the OS attack hides it only if attack > 0)",
+   "core": true
+  },
+  {
+   "machine": "patchboy",
+   "sev": 8.75,
+   "setting": "preset:Pop Triads",
+   "metric": "click at retrigger",
+   "value": "5 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 8.75,
+   "setting": "preset:Pop Triads",
+   "metric": "click at steal",
+   "value": "5 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "fm2op",
+   "sev": 8.72,
+   "setting": "max",
+   "metric": "aliasing at C7",
+   "value": "-1.4 dB @ 8522 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": true
+  },
+  {
+   "machine": "wavestack",
+   "sev": 8.63,
+   "setting": "preset:Swell",
+   "metric": "click at steal",
+   "value": "4.5 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 8.57,
+   "setting": "preset:Minor Drama",
+   "metric": "click at retrigger",
+   "value": "4.3 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 8.55,
+   "setting": "preset:Filth",
+   "metric": "DC",
+   "value": "-42.9 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 8.45,
+   "setting": "defaults",
+   "metric": "click at steal",
+   "value": "3.8 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 8.45,
+   "setting": "preset:Bass and Pad",
+   "metric": "click at steal",
+   "value": "3.8 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 8.45,
+   "setting": "preset:Minor Drama",
+   "metric": "click at steal",
+   "value": "3.8 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 8.45,
+   "setting": "max",
+   "metric": "click at steal",
+   "value": "3.8 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "fm2op",
+   "sev": 8.42,
+   "setting": "max",
+   "metric": "aliasing at C6",
+   "value": "-2.9 dB @ 14045 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": true
+  },
+  {
+   "machine": "ott",
+   "sev": 8.3,
+   "setting": "presets",
+   "metric": "preset loudness spread",
+   "value": "22.6 LU",
+   "why": "loudest preset:Parallel, quietest defaults",
+   "core": false
+  },
+  {
+   "machine": "macroosc",
+   "sev": 8.25,
+   "setting": "defaults",
+   "metric": "click at steal",
+   "value": "3 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "macroosc",
+   "sev": 8.25,
+   "setting": "preset:Classic",
+   "metric": "click at steal",
+   "value": "3 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "patchboy",
+   "sev": 8.15,
+   "setting": "defaults",
+   "metric": "click at retrigger",
+   "value": "2.6 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 8.15,
+   "setting": "preset:Bass and Pad",
+   "metric": "click at retrigger",
+   "value": "2.6 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "lab808",
+   "sev": 8.05,
+   "setting": "defaults",
+   "metric": "click at steal",
+   "value": "2.2 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "lab808",
+   "sev": 8.05,
+   "setting": "preset:CTM Ring 808",
+   "metric": "click at steal",
+   "value": "2.2 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "viper",
+   "sev": 8.05,
+   "setting": "preset:Clean Sub",
+   "metric": "click at steal",
+   "value": "2.2 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 7.95,
+   "setting": "preset:Neo Soul",
+   "metric": "click at retrigger",
+   "value": "1.8 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 7.8,
+   "setting": "preset:Neo Soul",
+   "metric": "click at steal",
+   "value": "1.2 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "spectral",
+   "sev": 7.72,
+   "setting": "preset:Dry Source",
+   "metric": "click at steal",
+   "value": "0.9 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "fm2op",
+   "sev": 7.7,
+   "setting": "defaults",
+   "metric": "click at steal",
+   "value": "0.8 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "fm2op",
+   "sev": 7.7,
+   "setting": "preset:Glass",
+   "metric": "click at steal",
+   "value": "0.8 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "hoover",
+   "sev": 7.7,
+   "setting": "preset:Warehouse",
+   "metric": "click at on",
+   "value": "0.8 dB re RMS",
+   "why": "the voice starts with a step (the OS attack hides it only if attack > 0)",
+   "core": false
+  },
+  {
+   "machine": "fm2op",
+   "sev": 7.6,
+   "setting": "defaults",
+   "metric": "click at retrigger",
+   "value": "0.4 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "fm2op",
+   "sev": 7.6,
+   "setting": "preset:Glass",
+   "metric": "click at retrigger",
+   "value": "0.4 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "karplus",
+   "sev": 7.6,
+   "setting": "preset:Steel",
+   "metric": "DC",
+   "value": "-44.8 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": true
+  },
+  {
+   "machine": "spectral",
+   "sev": 7.45,
+   "setting": "preset:Frozen Bell",
+   "metric": "click at steal",
+   "value": "-0.2 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "lab808",
+   "sev": 7.42,
+   "setting": "preset:Clipped Ring",
+   "metric": "click at steal",
+   "value": "-0.3 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "macroosc",
+   "sev": 7.42,
+   "setting": "max",
+   "metric": "click at on",
+   "value": "-0.3 dB re RMS",
+   "why": "the voice starts with a step (the OS attack hides it only if attack > 0)",
+   "core": true
+  },
+  {
+   "machine": "spectral",
+   "sev": 7.42,
+   "setting": "defaults",
+   "metric": "click at steal",
+   "value": "-0.3 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "spectral",
+   "sev": 7.42,
+   "setting": "preset:Clean Freeze",
+   "metric": "click at steal",
+   "value": "-0.3 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 7.38,
+   "setting": "max",
+   "metric": "click at steal",
+   "value": "-0.5 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "maul",
+   "sev": 7.35,
+   "setting": "max",
+   "metric": "click at steal",
+   "value": "-0.6 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "spectral",
+   "sev": 7.33,
+   "setting": "preset:Ghost Tail",
+   "metric": "click at steal",
+   "value": "-0.7 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "timestretch",
+   "sev": 7.33,
+   "setting": "defaults",
+   "metric": "click at steal",
+   "value": "-0.7 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "patchboy",
+   "sev": 7.3,
+   "setting": "preset:Jazz Comp",
+   "metric": "click at retrigger",
+   "value": "-0.8 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "timestretch",
+   "sev": 7.3,
+   "setting": "defaults",
+   "metric": "click at retrigger",
+   "value": "-0.8 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "wavefile",
+   "sev": 7.25,
+   "setting": "preset:Sub Saw",
+   "metric": "click at steal",
+   "value": "-1 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "lab808",
+   "sev": 7.22,
+   "setting": "preset:Deep Clip 808",
+   "metric": "click at steal",
+   "value": "-1.1 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 7.2,
+   "setting": "preset:Pump Pad",
+   "metric": "click at steal",
+   "value": "-1.2 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 7.13,
+   "setting": "preset:Jazz Comp",
+   "metric": "click at steal",
+   "value": "-1.5 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "karplus",
+   "sev": 7.1,
+   "setting": "preset:Felt",
+   "metric": "click at steal",
+   "value": "-1.6 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "patchboy",
+   "sev": 6.8,
+   "setting": "preset:Power Layer",
+   "metric": "click at retrigger",
+   "value": "-2.8 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 6.75,
+   "setting": "preset:Power Layer",
+   "metric": "click at steal",
+   "value": "-3 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "hoover",
+   "sev": 6.64,
+   "setting": "preset:Pad",
+   "metric": "aliasing at C7",
+   "value": "-11.8 dB @ 3155 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 6.5,
+   "setting": "preset:Pump Pad",
+   "metric": "click at steal",
+   "value": "-4 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "lab808",
+   "sev": 6.47,
+   "setting": "preset:808 Kick",
+   "metric": "click at steal",
+   "value": "-4.1 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "karplus",
+   "sev": 6.44,
+   "setting": "preset:Steel",
+   "metric": "aliasing at C6",
+   "value": "-12.8 dB @ 5233 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": true
+  },
+  {
+   "machine": "lab808",
+   "sev": 6.4,
+   "setting": "preset:Clean 808",
+   "metric": "click at steal",
+   "value": "-4.4 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 6.2,
+   "setting": "defaults",
+   "metric": "aliasing at C6",
+   "value": "-14 dB @ 2083 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 6.2,
+   "setting": "preset:Scrap Cannon",
+   "metric": "aliasing at C6",
+   "value": "-14 dB @ 2083 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 6.2,
+   "setting": "preset:Glass",
+   "metric": "click at steal",
+   "value": "-5.2 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "macroosc",
+   "sev": 6.15,
+   "setting": "preset:Pluck",
+   "metric": "DC",
+   "value": "-47.7 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": true
+  },
+  {
+   "machine": "fm2op",
+   "sev": 6,
+   "setting": "preset:Grit",
+   "metric": "click at retrigger",
+   "value": "-6 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "hoover",
+   "sev": 5.94,
+   "setting": "preset:Pad",
+   "metric": "aliasing at C6",
+   "value": "-15.3 dB @ 4091 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "fm2op",
+   "sev": 5.92,
+   "setting": "preset:Tine",
+   "metric": "aliasing at C7",
+   "value": "-15.4 dB @ 4334 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": true
+  },
+  {
+   "machine": "reese",
+   "sev": 5.64,
+   "setting": "preset:Neuro",
+   "metric": "aliasing at C6",
+   "value": "-16.8 dB @ 2229 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "fm2op",
+   "sev": 5.63,
+   "setting": "preset:Hollow",
+   "metric": "click at retrigger",
+   "value": "-7.5 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "fm2op",
+   "sev": 5.6,
+   "setting": "preset:Hollow",
+   "metric": "click at steal",
+   "value": "-7.6 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "karplus",
+   "sev": 5.5,
+   "setting": "preset:Felt",
+   "metric": "click at retrigger",
+   "value": "-8 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "compactor",
+   "sev": 5.45,
+   "setting": "presets",
+   "metric": "preset loudness spread",
+   "value": "16.9 LU",
+   "why": "loudest preset:Key Send, quietest preset:Soft Catch",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 5.4,
+   "setting": "preset:Choir",
+   "metric": "click at steal",
+   "value": "-8.4 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 5.4,
+   "setting": "preset:Folded",
+   "metric": "click at steal",
+   "value": "-8.4 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 5.33,
+   "setting": "max",
+   "metric": "click at retrigger",
+   "value": "-8.7 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 5.33,
+   "setting": "max",
+   "metric": "click at steal",
+   "value": "-8.7 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 5.33,
+   "setting": "preset:Choir",
+   "metric": "click at retrigger",
+   "value": "-8.7 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "maul",
+   "sev": 5.22,
+   "setting": "max",
+   "metric": "aliasing at C6",
+   "value": "-18.9 dB @ 11660 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "fm2op",
+   "sev": 5.15,
+   "setting": "preset:Tine",
+   "metric": "click at retrigger",
+   "value": "-9.4 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "fm2op",
+   "sev": 5.03,
+   "setting": "preset:Tine",
+   "metric": "click at on",
+   "value": "-9.9 dB re RMS",
+   "why": "the voice starts with a step (the OS attack hides it only if attack > 0)",
+   "core": true
+  },
+  {
+   "machine": "fm2op",
+   "sev": 5.02,
+   "setting": "preset:Grit",
+   "metric": "aliasing at C7",
+   "value": "-19.9 dB @ 13754 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": true
+  },
+  {
+   "machine": "wavestack",
+   "sev": 5,
+   "setting": "preset:Harmonic Sweep",
+   "metric": "aliasing at C7",
+   "value": "-20 dB @ 14616 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 4.94,
+   "setting": "defaults",
+   "metric": "aliasing at C7",
+   "value": "-20.3 dB @ 8393 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 4.94,
+   "setting": "preset:Scrap Cannon",
+   "metric": "aliasing at C7",
+   "value": "-20.3 dB @ 8393 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 4.84,
+   "setting": "preset:Bell Plate",
+   "metric": "aliasing at C7",
+   "value": "-20.8 dB @ 12823 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 4.8,
+   "setting": "preset:Pluck",
+   "metric": "DC",
+   "value": "-50.4 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 4.8,
+   "setting": "preset:PWM Pad",
+   "metric": "click at steal",
+   "value": "-10.8 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "spectral",
+   "sev": 4.78,
+   "setting": "preset:Hollow Wub",
+   "metric": "click at steal",
+   "value": "-10.9 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "spectral",
+   "sev": 4.7,
+   "setting": "preset:Rim Cannon",
+   "metric": "click at steal",
+   "value": "-11.2 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 4.68,
+   "setting": "preset:Harmonic Sweep",
+   "metric": "aliasing at C6",
+   "value": "-21.6 dB @ 14616 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "timestretch",
+   "sev": 4.65,
+   "setting": "sweep end",
+   "metric": "zipper",
+   "value": "+10.3 dB at block edges",
+   "why": "per-block parameter steps audible as a buzz",
+   "core": true
+  },
+  {
+   "machine": "viper",
+   "sev": 4.64,
+   "setting": "max",
+   "metric": "aliasing at C6",
+   "value": "-21.8 dB @ 11515 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 4.6,
+   "setting": "preset:Pluck",
+   "metric": "DC",
+   "value": "-50.8 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 4.52,
+   "setting": "preset:Filth",
+   "metric": "aliasing at C7",
+   "value": "-22.4 dB @ 10368 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 4.52,
+   "setting": "preset:Mid Grit",
+   "metric": "aliasing at C6",
+   "value": "-22.4 dB @ 4204 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "hoover",
+   "sev": 4.5,
+   "setting": "preset:Warehouse",
+   "metric": "aliasing at C7",
+   "value": "-22.5 dB @ 6228 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 4.5,
+   "setting": "preset:Mirror Sweep",
+   "metric": "aliasing at C7",
+   "value": "-22.5 dB @ 14616 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 4.48,
+   "setting": "preset:Filth",
+   "metric": "aliasing at C6",
+   "value": "-22.6 dB @ 9857 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "macroosc",
+   "sev": 4.4,
+   "setting": "sweep fm_ratio",
+   "metric": "dead travel",
+   "value": "100% at defaults, 60% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": true
+  },
+  {
+   "machine": "patchboy",
+   "sev": 4.4,
+   "setting": "sweep lead",
+   "metric": "dead travel",
+   "value": "100% at defaults, 100% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": false
+  },
+  {
+   "machine": "pingpong",
+   "sev": 4.4,
+   "setting": "sweep feedback",
+   "metric": "dead travel",
+   "value": "100% at defaults, 100% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": true
+  },
+  {
+   "machine": "pingpong",
+   "sev": 4.4,
+   "setting": "sweep fine",
+   "metric": "dead travel",
+   "value": "100% at defaults, 100% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": true
+  },
+  {
+   "machine": "viper",
+   "sev": 4.4,
+   "setting": "sweep filter",
+   "metric": "dead travel",
+   "value": "100% at defaults, 60% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": false
+  },
+  {
+   "machine": "viper",
+   "sev": 4.4,
+   "setting": "sweep rate",
+   "metric": "dead travel",
+   "value": "100% at defaults, 50% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 4.4,
+   "setting": "sweep depth",
+   "metric": "dead travel",
+   "value": "100% at defaults, 60% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 4.4,
+   "setting": "sweep rate",
+   "metric": "dead travel",
+   "value": "100% at defaults, 100% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 4.4,
+   "setting": "sweep depth",
+   "metric": "dead travel",
+   "value": "100% at defaults, 50% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 4.4,
+   "setting": "sweep rate",
+   "metric": "dead travel",
+   "value": "100% at defaults, 100% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 4.38,
+   "setting": "max",
+   "metric": "aliasing at C7",
+   "value": "-23.1 dB @ 2977 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 4.34,
+   "setting": "preset:Faceplate",
+   "metric": "aliasing at C6",
+   "value": "-23.3 dB @ 14653 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 4.3,
+   "setting": "max",
+   "metric": "aliasing at C6",
+   "value": "-23.5 dB @ 7327 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 4.3,
+   "setting": "preset:Sub Pluck",
+   "metric": "DC",
+   "value": "-51.4 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 4.2,
+   "setting": "preset:Sub Pluck",
+   "metric": "DC",
+   "value": "-51.6 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": false
+  },
+  {
+   "machine": "viper",
+   "sev": 4.18,
+   "setting": "preset:Buzz Saw",
+   "metric": "aliasing at C6",
+   "value": "-24.1 dB @ 12559 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "maul",
+   "sev": 4.16,
+   "setting": "max",
+   "metric": "aliasing at C7",
+   "value": "-24.2 dB @ 12705 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 4.08,
+   "setting": "preset:Bell Plate",
+   "metric": "aliasing at C6",
+   "value": "-24.6 dB @ 12834 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 4.04,
+   "setting": "preset:Sync Lead",
+   "metric": "aliasing at C7",
+   "value": "-24.8 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 4.04,
+   "setting": "preset:Glass Bells",
+   "metric": "aliasing at C6",
+   "value": "-24.8 dB @ 13577 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 4.03,
+   "setting": "preset:Pluck",
+   "metric": "click at steal",
+   "value": "-13.9 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 4.02,
+   "setting": "preset:Glass Bells",
+   "metric": "aliasing at C7",
+   "value": "-24.9 dB @ 12705 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "fm2op",
+   "sev": 4,
+   "setting": "preset:Grit",
+   "metric": "click at steal",
+   "value": "-14 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "reese",
+   "sev": 4,
+   "setting": "preset:Mid Grit",
+   "metric": "aliasing at C7",
+   "value": "-25 dB @ 8565 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 4,
+   "setting": "preset:Tin Drone",
+   "metric": "aliasing at C6",
+   "value": "-25 dB @ 15606 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 3.9,
+   "setting": "defaults",
+   "metric": "aliasing at C7",
+   "value": "-25.5 dB @ 10610 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 3.9,
+   "setting": "preset:Init",
+   "metric": "aliasing at C7",
+   "value": "-25.5 dB @ 10610 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "timestretch",
+   "sev": 3.85,
+   "setting": "defaults",
+   "metric": "click at on",
+   "value": "-14.6 dB re RMS",
+   "why": "the voice starts with a step (the OS attack hides it only if attack > 0)",
+   "core": true
+  },
+  {
+   "machine": "reese",
+   "sev": 3.73,
+   "setting": "sweep drift",
+   "metric": "dead travel",
+   "value": "90% at defaults, 60% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 3.56,
+   "setting": "preset:Neuro",
+   "metric": "aliasing at C7",
+   "value": "-27.2 dB @ 5534 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "karplus",
+   "sev": 3.55,
+   "setting": "presets",
+   "metric": "preset loudness spread",
+   "value": "13.1 LU",
+   "why": "loudest preset:Steel, quietest preset:Felt",
+   "core": true
+  },
+  {
+   "machine": "wavestack",
+   "sev": 3.54,
+   "setting": "preset:Vox Lead",
+   "metric": "aliasing at C6",
+   "value": "-27.3 dB @ 1195 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "hoover",
+   "sev": 3.5,
+   "setting": "preset:Warehouse",
+   "metric": "aliasing at C6",
+   "value": "-27.5 dB @ 4786 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "karplus",
+   "sev": 3.47,
+   "setting": "preset:Nylon",
+   "metric": "click at on",
+   "value": "-16.1 dB re RMS",
+   "why": "the voice starts with a step (the OS attack hides it only if attack > 0)",
+   "core": true
+  },
+  {
+   "machine": "hoover",
+   "sev": 3.35,
+   "setting": "max",
+   "metric": "DC",
+   "value": "-53.3 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 3.34,
+   "setting": "preset:Tin Drone",
+   "metric": "aliasing at C7",
+   "value": "-28.3 dB @ 11536 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "pingpong",
+   "sev": 3.07,
+   "setting": "sweep size",
+   "metric": "dead travel",
+   "value": "80% at defaults, 100% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": true
+  },
+  {
+   "machine": "wavestack",
+   "sev": 2.98,
+   "setting": "preset:Vox Lead",
+   "metric": "aliasing at C7",
+   "value": "-30.1 dB @ 2239 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "fm2op",
+   "sev": 2.97,
+   "setting": "preset:Tine",
+   "metric": "click at steal",
+   "value": "-18.1 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": true
+  },
+  {
+   "machine": "rupture",
+   "sev": 2.92,
+   "setting": "preset:Laser Teeth",
+   "metric": "aliasing at C6",
+   "value": "-30.4 dB @ 15843 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "karplus",
+   "sev": 2.8,
+   "setting": "defaults",
+   "metric": "DC",
+   "value": "-54.4 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": true
+  },
+  {
+   "machine": "wavestack",
+   "sev": 2.78,
+   "setting": "preset:Bit Crush",
+   "metric": "aliasing at C7",
+   "value": "-31.1 dB @ 145 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 2.76,
+   "setting": "defaults",
+   "metric": "aliasing at C6",
+   "value": "-31.2 dB @ 12705 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 2.76,
+   "setting": "preset:Init",
+   "metric": "aliasing at C6",
+   "value": "-31.2 dB @ 12705 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 2.7,
+   "setting": "preset:Pump Pad",
+   "metric": "click at retrigger",
+   "value": "-19.2 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 2.65,
+   "setting": "preset:Sus Strum",
+   "metric": "click at retrigger",
+   "value": "-19.4 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 2.64,
+   "setting": "preset:Folded",
+   "metric": "aliasing at C7",
+   "value": "-31.8 dB @ 4334 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 2.63,
+   "setting": "preset:Sub Pluck",
+   "metric": "click at steal",
+   "value": "-19.5 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 2.63,
+   "setting": "preset:Wah Pad",
+   "metric": "click at steal",
+   "value": "-19.5 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "patchboy",
+   "sev": 2.6,
+   "setting": "preset:Sus Strum",
+   "metric": "click at steal",
+   "value": "-19.6 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "fm2op",
+   "sev": 2.55,
+   "setting": "defaults",
+   "metric": "click at on",
+   "value": "-19.8 dB re RMS",
+   "why": "the voice starts with a step (the OS attack hides it only if attack > 0)",
+   "core": true
+  },
+  {
+   "machine": "fm2op",
+   "sev": 2.55,
+   "setting": "preset:Glass",
+   "metric": "click at on",
+   "value": "-19.8 dB re RMS",
+   "why": "the voice starts with a step (the OS attack hides it only if attack > 0)",
+   "core": true
+  },
+  {
+   "machine": "wavefile",
+   "sev": 2.52,
+   "setting": "preset:Sync Lead",
+   "metric": "aliasing at C6",
+   "value": "-32.4 dB @ 13754 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "compactor",
+   "sev": 2.4,
+   "setting": "sweep ahead",
+   "metric": "dead travel",
+   "value": "70% at defaults, 100% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": false
+  },
+  {
+   "machine": "compactor",
+   "sev": 2.4,
+   "setting": "sweep stereo",
+   "metric": "dead travel",
+   "value": "70% at defaults, 100% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 2.36,
+   "setting": "preset:Pluck",
+   "metric": "aliasing at C6",
+   "value": "-33.2 dB @ 1943 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 2.36,
+   "setting": "preset:Sub Pluck",
+   "metric": "aliasing at C6",
+   "value": "-33.2 dB @ 1943 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "fm2op",
+   "sev": 2.35,
+   "setting": "preset:Hollow",
+   "metric": "click at on",
+   "value": "-20.6 dB re RMS",
+   "why": "the voice starts with a step (the OS attack hides it only if attack > 0)",
+   "core": true
+  },
+  {
+   "machine": "wavefile",
+   "sev": 2.2,
+   "setting": "preset:Formant Vox",
+   "metric": "aliasing at C7",
+   "value": "-34 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "macroosc",
+   "sev": 2.15,
+   "setting": "presets",
+   "metric": "preset loudness spread",
+   "value": "10.3 LU",
+   "why": "loudest defaults, quietest preset:Pluck",
+   "core": true
+  },
+  {
+   "machine": "wavefile",
+   "sev": 1.95,
+   "setting": "sweep warp",
+   "metric": "zipper",
+   "value": "+4.9 dB at block edges",
+   "why": "per-block parameter steps audible as a buzz",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 1.94,
+   "setting": "preset:Pluck",
+   "metric": "aliasing at C7",
+   "value": "-35.3 dB @ 1943 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 1.94,
+   "setting": "preset:Sub Pluck",
+   "metric": "aliasing at C7",
+   "value": "-35.3 dB @ 1943 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 1.94,
+   "setting": "preset:Sync Lead",
+   "metric": "aliasing at C7",
+   "value": "-35.3 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 1.92,
+   "setting": "preset:Mirror Sweep",
+   "metric": "aliasing at C6",
+   "value": "-35.4 dB @ 13561 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 1.9,
+   "setting": "max",
+   "metric": "DC",
+   "value": "-56.2 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 1.9,
+   "setting": "preset:Laser Teeth",
+   "metric": "aliasing at C7",
+   "value": "-35.5 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "viper",
+   "sev": 1.9,
+   "setting": "preset:Dark Rumble",
+   "metric": "click at steal",
+   "value": "-22.4 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "lab808",
+   "sev": 1.85,
+   "setting": "sweep length",
+   "metric": "zipper",
+   "value": "+4.7 dB at block edges",
+   "why": "per-block parameter steps audible as a buzz",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 1.85,
+   "setting": "preset:Swell",
+   "metric": "DC",
+   "value": "-56.3 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": false
+  },
+  {
+   "machine": "maul",
+   "sev": 1.83,
+   "setting": "presets",
+   "metric": "level vs core",
+   "value": "+7.7 LU",
+   "why": "median preset loudness (loudest 400 ms) vs the core synths' median",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 1.74,
+   "setting": "preset:Techno",
+   "metric": "aliasing at C7",
+   "value": "-36.3 dB @ 14718 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "karplus",
+   "sev": 1.66,
+   "setting": "preset:Steel",
+   "metric": "aliasing at C7",
+   "value": "-36.7 dB @ 6374 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": true
+  },
+  {
+   "machine": "spectral",
+   "sev": 1.65,
+   "setting": "sweep up",
+   "metric": "dead travel at defaults",
+   "value": "100% of the knob (0% with the others at max)",
+   "why": "does nothing until another control is up: the screen/header should say so",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 1.65,
+   "setting": "sweep start",
+   "metric": "dead travel at defaults",
+   "value": "100% of the knob (0% with the others at max)",
+   "why": "does nothing until another control is up: the screen/header should say so",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 1.65,
+   "setting": "sweep start",
+   "metric": "dead travel at defaults",
+   "value": "100% of the knob (0% with the others at max)",
+   "why": "does nothing until another control is up: the screen/header should say so",
+   "core": false
+  },
+  {
+   "machine": "maul",
+   "sev": 1.58,
+   "setting": "preset:Double Bite",
+   "metric": "aliasing at C7",
+   "value": "-37.1 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 1.54,
+   "setting": "preset:Rivet Knock",
+   "metric": "aliasing at C6",
+   "value": "-37.3 dB @ 5211 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 1.47,
+   "setting": "preset:Bend Pad",
+   "metric": "click at steal",
+   "value": "-24.1 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 1.45,
+   "setting": "sweep beat",
+   "metric": "zipper",
+   "value": "+3.9 dB at block edges",
+   "why": "per-block parameter steps audible as a buzz",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 1.45,
+   "setting": "preset:Swell",
+   "metric": "DC",
+   "value": "-57.1 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 1.44,
+   "setting": "defaults",
+   "metric": "aliasing at C7",
+   "value": "-37.8 dB @ 13291 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 1.44,
+   "setting": "preset:DnB",
+   "metric": "aliasing at C7",
+   "value": "-37.8 dB @ 13291 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 1.42,
+   "setting": "preset:Rivet Knock",
+   "metric": "aliasing at C7",
+   "value": "-37.9 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 1.36,
+   "setting": "preset:Bend Pad",
+   "metric": "aliasing at C7",
+   "value": "-38.2 dB @ 10610 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 1.36,
+   "setting": "preset:Bit Crush",
+   "metric": "aliasing at C6",
+   "value": "-38.2 dB @ 145 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 1.34,
+   "setting": "max",
+   "metric": "aliasing at C6",
+   "value": "-38.3 dB @ 43 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "lab808",
+   "sev": 1.3,
+   "setting": "sweep clip",
+   "metric": "zipper",
+   "value": "+3.6 dB at block edges",
+   "why": "per-block parameter steps audible as a buzz",
+   "core": false
+  },
+  {
+   "machine": "macroosc",
+   "sev": 1.3,
+   "setting": "sweep fm_depth",
+   "metric": "zipper",
+   "value": "+3.6 dB at block edges",
+   "why": "per-block parameter steps audible as a buzz",
+   "core": true
+  },
+  {
+   "machine": "rupture",
+   "sev": 1.3,
+   "setting": "sweep tear",
+   "metric": "zipper",
+   "value": "+3.6 dB at block edges",
+   "why": "per-block parameter steps audible as a buzz",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 1.2,
+   "setting": "preset:Wah Pad",
+   "metric": "click at steal",
+   "value": "-25.2 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "lab808",
+   "sev": 1.15,
+   "setting": "sweep ring",
+   "metric": "zipper",
+   "value": "+3.3 dB at block edges",
+   "why": "per-block parameter steps audible as a buzz",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 1.12,
+   "setting": "preset:PWM Pad",
+   "metric": "aliasing at C7",
+   "value": "-39.4 dB @ 12705 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 1.1,
+   "setting": "sweep strike",
+   "metric": "zipper",
+   "value": "+3.2 dB at block edges",
+   "why": "per-block parameter steps audible as a buzz",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 1.1,
+   "setting": "presets",
+   "metric": "preset loudness spread",
+   "value": "8.2 LU",
+   "why": "loudest preset:Folded, quietest preset:Vox Lead",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 1.07,
+   "setting": "sweep metal",
+   "metric": "dead travel",
+   "value": "50% at defaults, 40% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": false
+  },
+  {
+   "machine": "timestretch",
+   "sev": 1.07,
+   "setting": "sweep end",
+   "metric": "dead travel",
+   "value": "50% at defaults, 100% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": true
+  },
+  {
+   "machine": "timestretch",
+   "sev": 1.07,
+   "setting": "sweep start",
+   "metric": "dead travel",
+   "value": "50% at defaults, 60% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": true
+  },
+  {
+   "machine": "hoover",
+   "sev": 1.06,
+   "setting": "preset:Dominator",
+   "metric": "aliasing at C7",
+   "value": "-39.7 dB @ 10427 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "rupture",
+   "sev": 1,
+   "setting": "max",
+   "metric": "DC",
+   "value": "-58 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 1,
+   "setting": "presets",
+   "metric": "preset loudness spread",
+   "value": "8 LU",
+   "why": "loudest preset:Folded, quietest preset:FM Growl",
+   "core": false
+  },
+  {
+   "machine": "maul",
+   "sev": 0.98,
+   "setting": "preset:Double Bite",
+   "metric": "aliasing at C6",
+   "value": "-40.1 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 0.98,
+   "setting": "preset:Crush",
+   "metric": "aliasing at C7",
+   "value": "-40.1 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 0.98,
+   "setting": "preset:Sync Lead",
+   "metric": "aliasing at C6",
+   "value": "-40.1 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 0.96,
+   "setting": "preset:Bend Pad",
+   "metric": "aliasing at C6",
+   "value": "-40.2 dB @ 13469 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "viper",
+   "sev": 0.95,
+   "setting": "preset:Clean Sub",
+   "metric": "click at on",
+   "value": "-26.2 dB re RMS",
+   "why": "the voice starts with a step (the OS attack hides it only if attack > 0)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 0.92,
+   "setting": "preset:FM Growl",
+   "metric": "aliasing at C7",
+   "value": "-40.4 dB @ 12705 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 0.9,
+   "setting": "defaults",
+   "metric": "aliasing at C6",
+   "value": "-40.5 dB @ 15315 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 0.9,
+   "setting": "preset:DnB",
+   "metric": "aliasing at C6",
+   "value": "-40.5 dB @ 15315 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 0.86,
+   "setting": "preset:Formant Vox",
+   "metric": "aliasing at C6",
+   "value": "-40.7 dB @ 15843 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 0.8,
+   "setting": "preset:Folded",
+   "metric": "aliasing at C7",
+   "value": "-41 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 0.8,
+   "setting": "presets",
+   "metric": "level vs core",
+   "value": "+5.6 LU",
+   "why": "median preset loudness (loudest 400 ms) vs the core synths' median",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 0.7,
+   "setting": "preset:Wah Pad",
+   "metric": "aliasing at C7",
+   "value": "-41.5 dB @ 1873 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "fm2op",
+   "sev": 0.66,
+   "setting": "preset:Grit",
+   "metric": "aliasing at C6",
+   "value": "-41.7 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": true
+  },
+  {
+   "machine": "wavefile",
+   "sev": 0.66,
+   "setting": "preset:Wah Pad",
+   "metric": "aliasing at C7",
+   "value": "-41.7 dB @ 2239 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "spectral",
+   "sev": 0.65,
+   "setting": "sweep smear",
+   "metric": "dead travel at defaults",
+   "value": "60% of the knob (10% with the others at max)",
+   "why": "does nothing until another control is up: the screen/header should say so",
+   "core": false
+  },
+  {
+   "machine": "lab808",
+   "sev": 0.62,
+   "setting": "preset:Clipped Ring",
+   "metric": "aliasing at C7",
+   "value": "-41.9 dB @ 12629 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 0.58,
+   "setting": "preset:Pump Pad",
+   "metric": "aliasing at C7",
+   "value": "-42.1 dB @ 1873 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "fm2op",
+   "sev": 0.56,
+   "setting": "preset:Tine",
+   "metric": "aliasing at C6",
+   "value": "-42.2 dB @ 11660 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": true
+  },
+  {
+   "machine": "wavestack",
+   "sev": 0.56,
+   "setting": "preset:Super Saw",
+   "metric": "aliasing at C7",
+   "value": "-42.2 dB @ 2019 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "viper",
+   "sev": 0.55,
+   "setting": "presets",
+   "metric": "level vs core",
+   "value": "+5.1 LU",
+   "why": "median preset loudness (loudest 400 ms) vs the core synths' median",
+   "core": false
+  },
+  {
+   "machine": "lab808",
+   "sev": 0.52,
+   "setting": "preset:808 Kick",
+   "metric": "aliasing at C7",
+   "value": "-42.4 dB @ 2116 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "hoover",
+   "sev": 0.5,
+   "setting": "preset:Warehouse",
+   "metric": "DC",
+   "value": "-59 dBFS",
+   "why": "offset steals headroom and thumps on gate",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 0.44,
+   "setting": "defaults",
+   "metric": "aliasing at C7",
+   "value": "-42.8 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 0.44,
+   "setting": "preset:Init Saw",
+   "metric": "aliasing at C7",
+   "value": "-42.8 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "compactor",
+   "sev": 0.4,
+   "setting": "sweep range",
+   "metric": "dead travel",
+   "value": "40% at defaults, 100% with the others at max",
+   "why": "stretch of the knob that changes neither level nor brightness of a fresh note",
+   "core": false
+  },
+  {
+   "machine": "lab808",
+   "sev": 0.38,
+   "setting": "presets",
+   "metric": "level vs core",
+   "value": "+4.8 LU",
+   "why": "median preset loudness (loudest 400 ms) vs the core synths' median",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 0.38,
+   "setting": "presets",
+   "metric": "level vs core",
+   "value": "+4.8 LU",
+   "why": "median preset loudness (loudest 400 ms) vs the core synths' median",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 0.38,
+   "setting": "preset:Super",
+   "metric": "aliasing at C7",
+   "value": "-43.1 dB @ 14427 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "lab808",
+   "sev": 0.35,
+   "setting": "presets",
+   "metric": "preset loudness spread",
+   "value": "6.7 LU",
+   "why": "loudest preset:Deep Clip 808, quietest preset:808 Kick",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 0.32,
+   "setting": "preset:Folded",
+   "metric": "aliasing at C6",
+   "value": "-43.4 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 0.3,
+   "setting": "preset:Glass",
+   "metric": "aliasing at C7",
+   "value": "-43.5 dB @ 12705 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "maul",
+   "sev": 0.26,
+   "setting": "preset:Acid Goblin",
+   "metric": "aliasing at C7",
+   "value": "-43.7 dB @ 14799 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavefile",
+   "sev": 0.25,
+   "setting": "preset:FM Growl",
+   "metric": "click at steal",
+   "value": "-29 dB re RMS",
+   "why": "a step sharper than anything the sound does by itself",
+   "core": false
+  },
+  {
+   "machine": "macroosc",
+   "sev": 0.2,
+   "setting": "defaults",
+   "metric": "aliasing at C6",
+   "value": "-44 dB @ 15859 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": true
+  },
+  {
+   "machine": "macroosc",
+   "sev": 0.2,
+   "setting": "preset:Classic",
+   "metric": "aliasing at C6",
+   "value": "-44 dB @ 15859 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": true
+  },
+  {
+   "machine": "maul",
+   "sev": 0.2,
+   "setting": "preset:Acid Goblin",
+   "metric": "aliasing at C6",
+   "value": "-44 dB @ 899 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 0.18,
+   "setting": "preset:Pluck",
+   "metric": "aliasing at C7",
+   "value": "-44.1 dB @ 1943 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 0.18,
+   "setting": "preset:Sub Pluck",
+   "metric": "aliasing at C7",
+   "value": "-44.1 dB @ 1943 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "viper",
+   "sev": 0.15,
+   "setting": "sweep mod",
+   "metric": "dead travel at defaults",
+   "value": "40% of the knob (20% with the others at max)",
+   "why": "does nothing until another control is up: the screen/header should say so",
+   "core": false
+  },
+  {
+   "machine": "compactor",
+   "sev": 0.12,
+   "setting": "preset:Peak Clip",
+   "metric": "aliasing at C7",
+   "value": "-44.4 dB @ 4334 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "reese",
+   "sev": 0.12,
+   "setting": "preset:Techno",
+   "metric": "aliasing at C6",
+   "value": "-44.4 dB @ 15768 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 0.12,
+   "setting": "preset:Growl Bass",
+   "metric": "aliasing at C7",
+   "value": "-44.4 dB @ 10610 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  },
+  {
+   "machine": "wavestack",
+   "sev": 0.12,
+   "setting": "preset:Super Saw",
+   "metric": "aliasing at C6",
+   "value": "-44.4 dB @ 15843 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)",
+   "core": false
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+#!/bin/bash
+# bin/cycles-mirror [--frames FRAMES.565|DIR] [--source mirror.cpp]
+#
+# Blackfin cycles of the xyscreen mirror service per presented frame (open-xy
+# sdk/platform/opxy-1.2.0/mirror.cpp, docs/mirror.md). Compiles the real unit with
+# the SDK's native flags and runs sdk_mirror_present on #2636's instruction-set
+# simulator (tools/xyemu/cpu.mjs) with the stock boundary emulated: the presented
+# framebuffer (column-major, 256-pixel columns), USB device mode, the 8192-packet
+# transmit ring (drained between frames) and stock's enqueue as a trap. The trap's
+# own cycles are not counted; it is reported as a packet count. The cycle model is
+# sim/bfin's (ideal memory, no cache misses); see docs/emulator.md.
+#
+# Frames: docs/xyscreen/vectors.json (Maul 45 -> 46 is a knob turn), plus solid and
+# noise frames. --frames adds an animated sequence (N x 480x224 RGB565 LE row-major,
+# e.g. a tools/screens render converted as in #2674) for the per-frame cost of
+# continuous animation.
+set -euo pipefail
+frames=""
+source=""
+legacy=""
+while [ $# -gt 0 ]; do case "$1" in
+  --frames) frames=$2; shift 2;;
+  --source) source=$2; shift 2;;
+  --legacy-budget) legacy="legacy"; shift;;
+  *) echo "unknown option $1" >&2; exit 2;; esac; done
+support="$HOME/Library/Application Support/OPXY-SDK"
+sdk="${OPEN_XY_SDK:-$HOME/code/open-xy}"
+root="$(cd "$(dirname "$0")/.." && pwd)"
+xyemu="$root/tools/xyemu"
+tc="$support/toolchain/bin"
+platform="$sdk/sdk/platform/opxy-1.2.0"
+source="${source:-$platform/mirror.cpp}"
+[ -f "$source" ] || { echo "no mirror service in $sdk (set OPEN_XY_SDK to an SDK with sdk/platform/opxy-1.2.0/mirror.cpp)" >&2; exit 1; }
+scratch="${OPXY_PRIVATE:-$support/private}/work/2682/mirror"
+mkdir -p "$scratch"
+work="$(mktemp -d "$scratch/cycles.XXXXXX")"; trap 'rm -rf "$work"' EXIT
+flags=$("$support/venv/bin/python3" -c "import sys; sys.path.insert(0, sys.argv[1]); from tooling.native import CXX_FLAGS; print(' '.join(CXX_FLAGS))" "$sdk")
+"$tc/bfin-elf-g++" $flags -I"$sdk/sdk/include" -I"$platform" -S "$source" -o "$work/mirror.s"
+"$tc/bfin-elf-as" -mcpu=bf707 -o "$work/mirror.o" "$work/mirror.s"
+"$tc/bfin-elf-as" -mcpu=bf707 -o "$work/clock.o" "$platform/benchmark_clock.s"
+"$tc/bfin-elf-as" -mcpu=bf707 -o "$work/divide.o" "$sdk/sdk/platform/blackfin/divide.s"
+"$tc/bfin-elf-ld" -Ttext=0x8d44a000 -e 0 --no-check-sections -o "$work/mod.elf" "$work/mirror.o" "$work/clock.o" "$work/divide.o"
+"$tc/bfin-elf-objcopy" -O binary "$work/mod.elf" "$work/mod.bin"
+"$tc/bfin-elf-objdump" -t "$work/mod.elf" > "$work/syms.txt"
+"$tc/bfin-elf-objdump" -h "$work/mirror.o" | "$support/venv/bin/python3" -c "
+import re, sys
+s = {}
+for l in sys.stdin:
+    m = re.match(r'\s*\d+\s+\.(text|rodata|data|bss)\S*\s+([0-9a-f]+)', l)
+    if m: s[m[1]] = s.get(m[1], 0) + int(m[2], 16)
+print('mirror.o: text %d B, rodata %d B, data %d B, bss %d B' % tuple(s.get(k, 0) for k in ('text', 'rodata', 'data', 'bss')))"
+node "$root/tools/xyscreen/cycles.mjs" "$xyemu" "$work" "$root/docs/xyscreen/vectors.json" "$frames" "$legacy"

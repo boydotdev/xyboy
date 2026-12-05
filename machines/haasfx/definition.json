@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "haasfx",
+  "name": "Haas",
+  "parameters": [
+    {
+      "id": "haas",
+      "label": "Haas",
+      "default": 0.25,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "dry",
+      "label": "Dry",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    }
+  ],
+  "presets": {
+    "Right": {
+      "haas": 0.25,
+      "dry": 0
+    },
+    "Left": {
+      "haas": 0.75,
+      "dry": 0
+    },
+    "Subtle Right": {
+      "haas": 0.125,
+      "dry": 0
+    },
+    "Subtle Left": {
+      "haas": 0.875,
+      "dry": 0
+    }
+  },
+  "resources": {}
+}

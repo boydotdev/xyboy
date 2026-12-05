@@ -1,0 +1,12 @@
+#!/bin/bash
+set -euo pipefail
+support="$HOME/Library/Application Support/OPXY-SDK"
+sdk_root="${OPEN_XY_SDK:-$HOME/code/open-xy}"
+export PATH="/opt/homebrew/opt/llvm/bin:/opt/homebrew/opt/lld/bin:/opt/homebrew/bin:$PATH"
+command="${1:?Usage: bin/sdk <upstream SDK command> [options]}"
+shift
+case "$command" in
+  build|compile|kit|verify)
+    exec "$support/venv/bin/python3" "$sdk_root/sdk.py" "$command" --toolchain "$support/toolchain/bin" --compiler "$support/toolchain" "$@" ;;
+  *) exec "$support/venv/bin/python3" "$sdk_root/sdk.py" "$command" "$@" ;;
+esac

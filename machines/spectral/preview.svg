@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220"><rect width="480" height="220" fill="black"/><g id="spectral_panel">
+  <path transform="matrix(2 0 0 2 240 184)" d="M-60 -7 L-57 -11 L-53 -8 L-49 -6 L-45 -5 L-41 -4 L-37 -3 L-33 -2 L-30 -1 L-26 -1 L-22 -1 L-18 0 L-14 0 L-10 0 L-6 0 L-2 0 L1 0 L5 0 L9 0 L13 0 L17 0 L21 0 L25 0 L29 0 L32 0 L36 0 L40 0 L44 0 L48 0 L52 0 L56 0 L60 0 L60 0.25 L56 0.25 L52 0.25 L48 0.25 L44 0.25 L40 0.25 L36 0.25 L32 0.25 L29 0.25 L25 0.25 L21 0.25 L17 0.25 L13 0.25 L9 0.25 L5 0.25 L1 0.25 L-2 0.25 L-6 0.25 L-10 0.25 L-14 0.25 L-18 0.25 L-22 -0.75 L-26 -0.75 L-30 -0.75 L-33 -1.75 L-37 -2.75 L-41 -3.75 L-45 -4.75 L-49 -5.75 L-53 -7.75 L-57 -10.75 L-60 -6.75 Z" fill="none" stroke="#575c60" stroke-width="1" stroke-linejoin="miter"/>
+  <path transform="matrix(2 0 0 2 194 51)" d="M-2 0 L2 0 L3 50 L-3 50 Z" fill="#f4f1e8" stroke="#f4f1e8" stroke-width="1" stroke-linejoin="miter"/>
+  <path transform="matrix(2 0 0 2 229 51)" d="M-2 0 L2 0 L3 50 L-3 50 Z" fill="#f4f1e8" stroke="#f4f1e8" stroke-width="1" stroke-linejoin="miter"/>
+  <path transform="matrix(1.7998 0 0 1.7998 265 61)" d="M-2 0 L2 0 L3 50 L-3 50 Z" fill="#f4f1e8" stroke="#f4f1e8" stroke-width="1" stroke-linejoin="miter"/>
+  <path transform="matrix(1.6191 0 0 1.6191 312 70)" d="M-2 0 L2 0 L3 50 L-3 50 Z" fill="#f4f1e8" stroke="#f4f1e8" stroke-width="1" stroke-linejoin="miter"/>
+  <path transform="matrix(1.3594 0 0 1.3594 341 83)" d="M-2 0 L2 0 L3 50 L-3 50 Z" fill="#f4f1e8" stroke="#f4f1e8" stroke-width="1" stroke-linejoin="miter"/>
+  <path transform="matrix(1.2197 0 0 1.2197 381 90)" d="M-2 0 L2 0 L3 50 L-3 50 Z" fill="#f4f1e8" stroke="#f4f1e8" stroke-width="1" stroke-linejoin="miter"/>
+  <path transform="matrix(1.0996 0 0 1.0996 416 96)" d="M-2 0 L2 0 L3 50 L-3 50 Z" fill="#f4f1e8" stroke="#f4f1e8" stroke-width="1" stroke-linejoin="miter"/>
+  <circle transform="matrix(0.9043 0 0 0.9043 194 48)" cx="0" cy="0" r="2" fill="#8fdd6c" stroke="#8fdd6c" stroke-width="1"/>
+  <circle transform="matrix(0.8408 0 0 0.8408 229 48)" cx="0" cy="0" r="2" fill="#8fdd6c" stroke="#8fdd6c" stroke-width="1"/>
+  <circle transform="matrix(0.8086 0 0 0.8086 265 58)" cx="0" cy="0" r="2" fill="#8fdd6c" stroke="#8fdd6c" stroke-width="1"/>
+  <circle transform="matrix(0.7969 0 0 0.7969 312 67)" cx="0" cy="0" r="2" fill="#8fdd6c" stroke="#8fdd6c" stroke-width="1"/>
+  <circle transform="matrix(0.7812 0 0 0.7812 341 80)" cx="0" cy="0" r="2" fill="#8fdd6c" stroke="#8fdd6c" stroke-width="1"/>
+  <circle transform="matrix(0.7744 0 0 0.7744 381 87)" cx="0" cy="0" r="2" fill="#8fdd6c" stroke="#8fdd6c" stroke-width="1"/>
+  <circle transform="matrix(0.7695 0 0 0.7695 416 93)" cx="0" cy="0" r="2" fill="#8fdd6c" stroke="#8fdd6c" stroke-width="1"/>
+  <path transform="matrix(1 0 0 1 143 181)" d="M0 -12 L0 7" fill="none" stroke="#8fdd6c" stroke-width="1" stroke-linejoin="miter"/>
+  <path transform="matrix(1 0 0 1 143 180)" d="M0 -12 L0 7" fill="none" stroke="#575c60" stroke-width="1" stroke-linejoin="miter"/>
+  <path transform="matrix(1 0 0 1 143 180)" d="M0 -12 L0 7" fill="none" stroke="#575c60" stroke-width="1" stroke-linejoin="miter"/>
+</g></svg>

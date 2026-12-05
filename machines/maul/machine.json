@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "sdk": "1.2",
+  "kind": "synth",
+  "description": "A talking FM jaw: phase-modulated growl folded hot, speaking through two moving vowel formants, squashed in two bands over a clean sub.",
+  "identity": {
+    "engine": 44,
+    "page": 92
+  },
+  "presetDefaults": {
+    "amp": {
+      "attack": 0,
+      "decay": 6554,
+      "sustain": 29491,
+      "release": 3277
+    }
+  }
+}

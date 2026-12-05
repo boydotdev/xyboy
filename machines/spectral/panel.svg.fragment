@@ -1,0 +1,64 @@
+<g id="spectral_panel">
+<path id="spectral_node_0" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -32 0 L -31 0 L -30 0 L -29 0 L -28 0 L -27 0 L -26 0 L -25 0 L -24 0 L -23 0 L -22 0 L -21 0 L -20 0 L -19 0 L -18 0 L -17 0 L -16 0 L -15 0 L -14 0 L -13 0 L -12 0 L -11 0 L -10 0 L -9 0 L -8 0 L -7 0 L -6 0 L -5 0 L -4 0 L -3 0 L -2 0 L -1 0 L 0 0 L 1 0 L 2 0 L 3 0 L 4 0 L 5 0 L 6 0 L 7 0 L 8 0 L 9 0 L 10 0 L 11 0 L 12 0 L 13 0 L 14 0 L 15 0 L 16 0 L 17 0 L 18 0 L 19 0 L 20 0 L 21 0 L 22 0 L 23 0 L 24 0 L 25 0 L 26 0 L 27 0 L 28 0 L 29 0 L 30 0 L 31 0 Z" fill="none" stroke-width="1"/>
+<path id="spectral_node_1" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -32 0 L -31 0 L -30 0 L -29 0 L -28 0 L -27 0 L -26 0 L -25 0 L -24 0 L -23 0 L -22 0 L -21 0 L -20 0 L -19 0 L -18 0 L -17 0 L -16 0 L -15 0 L -14 0 L -13 0 L -12 0 L -11 0 L -10 0 L -9 0 L -8 0 L -7 0 L -6 0 L -5 0 L -4 0 L -3 0 L -2 0 L -1 0 L 0 0 L 1 0 L 2 0 L 3 0 L 4 0 L 5 0 L 6 0 L 7 0 L 8 0 L 9 0 L 10 0 L 11 0 L 12 0 L 13 0 L 14 0 L 15 0 L 16 0 L 17 0 L 18 0 L 19 0 L 20 0 L 21 0 L 22 0 L 23 0 L 24 0 L 25 0 L 26 0 L 27 0 L 28 0 L 29 0 L 30 0 L 31 0 Z" fill="none" stroke-width="2"/>
+<path id="spectral_node_2" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<path id="spectral_node_3" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<path id="spectral_node_4" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<path id="spectral_node_5" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<path id="spectral_node_6" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<path id="spectral_node_7" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<path id="spectral_node_8" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<path id="spectral_node_9" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<path id="spectral_node_10" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<path id="spectral_node_11" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<path id="spectral_node_12" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<path id="spectral_node_13" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<path id="spectral_node_14" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<path id="spectral_node_15" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<path id="spectral_node_16" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<path id="spectral_node_17" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -2 0 L 2 0 L 3 50 L -3 50 Z" fill="#f4f1e8" stroke-width="0.6"/>
+<circle id="spectral_node_18" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<circle id="spectral_node_19" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<circle id="spectral_node_20" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<circle id="spectral_node_21" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<circle id="spectral_node_22" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<circle id="spectral_node_23" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<circle id="spectral_node_24" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<circle id="spectral_node_25" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<circle id="spectral_node_26" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<circle id="spectral_node_27" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<circle id="spectral_node_28" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<circle id="spectral_node_29" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<circle id="spectral_node_30" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<circle id="spectral_node_31" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<circle id="spectral_node_32" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<circle id="spectral_node_33" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="2" fill="#f4f1e8"/>
+<path id="spectral_node_34" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -16 -40 L -24 -40 L -24 40 L -16 40 M 16 -40 L 24 -40 L 24 40 L 16 40" fill="none" stroke-width="2"/>
+<path id="spectral_node_35" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M 0 -12 L 0 7" fill="none" stroke-width="2"/>
+<path id="spectral_node_36" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M 0 -12 L 0 7" fill="none" stroke-width="2"/>
+<path id="spectral_node_37" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M 0 -12 L 0 7" fill="none" stroke-width="2"/>
+<path id="spectral_node_38" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -22 0 L 22 0 M -22 -4 L -22 4 M 22 -4 L 22 4" fill="none" stroke-width="3"/>
+<path id="spectral_node_39" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -22 0 L 22 0 M -22 -4 L -22 4 M 22 -4 L 22 4" fill="none" stroke-width="3"/>
+<path id="spectral_node_40" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -22 0 L 22 0 M -22 -4 L -22 4 M 22 -4 L 22 4" fill="none" stroke-width="3"/>
+<path id="spectral_node_41" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -22 0 L 22 0 M -22 -4 L -22 4 M 22 -4 L 22 4" fill="none" stroke-width="3"/>
+<path id="spectral_node_42" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -22 0 L 22 0 M -22 -4 L -22 4 M 22 -4 L 22 4" fill="none" stroke-width="3"/>
+<path id="spectral_node_43" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" d="M -22 0 L 22 0 M -22 -4 L -22 4 M 22 -4 L 22 4" fill="none" stroke-width="3"/>
+<circle id="spectral_node_44" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="1" fill="#f4f1e8"/>
+<circle id="spectral_node_45" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="1" fill="#f4f1e8"/>
+<circle id="spectral_node_46" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="1" fill="#f4f1e8"/>
+<circle id="spectral_node_47" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="1" fill="#f4f1e8"/>
+<circle id="spectral_node_48" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="1" fill="#f4f1e8"/>
+<circle id="spectral_node_49" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="1" fill="#f4f1e8"/>
+<circle id="spectral_node_50" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="1" fill="#f4f1e8"/>
+<circle id="spectral_node_51" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="1" fill="#f4f1e8"/>
+<circle id="spectral_node_52" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="1" fill="#f4f1e8"/>
+<circle id="spectral_node_53" transform="matrix(1 0 0 1 640 320)" stroke="#f4f1e8" cx="0" cy="0" r="1" fill="#f4f1e8"/>
+<text id="spectral_text_0" transform="matrix(1 0 0 1 640 320)" fill="#f4f1e8" font-size="12px" font-family="sans-serif"> </text>
+<text id="spectral_text_1" transform="matrix(1 0 0 1 640 320)" fill="#f4f1e8" font-size="12px" font-family="sans-serif"> </text>
+<text id="spectral_text_2" transform="matrix(1 0 0 1 640 320)" fill="#f4f1e8" font-size="12px" font-family="sans-serif"> </text>
+<text id="spectral_text_3" transform="matrix(1 0 0 1 640 320)" fill="#f4f1e8" font-size="12px" font-family="sans-serif"> </text>
+<circle id="spectral_palette_0" cx="640" cy="320" r="1" fill="#f4f1e8" stroke="#f4f1e8" stroke-width="1"/>
+<circle id="spectral_palette_1" cx="640" cy="320" r="1" fill="#575c60" stroke="#575c60" stroke-width="1"/>
+<circle id="spectral_palette_2" cx="640" cy="320" r="1" fill="#8fdd6c" stroke="#8fdd6c" stroke-width="1"/>
+<circle id="spectral_palette_3" cx="640" cy="320" r="1" fill="#ff8b37" stroke="#ff8b37" stroke-width="1"/>
+</g>

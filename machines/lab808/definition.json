@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "lab808",
+  "name": "808lab",
+  "parameters": [
+    {
+      "id": "length",
+      "label": "Length",
+      "default": 0.585,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "punch",
+      "label": "Punch",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 24
+      },
+      "display": "semitones"
+    },
+    {
+      "id": "clip",
+      "label": "Clip",
+      "default": 0.1,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "ring",
+      "label": "Ring",
+      "default": 0.41,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "haas",
+      "label": "Haas",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent",
+      "control": 3
+    }
+  ],
+  "presets": {
+    "CTM Ring 808": {
+      "length": 0.585,
+      "punch": 0,
+      "clip": 0.1,
+      "ring": 0.41,
+      "haas": 0
+    },
+    "Deep Clip 808": {
+      "length": 0.7,
+      "punch": 0.5,
+      "clip": 0.75,
+      "ring": 0,
+      "haas": 0
+    },
+    "Clipped Ring": {
+      "length": 0.65,
+      "punch": 0.25,
+      "clip": 0.55,
+      "ring": 0.5,
+      "haas": 0
+    },
+    "Clean 808": {
+      "length": 0.6,
+      "punch": 0.5,
+      "clip": 0,
+      "ring": 0,
+      "haas": 0
+    },
+    "808 Kick": {
+      "length": 0.12,
+      "punch": 0.75,
+      "clip": 0.35,
+      "ring": 0,
+      "haas": 0
+    }
+  },
+  "resources": {
+    "voiceBytes": 440,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 44,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 5,
+      "texts": 0,
+      "palette": 5
+    },
+    "stereoOutput": 1
+  }
+}

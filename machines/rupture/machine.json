@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "sdk": "1.2",
+  "kind": "synth",
+  "description": "A metallic transformation cannon: phase-warped saw strikes ring through a short saturated comb with a moving notch, squashed in two bands over a clean sub.",
+  "identity": {
+    "engine": 45,
+    "page": 93
+  },
+  "presetDefaults": {
+    "amp": {
+      "attack": 0,
+      "decay": 6554,
+      "sustain": 29491,
+      "release": 3277
+    }
+  }
+}

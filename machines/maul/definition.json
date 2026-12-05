@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "id": "maul",
+  "name": "Maul",
+  "parameters": [
+    {
+      "id": "bite",
+      "label": "Bite",
+      "default": 0.564,
+      "mapping": {
+        "kind": "power",
+        "maximum": 6,
+        "exponent": 1.6
+      },
+      "display": "ratio"
+    },
+    {
+      "id": "jaw",
+      "label": "Jaw",
+      "default": 0.35,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "motion",
+      "label": "Motion",
+      "default": 0.4358,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 40,
+        "maximum": 2000
+      },
+      "display": "duration"
+    },
+    {
+      "id": "crush",
+      "label": "Crush",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 24
+      },
+      "display": "ratio"
+    },
+    {
+      "id": "ratio",
+      "label": "Ratio",
+      "default": 0.4375,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          "x0.5",
+          "x1",
+          "x1.5",
+          "x2",
+          "x3",
+          "x4",
+          "x6",
+          "x8"
+        ]
+      },
+      "display": "enum",
+      "control": 0
+    },
+    {
+      "id": "throat",
+      "label": "Throat",
+      "default": 0.375,
+      "mapping": {
+        "kind": "linear",
+        "minimum": -12,
+        "maximum": 12
+      },
+      "display": "semitones",
+      "control": 1
+    },
+    {
+      "id": "shape",
+      "label": "Shape",
+      "default": 0.375,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          "jab",
+          "yowl",
+          "twice",
+          "hold"
+        ]
+      },
+      "display": "enum",
+      "control": 2
+    },
+    {
+      "id": "sub",
+      "label": "Sub",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent",
+      "control": 3
+    }
+  ],
+  "presets": {
+    "Jawbreaker": {
+      "bite": 0.564,
+      "jaw": 0.35,
+      "motion": 0.4358,
+      "crush": 0.5,
+      "ratio": 0.4375,
+      "throat": 0.375,
+      "shape": 0.375,
+      "sub": 0.5
+    },
+    "Acid Goblin": {
+      "bite": 0.4547,
+      "jaw": 0.75,
+      "motion": 0.2586,
+      "crush": 0.6667,
+      "ratio": 0.5625,
+      "throat": 0.625,
+      "shape": 0.125,
+      "sub": 0.4
+    },
+    "Double Bite": {
+      "bite": 0.7517,
+      "jaw": 0.6,
+      "motion": 0.5617,
+      "crush": 0.75,
+      "ratio": 0.3125,
+      "throat": 0.25,
+      "shape": 0.625,
+      "sub": 0.5833
+    }
+  },
+  "resources": {
+    "voiceBytes": 88,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 64,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 73,
+      "texts": 0,
+      "palette": 16
+    }
+  }
+}

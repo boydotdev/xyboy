@@ -1,0 +1,60 @@
+<g id="reese_panel">
+  <!-- Sub: grey dots of radius 1.5 on a sine across the whole width, behind the ribbons. -->
+  <circle id="reese_node_4" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_5" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_6" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_7" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_8" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_9" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_10" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_11" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_12" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_13" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_14" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_15" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_16" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_17" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_18" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_19" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_20" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_21" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_22" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_23" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_24" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_25" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_26" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_27" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_28" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_29" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_30" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_31" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_32" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_33" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_34" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_node_35" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="1.5" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <!-- Ribbon 2: the outer pair: sharp out, flat back. -->
+  <path id="reese_node_2" transform="matrix(1 0 0 1 240 44)" d="M -63 0 L -58.9355 -0.1956 L -54.871 -0.4945 L -50.8065 -0.8965 L -46.7419 -1.5711 L -42.6774 1.9897 L -38.6129 1.7316 L -34.5484 1.4735 L -30.4839 1.2155 L -26.4194 0.9574 L -22.3548 0.6994 L -18.2903 0.4413 L -14.2258 0.1832 L -10.1613 -0.0748 L -6.0968 -0.3329 L -2.0323 -0.591 L 2.0323 -0.849 L 6.0968 -1.1071 L 10.1613 -1.3652 L 14.2258 -1.6232 L 18.2903 0.1006 L 22.3548 1.8606 L 26.4194 1.6026 L 30.4839 1.3445 L 34.5484 1.0865 L 38.6129 0.8284 L 42.6774 0.5703 L 46.7419 0.2498 L 50.8065 0.0325 L 54.871 -0.0815 L 58.9355 -0.0924 L 63 0 L 63 2 L 58.9355 1.9076 L 54.871 1.9185 L 50.8065 2.0325 L 46.7419 2.2498 L 42.6774 2.5703 L 38.6129 2.8284 L 34.5484 3.0865 L 30.4839 3.3445 L 26.4194 3.6026 L 22.3548 3.8606 L 18.2903 2.1006 L 14.2258 0.3768 L 10.1613 0.6348 L 6.0968 0.8929 L 2.0323 1.151 L -2.0323 1.409 L -6.0968 1.6671 L -10.1613 1.9252 L -14.2258 2.1832 L -18.2903 2.4413 L -22.3548 2.6994 L -26.4194 2.9574 L -30.4839 3.2155 L -34.5484 3.4735 L -38.6129 3.7316 L -42.6774 3.9897 L -46.7419 0.4289 L -50.8065 1.1035 L -54.871 1.5055 L -58.9355 1.8044 L -63 2 Z" fill="none" stroke="#C8C8C8" stroke-width="2"/>
+  <!-- Ribbon 1: the centre saw out, the octave-down saw back. -->
+  <path id="reese_node_1" transform="matrix(1 0 0 1 240 112)" d="M -63 0 L -58.9355 -0.0774 L -54.871 -0.3097 L -50.8065 -0.6968 L -46.7419 -1.2387 L -42.6774 -1.9355 L -38.6129 -2.3226 L -34.5484 -1.6452 L -30.4839 2.9032 L -26.4194 2.5161 L -22.3548 2.129 L -18.2903 1.7419 L -14.2258 1.3548 L -10.1613 0.9677 L -6.0968 0.5806 L -2.0323 0.1935 L 2.0323 -0.1935 L 6.0968 -0.5806 L 10.1613 -0.9677 L 14.2258 -1.3548 L 18.2903 -1.7419 L 22.3548 -2.129 L 26.4194 -2.5161 L 30.4839 1.4516 L 34.5484 2.7097 L 38.6129 2.3226 L 42.6774 1.9355 L 46.7419 1.2387 L 50.8065 0.6968 L 54.871 0.3097 L 58.9355 0.0774 L 63 0 L 63 2 L 58.9355 2.0774 L 54.871 2.3097 L 50.8065 2.6968 L 46.7419 3.2387 L 42.6774 3.9355 L 38.6129 4.3226 L 34.5484 4.7097 L 30.4839 3.4516 L 26.4194 -0.5161 L 22.3548 -0.129 L 18.2903 0.2581 L 14.2258 0.6452 L 10.1613 1.0323 L 6.0968 1.4194 L 2.0323 1.8065 L -2.0323 2.1935 L -6.0968 2.5806 L -10.1613 2.9677 L -14.2258 3.3548 L -18.2903 3.7419 L -22.3548 4.129 L -26.4194 4.5161 L -30.4839 4.9032 L -34.5484 0.3548 L -38.6129 -0.3226 L -42.6774 0.0645 L -46.7419 0.7613 L -50.8065 1.3032 L -54.871 1.6903 L -58.9355 1.9226 L -63 2 Z" fill="none" stroke="#C8C8C8" stroke-width="2"/>
+  <!-- Ribbon 0: the beating pair: sharp out, flat back. -->
+  <path id="reese_node_0" transform="matrix(1 0 0 1 240 78)" d="M -63 0 L -58.9355 -0.1868 L -54.871 -0.5671 L -50.8065 -1.141 L -46.7419 -1.9084 L -42.6774 -2.8694 L -38.6129 -2.5984 L -34.5484 3.6629 L -30.4839 3.179 L -26.4194 2.6952 L -22.3548 2.2113 L -18.2903 1.7274 L -14.2258 1.2435 L -10.1613 0.7597 L -6.0968 0.2758 L -2.0323 -0.2081 L 2.0323 -0.6919 L 6.0968 -1.1758 L 10.1613 -1.6597 L 14.2258 -2.1435 L 18.2903 -2.6274 L 22.3548 -3.1113 L 26.4194 1.2726 L 30.4839 3.421 L 34.5484 2.9371 L 38.6129 2.4532 L 42.6774 1.9694 L 46.7419 1.1884 L 50.8065 0.601 L 54.871 0.2071 L 58.9355 0.0068 L 63 0 L 63 2 L 58.9355 2.0068 L 54.871 2.2071 L 50.8065 2.601 L 46.7419 3.1884 L 42.6774 3.9694 L 38.6129 4.4532 L 34.5484 4.9371 L 30.4839 5.421 L 26.4194 3.2726 L 22.3548 -1.1113 L 18.2903 -0.6274 L 14.2258 -0.1435 L 10.1613 0.3403 L 6.0968 0.8242 L 2.0323 1.3081 L -2.0323 1.7919 L -6.0968 2.2758 L -10.1613 2.7597 L -14.2258 3.2435 L -18.2903 3.7274 L -22.3548 4.2113 L -26.4194 4.6952 L -30.4839 5.179 L -34.5484 5.6629 L -38.6129 -0.5984 L -42.6774 -0.8694 L -46.7419 0.0916 L -50.8065 0.859 L -54.871 1.4329 L -58.9355 1.8132 L -63 2 Z" fill="none" stroke="#F0F0F0" stroke-width="2.5"/>
+  <!-- Ribbon 3: the sum after Grit and the dirt stage. -->
+  <path id="reese_node_3" transform="matrix(1 0 0 1 240 168)" d="M -63 0 L -58.9355 -0.1548 L -54.871 -0.6194 L -50.8065 -1.3935 L -46.7419 -2.4774 L -42.6774 -3.871 L -38.6129 -4.6452 L -34.5484 -3.2903 L -30.4839 5.8065 L -26.4194 5.0323 L -22.3548 4.2581 L -18.2903 3.4839 L -14.2258 2.7097 L -10.1613 1.9355 L -6.0968 1.1613 L -2.0323 0.3871 L 2.0323 -0.3871 L 6.0968 -1.1613 L 10.1613 -1.9355 L 14.2258 -2.7097 L 18.2903 -3.4839 L 22.3548 -4.2581 L 26.4194 -5.0323 L 30.4839 2.9032 L 34.5484 5.4194 L 38.6129 4.6452 L 42.6774 3.871 L 46.7419 2.4774 L 50.8065 1.3935 L 54.871 0.6194 L 58.9355 0.1548 L 63 0 L 63 2 L 58.9355 2.1548 L 54.871 2.6194 L 50.8065 3.3935 L 46.7419 4.4774 L 42.6774 5.871 L 38.6129 6.6452 L 34.5484 7.4194 L 30.4839 4.9032 L 26.4194 -3.0323 L 22.3548 -2.2581 L 18.2903 -1.4839 L 14.2258 -0.7097 L 10.1613 0.0645 L 6.0968 0.8387 L 2.0323 1.6129 L -2.0323 2.3871 L -6.0968 3.1613 L -10.1613 3.9355 L -14.2258 4.7097 L -18.2903 5.4839 L -22.3548 6.2581 L -26.4194 7.0323 L -30.4839 7.8065 L -34.5484 -1.2903 L -38.6129 -2.6452 L -42.6774 -1.871 L -46.7419 -0.4774 L -50.8065 0.6065 L -54.871 1.3806 L -58.9355 1.8452 L -63 2 Z" fill="none" stroke="#F0F0F0" stroke-width="2"/>
+  <!-- Squash: clamps, brackets 240 px wide with 8 px legs toward the sum. -->
+  <path id="reese_node_36" transform="matrix(1 0 0 1 640 320)" d="M -120 8 L -120 0 L 120 0 L 120 8" fill="none" stroke="#8A8A8A" stroke-width="2.5"/>
+  <path id="reese_node_37" transform="matrix(1 0 0 1 640 320)" d="M -120 8 L -120 0 L 120 0 L 120 8" fill="none" stroke="#8A8A8A" stroke-width="2.5"/>
+  <!-- Palette: pair, grey, clamps, four fade steps, the sum's six weights. -->
+  <circle id="reese_palette_0" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#F0F0F0" stroke="#F0F0F0" stroke-width="1.25"/>
+  <circle id="reese_palette_1" transform="matrix(1 0 0 1 640 124)" cx="0" cy="0" r="1" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="0.5"/>
+  <circle id="reese_palette_2" transform="matrix(1 0 0 1 640 128)" cx="0" cy="0" r="1" fill="#8A8A8A" stroke="#8A8A8A" stroke-width="2.5"/>
+  <circle id="reese_palette_3" transform="matrix(1 0 0 1 640 132)" cx="0" cy="0" r="1" fill="#3C3C3C" stroke="#3C3C3C" stroke-width="1"/>
+  <circle id="reese_palette_4" transform="matrix(1 0 0 1 640 136)" cx="0" cy="0" r="1" fill="#6A6A6A" stroke="#6A6A6A" stroke-width="1"/>
+  <circle id="reese_palette_5" transform="matrix(1 0 0 1 640 140)" cx="0" cy="0" r="1" fill="#9A9A9A" stroke="#9A9A9A" stroke-width="1"/>
+  <circle id="reese_palette_6" transform="matrix(1 0 0 1 640 144)" cx="0" cy="0" r="1" fill="#C8C8C8" stroke="#C8C8C8" stroke-width="1"/>
+  <circle id="reese_palette_7" transform="matrix(1 0 0 1 640 148)" cx="0" cy="0" r="1" fill="#F0F0F0" stroke="#F0F0F0" stroke-width="1"/>
+  <circle id="reese_palette_8" transform="matrix(1 0 0 1 640 152)" cx="0" cy="0" r="1" fill="#F0F0F0" stroke="#F0F0F0" stroke-width="1.5"/>
+  <circle id="reese_palette_9" transform="matrix(1 0 0 1 640 156)" cx="0" cy="0" r="1" fill="#F0F0F0" stroke="#F0F0F0" stroke-width="2"/>
+  <circle id="reese_palette_10" transform="matrix(1 0 0 1 640 160)" cx="0" cy="0" r="1" fill="#F0F0F0" stroke="#F0F0F0" stroke-width="2.5"/>
+  <circle id="reese_palette_11" transform="matrix(1 0 0 1 640 164)" cx="0" cy="0" r="1" fill="#F0F0F0" stroke="#F0F0F0" stroke-width="3"/>
+  <circle id="reese_palette_12" transform="matrix(1 0 0 1 640 168)" cx="0" cy="0" r="1" fill="#F0F0F0" stroke="#F0F0F0" stroke-width="3.5"/>
+</g>

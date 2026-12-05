@@ -1,0 +1,16 @@
+{
+  "id": "testsaw",
+  "name": "Test Saw",
+  "kind": "synth",
+  "description": "SDK proof machine: one band-limited saw with a lowpass and a decay. Not for release.",
+  "identity": { "engine": 62, "page": 127 },
+  "controls": [
+    { "name": "Level", "knob": 0, "format": "percent", "default": 26214 },
+    { "name": "Detune", "knob": 1, "format": "percent", "default": 0 },
+    { "name": "Cutoff", "knob": 2, "format": "percent", "default": 24575 },
+    { "name": "Decay", "knob": 3, "format": "percent", "default": 22937 }
+  ],
+  "sources": ["engine.cpp"],
+  "budgetBytes": 16384,
+  "release": false
+}

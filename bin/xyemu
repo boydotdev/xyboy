@@ -1,0 +1,15 @@
+#!/usr/bin/env node
+// xyemu — Blackfin (BF707) emulator for xyboy. `xyemu boot` runs the whole OP-XY OS; see docs/emulator-os.md.
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { main } from '../tools/xyemu/cli.mjs';
+const [cmd, ...rest] = process.argv.slice(2);
+if (cmd === 'play' || cmd === 'compare') {
+  const result = spawnSync(fileURLToPath(new URL('./cycles', import.meta.url)), rest, {stdio: 'inherit'});
+  process.exit(result.status ?? 1);
+}
+if (cmd !== 'boot') {
+  console.error('usage: xyemu play|compare machines/<id> [--poly N] [--blocks N] [--set v0,v1,...] [--out DIRECTORY]\n       xyemu boot <os.ldr> [--role audio|gui] [--ms N]');
+  process.exit(2);
+}
+main(rest);

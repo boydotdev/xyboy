@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xy/screen diagnostics</title>
+<meta name="color-scheme" content="dark">
+<style>
+@font-face { font-family: 'Martian Mono'; src: url(fonts/martian-mono.woff2) format('woff2'); font-weight: 100 800; font-stretch: 75% 112.5%; font-display: swap; }
+:root { --page: #0a0a0b; --raise: #1a1a1c; --line: #2a2a2d; --g2: #6d6d70; --g3: #a9a9ac; --ink: #e9e7e1; --acc: #ff5b14; --ok: #43d17a; --warn: #ffd23f; --bad: #ff3b30;
+  --mono: 'Martian Mono', ui-monospace, monospace; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 11px/1.5 var(--mono); padding: 14px 18px 40px; }
+h1 { font: 600 14px var(--mono); margin: 0 0 10px; } h1 i { color: var(--acc); font-style: normal; }
+h2 { font: 500 10px var(--mono); color: var(--g3); text-transform: lowercase; letter-spacing: .06em; margin: 0 0 6px; }
+button, input, select { font: inherit; color: inherit; background: var(--raise); border: 1px solid var(--line); border-radius: 4px; padding: 3px 8px; }
+button { cursor: pointer; } button:hover { border-color: var(--g2); } button.on { border-color: var(--acc); color: var(--acc); }
+input[type=number] { width: 52px; }
+.bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 12px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 12px; }
+section { background: #111113; border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; min-width: 0; }
+table { border-collapse: collapse; width: 100%; } td, th { text-align: left; padding: 1px 8px 1px 0; vertical-align: top; white-space: nowrap; }
+th { color: var(--g2); font-weight: 400; } td.n { text-align: right; font-variant-numeric: tabular-nums; }
+.ok { color: var(--ok); } .warn { color: var(--warn); } .bad { color: var(--bad); } .dim { color: var(--g2); }
+pre { margin: 0; white-space: pre-wrap; word-break: break-all; }
+#verdict { font-size: 12px; padding: 8px 12px; border-radius: 6px; border: 1px solid var(--line); margin-bottom: 12px; }
+#log { height: 360px; overflow: auto; background: #070708; border: 1px solid var(--line); border-radius: 4px; padding: 6px; font-size: 10px; }
+#log div { white-space: pre; } #log .in { color: var(--ink); } #log .out { color: var(--acc); } #log .note { color: var(--warn); }
+.fb { position: relative; display: inline-block; line-height: 0; } .fb canvas { width: 960px; max-width: 100%; image-rendering: pixelated; background: #000; }
+.fb .vis { position: absolute; border: 1px dashed var(--ok); pointer-events: none; }
+.wide { grid-column: 1 / -1; }
+</style>
+</head>
+<body>
+<h1><i>xy</i>/screen diagnostics <span class="dim">· raw MIDI view of the mirror link · screenshot this page</span></h1>
+<div class="bar">
+  <button id="goDevice">connect op-xy</button><button id="goSim">simulator</button>
+  <span class="dim">|</span>
+  <button data-send="hello">hello</button><button data-send="start">start</button><input type="number" id="fps" value="30" min="0" max="60" title="max fps for START"> fps <input type="number" id="budget" value="0" min="0" max="8" step="0.25" title="device encode ms per sent frame (0 = its default, 2 ms)"> ms
+  <button data-send="stop">stop</button><button data-send="keyframe">keyframe</button>
+  <label><input type="checkbox" id="keep" checked> keepalive 1 s</label>
+  <button data-send="identity" title="universal identity request (F0 7E 7F 06 01 F7): stock firmware answers it, so a reply proves SysEx reaches the OP-XY">identity?</button>
+  <span class="dim">|</span>
+  key <input type="number" id="key" value="10" min="0" max="71"><button data-send="key">press</button>
+  knob <input type="number" id="enc" value="0" min="0" max="3"><button data-send="knob-">−1</button><button data-send="knob+">+1</button>
+  <span class="dim">|</span>
+  <button id="copy">copy report</button><button id="save">download log</button>
+  <label><input type="checkbox" id="hideTiles" checked> hide TILES in log</label><label><input type="checkbox" id="pause"> pause log</label>
+</div>
+<div id="verdict" class="dim">not connected. Plug the OP-XY in over USB-C, then press <b>connect op-xy</b> and allow MIDI with SysEx.</div>
+<div class="grid">
+  <section><h2>01 environment</h2><table id="env"></table></section>
+  <section><h2>02 midi ports</h2><table id="ports"></table></section>
+  <section><h2>03 hello reply</h2><pre id="hello" class="dim">none yet</pre><h2 style="margin-top:10px">device cost (STATS, once a second)</h2><pre id="cost" class="dim">none yet</pre></section>
+  <section><h2>04 counters</h2><table id="counts"></table></section>
+  <section class="wide"><h2>05 framebuffer: all 480×224 rows, 2× · dashed = visible rect from hello ·
+    colours <select id="order"><option>rgb</option><option>bgr</option><option>swap</option></select></h2>
+    <div class="fb"><canvas id="fb" width="480" height="224"></canvas><div class="vis" id="vis"></div></div></section>
+  <section class="wide"><h2>06 message log (newest last; ← device, → host)</h2><div id="log"></div></section>
+</div>
+<script type="module" src="js/diag.js"></script>
+</body>
+</html>

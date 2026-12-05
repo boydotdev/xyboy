@@ -1,0 +1,42 @@
+[
+ {
+  "id": "maul",
+  "file": "maul.png",
+  "frames": 90,
+  "fps": 60.06,
+  "exact565": false,
+  "source_start": 25
+ },
+ {
+  "id": "reese",
+  "file": "reese.png",
+  "frames": 90,
+  "fps": 60.06,
+  "exact565": true,
+  "source_start": 109
+ },
+ {
+  "id": "hoover",
+  "file": "hoover.png",
+  "frames": 90,
+  "fps": 60.06,
+  "exact565": true,
+  "source_start": 25
+ },
+ {
+  "id": "patchboy",
+  "file": "patchboy.png",
+  "frames": 90,
+  "fps": 60.06,
+  "exact565": true,
+  "source_start": 0
+ },
+ {
+  "id": "wavestack",
+  "file": "wavestack.png",
+  "frames": 66,
+  "fps": 60.06,
+  "exact565": true,
+  "source_start": 60
+ }
+]

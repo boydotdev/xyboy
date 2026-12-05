@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "id": "viper",
+  "name": "Viper",
+  "parameters": [
+    {
+      "id": "wave",
+      "label": "Wave",
+      "default": 0.0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "buzz",
+      "label": "Buzz",
+      "default": 0.7114,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "mod",
+      "label": "Mod",
+      "default": 0.0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "drive",
+      "label": "Drive",
+      "default": 0.3,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "tone",
+      "label": "Tone",
+      "default": 0.5,
+      "control": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "floor",
+      "label": "Floor",
+      "default": 0.0,
+      "control": 1,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "rate",
+      "label": "Rate",
+      "default": 0.5,
+      "control": 2,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 0.25,
+        "maximum": 40
+      },
+      "display": "percent"
+    },
+    {
+      "id": "filter",
+      "label": "Filter",
+      "default": 1.0,
+      "control": 3,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    }
+  ],
+  "presets": {
+    "Viper Sub": {
+      "wave": 0.0,
+      "buzz": 0.7114,
+      "mod": 0.0,
+      "drive": 0.3,
+      "tone": 0.5,
+      "floor": 0.0,
+      "rate": 0.5,
+      "filter": 1.0
+    },
+    "Buzz Saw": {
+      "wave": 0.67,
+      "buzz": 0.8618,
+      "mod": 0.0,
+      "drive": 0.4,
+      "tone": 0.5,
+      "floor": 0.08,
+      "rate": 0.5,
+      "filter": 0.7917
+    },
+    "Square Fizz": {
+      "wave": 1.0,
+      "buzz": 0.7884,
+      "mod": 0.0,
+      "drive": 0.2,
+      "tone": 0.553,
+      "floor": 0.04,
+      "rate": 0.5,
+      "filter": 0.475
+    },
+    "Chop LFO": {
+      "wave": 0.1,
+      "buzz": 1.0,
+      "mod": 1.0,
+      "drive": 0.4,
+      "tone": 0.5,
+      "floor": 0.0,
+      "rate": 0.62,
+      "filter": 1.0
+    },
+    "Dark Rumble": {
+      "wave": 0.33,
+      "buzz": 0.63,
+      "mod": 0.3,
+      "drive": 0.6,
+      "tone": 0.22,
+      "floor": 0.15,
+      "rate": 0.3,
+      "filter": 0.1583
+    },
+    "Clean Sub": {
+      "wave": 0.0,
+      "buzz": 0.0,
+      "mod": 0.0,
+      "drive": 0.15,
+      "tone": 0.5,
+      "floor": 0.0,
+      "rate": 0.5,
+      "filter": 1.0
+    }
+  },
+  "resources": {
+    "voiceBytes": 44,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 36,
+      "stateAlignment": 4,
+      "paths": 0,
+      "points": 0,
+      "nodes": 93,
+      "texts": 0,
+      "palette": 16
+    }
+  }
+}

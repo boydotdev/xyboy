@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+"""Build all core + local machines, then atomically publish the tailnet site (kit builder at /,
+xyscreen web app at /screen/). --screen-only republishes just the web app next to the live kit."""
+import argparse
+import fcntl
+import json
+import os
+from pathlib import Path
+import plistlib
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.request
+
+ROOT = Path(__file__).resolve().parents[1]
+HOME_DIR = Path.home()
+SUPPORT = HOME_DIR / 'Library/Application Support/OPXY-SDK'
+PRIVATE = SUPPORT / 'private'
+
+def run(*args, cwd=None, env=None):
+    subprocess.run([str(x) for x in args], cwd=cwd, env=env, check=True)
+
+def git(repo, *args):
+    return subprocess.check_output(['git', '-C', str(repo), *args], text=True).strip()
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--sdk', type=Path, default=Path(os.environ.get('OPEN_XY_SDK', HOME_DIR / 'code/open-xy')))
+    parser.add_argument('--core', type=Path, default=SUPPORT / 'core-machines')
+    parser.add_argument('--release-root', type=Path, default=PRIVATE / 'releases',
+                        help='release storage outside Git; free-space reserves apply to this volume')
+    parser.add_argument('--build-only', action='store_true', help='build and validate without switching the service')
+    parser.add_argument('--no-core', action='store_true',
+                        help='publish only machines/*, without the pinned core collection')
+    parser.add_argument('--screen-only', action='store_true',
+                        help='publish only the xyscreen web app (/screen/) next to the live kit, unchanged')
+    parser.add_argument('--recover-kit', action='append', default=[], metavar='NAME=KIT_JSON',
+                        help="also recognize OS files made by this earlier release's kit (the live release is always included)")
+    args = parser.parse_args()
+    sdk = args.sdk.resolve()
+    release_root = args.release_root.resolve()
+    for parent in (release_root, *release_root.parents):
+        if (parent / '.git').exists():
+            raise RuntimeError('Release storage must be outside every Git checkout.')
+    release_root.mkdir(parents=True, exist_ok=True)
+    PRIVATE.mkdir(parents=True, exist_ok=True)
+    with (PRIVATE / 'publish.lock').open('w') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        free = shutil.disk_usage(release_root).free
+        if args.screen_only and (PRIVATE / 'current').resolve().stat().st_dev != release_root.stat().st_dev:
+            raise RuntimeError('Screen-only releases must stay on the live release volume for APFS cloning.')
+        if args.screen_only:   # clones the live release: no new disk, so only the >20 GiB reserve applies
+            if free <= 20 * 1024**3:
+                raise RuntimeError('Disk reserve reached (keep >20 GiB free).')
+            return publish_screen_only(args.build_only, release_root)
+        if free < 23 * 1024**3:
+            raise RuntimeError('Need at least 23 GiB free before publishing (keep >20 GiB free).')
+        pin = json.loads((ROOT / 'core-source.json').read_text())
+        if git(args.core, 'rev-parse', 'HEAD') != pin['commit'] or git(args.core, 'status', '--porcelain'):
+            raise RuntimeError('Core checkout must be clean at core-source.json commit.')
+        for repo in (ROOT, sdk):
+            if git(repo, 'status', '--porcelain', '--untracked-files=normal'):
+                raise RuntimeError(f'Commit source changes before publishing: {repo}')
+        machine_dirs = [] if args.no_core else [p.parent for p in sorted((args.core / 'machines').glob('*/machine.json'))]
+        for folder in sorted((ROOT / 'machines').iterdir()):
+            if folder.is_dir():
+                if not (folder / 'machine.json').is_file():
+                    raise RuntimeError(f'Machine folder missing machine.json: {folder}')
+                machine_dirs.append(folder)
+        release = Path(tempfile.mkdtemp(prefix=time.strftime('%Y%m%d-%H%M%S-'), dir=release_root))
+        collection = release / 'collection.json'
+        collection.write_text(json.dumps({'schema': 1, 'machines': [{'path': str(p)} for p in machine_dirs]}, indent=2) + '\n')
+        python = SUPPORT / 'venv/bin/python3'
+        env = dict(os.environ)
+        env['PATH'] = '/opt/homebrew/opt/llvm/bin:/opt/homebrew/opt/lld/bin:/opt/homebrew/bin:' + env.get('PATH', '')
+        # OS files from the release being replaced (and the ones it recognized) stay recoverable.
+        recover = list(args.recover_kit)
+        live = PRIVATE / 'current'
+        if (live / 'kit/kit.json').is_file():
+            live_source = json.loads((live / 'source.json').read_text())
+            recover.insert(0, f"xyboy {live_source['xyboy'][:7]}={live / 'kit/kit.json'}")
+        run(python, sdk / 'sdk.py', 'kit', '--personal', '--collection', collection,
+            *[arg for item in recover for arg in ('--recover-kit', item)],
+            '--stock-os', PRIVATE / 'stock-1.2.0/os.ldr', '--out', release / 'kit',
+            '--toolchain', SUPPORT / 'toolchain/bin', '--compiler', SUPPORT / 'toolchain',
+            '--preview-cxx', '/opt/homebrew/opt/llvm/bin/clang++', env=env)
+        # Projects store engine/effect/page numbers: a machine published once keeps them.
+        previous = PRIVATE / 'current/kit/source/layout.json'
+        if previous.is_file():
+            before = json.loads(previous.read_text())['machines']
+            after = json.loads((release / 'kit/source/layout.json').read_text())['machines']
+            moved = {k: (v, after.get(k)) for k, v in before.items() if k in after and after[k] != v}
+            if moved:
+                raise RuntimeError(f'Published machine numbers would change: {moved}')
+        if not (sdk / 'node_modules/vite').is_dir():
+            run('npm', 'ci', cwd=sdk, env=env)
+        env.update(OPEN_XY_KIT=str(release / 'kit/opxy-builder.html'), OPEN_XY_OUT_DIR=str(release / 'site'))
+        run('npm', 'run', 'build:release', cwd=sdk, env=env)
+        # Only site/ is web-visible. Firmware and package artifacts are siblings.
+        shutil.copyfile(ROOT / 'bin/serve-site.py', release / 'serve-site.py')
+        copy_screen(release / 'site/screen')
+        (release / 'source.json').write_text(json.dumps({
+            'xyboy': git(ROOT, 'rev-parse', 'HEAD'), 'sdk': git(sdk, 'rev-parse', 'HEAD'),
+            'xyscreen': git(ROOT, 'rev-parse', 'HEAD'),
+            'core': pin, 'machines': [p.name for p in machine_dirs],
+            'recovers': [item.split('=', 1)[0] for item in recover],
+        }, indent=2) + '\n')
+        if shutil.disk_usage(release_root).free <= 20 * 1024**3:
+            raise RuntimeError('Disk reserve reached; keeping the current site active.')
+        print(f'Release: {release}', flush=True)
+        if args.build_only:
+            return
+        switch(release, python)
+
+def switch(release, python):
+    """Point launchd at `release`, verify it over HTTP (else restore the previous job), then
+    flip private/current and restore the tailnet route."""
+    plist_path = HOME_DIR / 'Library/LaunchAgents/com.will.xyboy.plist'
+    old_plist = plist_path.read_bytes() if plist_path.exists() else None
+    job = f'gui/{os.getuid()}/com.will.xyboy'
+    plist = {'Label': 'com.will.xyboy', 'RunAtLoad': True, 'KeepAlive': True,
+             'ProgramArguments': [str(python), str(release / 'serve-site.py'), str(release / 'site')],
+             'WorkingDirectory': str(release),
+             'StandardOutPath': str(HOME_DIR / 'Library/Logs/xyboy.log'),
+             'StandardErrorPath': str(HOME_DIR / 'Library/Logs/xyboy.log')}
+    subprocess.run(['launchctl', 'bootout', job], check=False, capture_output=True)
+    # bootout returns before the job is gone; bootstrapping too soon fails with EIO (5).
+    for attempt in range(50):
+        if subprocess.run(['launchctl', 'print', job], capture_output=True).returncode:
+            break
+        time.sleep(0.1)
+    try:
+        plist_path.write_bytes(plistlib.dumps(plist))
+        run('launchctl', 'bootstrap', f'gui/{os.getuid()}', plist_path)
+        for attempt in range(30):
+            try:
+                with urllib.request.urlopen('http://127.0.0.1:4861/', timeout=2) as response:
+                    if response.read() != (release / 'site/index.html').read_bytes():
+                        continue
+                with urllib.request.urlopen('http://127.0.0.1:4861/kit.json', timeout=2) as response:
+                    if response.read() != (release / 'site/kit.json').read_bytes():
+                        continue
+                screen = release / 'site/screen/index.html'
+                if not screen.is_file():
+                    break
+                with urllib.request.urlopen('http://127.0.0.1:4861/screen/', timeout=2) as response:
+                    if response.read() == screen.read_bytes():
+                        break
+            except OSError:
+                pass
+            time.sleep(0.3)
+        else:
+            raise RuntimeError('New site did not pass its HTTP content check')
+    except Exception:
+        subprocess.run(['launchctl', 'bootout', job], check=False, capture_output=True)
+        if old_plist:
+            plist_path.write_bytes(old_plist)
+            run('launchctl', 'bootstrap', f'gui/{os.getuid()}', plist_path)
+        raise
+    current = PRIVATE / 'current'
+    next_link = PRIVATE / 'current.next'
+    next_link.unlink(missing_ok=True)
+    next_link.symlink_to(release, target_is_directory=True)
+    next_link.replace(current)
+    print('Local builder published at http://127.0.0.1:4861/', flush=True)
+    if os.environ.get('XYBOY_TAILNET_HOST'):
+        run(python, ROOT / 'bin/ensure-tailnet')
+
+
+SCREEN_FILES = ('index.html', 'diag.html', 'style.css', 'js', 'fonts', 'sim')
+
+def copy_screen(dest):
+    """The committed xyscreen web app (runtime files only), stamped with its commit."""
+    if dest.exists():
+        shutil.rmtree(dest)
+    dest.mkdir(parents=True)
+    for name in SCREEN_FILES:
+        src = ROOT / 'xyscreen' / name
+        if src.is_dir():
+            shutil.copytree(src, dest / name)
+        else:
+            shutil.copyfile(src, dest / name)
+    sha = git(ROOT, 'rev-parse', '--short', 'HEAD')
+    html = (dest / 'index.html').read_text()
+    (dest / 'index.html').write_text(html.replace('<meta charset="utf-8">', f'<meta charset="utf-8">\n<meta name="xyscreen-build" content="xyboy {sha}">', 1))
+
+
+def publish_screen_only(build_only, release_root):
+    """A new release = the live one (APFS clones, no extra disk) + this commit's /screen/."""
+    if git(ROOT, 'status', '--porcelain', '--untracked-files=normal'):
+        raise RuntimeError(f'Commit source changes before publishing: {ROOT}')
+    live = (PRIVATE / 'current').resolve()
+    if not (live / 'site/kit.json').is_file():
+        raise RuntimeError('No live release to add the screen app to: run a full bin/publish-kit first.')
+    release = Path(tempfile.mkdtemp(prefix=time.strftime('%Y%m%d-%H%M%S-'), dir=release_root))
+    for item in live.iterdir():
+        run('cp', '-cRp', item, release / item.name)          # clonefile: shares blocks with the live release
+    shutil.copyfile(ROOT / 'bin/serve-site.py', release / 'serve-site.py')
+    copy_screen(release / 'site/screen')
+    source = json.loads((live / 'source.json').read_text())
+    source['xyscreen'] = git(ROOT, 'rev-parse', 'HEAD')
+    (release / 'source.json').write_text(json.dumps(source, indent=2) + '\n')
+    print(f'Release: {release} (kit from xyboy {source["xyboy"][:7]}, screen from {source["xyscreen"][:7]})', flush=True)
+    if build_only:
+        return
+    switch(release, SUPPORT / 'venv/bin/python3')
+    tailnet_host = os.environ.get('XYBOY_TAILNET_HOST', '').strip()
+    screen_url = f'https://{tailnet_host}:8461/screen/' if tailnet_host else 'http://127.0.0.1:4861/screen/'
+    print(f'xyscreen at {screen_url}', flush=True)
+
+
+def make_dir(path):
+    path.mkdir(parents=True, exist_ok=True)
+    return path
+
+if __name__ == '__main__':
+    main()

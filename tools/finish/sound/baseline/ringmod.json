@@ -1,0 +1,250 @@
+{
+ "settings": {
+  "defaults": {
+   "level": {
+    "lufs": -17.8,
+    "momentary": -17.5,
+    "peak": -2.7,
+    "rms": -17.1,
+    "crest": 14.4,
+    "dc": -68.2,
+    "dcOfRms": 0.28,
+    "gain": -0.1,
+    "wetGain": -0.1,
+    "overs": 0
+   },
+   "tail": {
+    "kind": "quiet",
+    "toQuiet": 0,
+    "toZero": null,
+    "floor": -300,
+    "fallPerSecond": 0
+   },
+   "range": {
+    "84": {
+     "level": -12,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": 105.5
+    },
+    "96": {
+     "level": -10,
+     "alias": null,
+     "aliasHz": null,
+     "aliasEnergy": null,
+     "nonHarmonic": 109.6
+    }
+   }
+  },
+  "max": {
+   "level": {
+    "lufs": -17.7,
+    "momentary": -16.9,
+    "peak": -2.1,
+    "rms": -14,
+    "crest": 11.9,
+    "dc": -55.2,
+    "dcOfRms": 0.87,
+    "gain": 0,
+    "wetGain": -20.2,
+    "overs": 0
+   },
+   "tail": {
+    "kind": "quiet",
+    "toQuiet": 0,
+    "toZero": null,
+    "floor": -300,
+    "fallPerSecond": 0
+   },
+   "range": {
+    "84": {
+     "level": -28,
+     "alias": 0,
+     "aliasHz": 5141,
+     "aliasEnergy": 0,
+     "nonHarmonic": 98.8
+    },
+    "96": {
+     "level": -22.5,
+     "alias": 0,
+     "aliasHz": 2003,
+     "aliasEnergy": 0,
+     "nonHarmonic": 102.6
+    }
+   }
+  }
+ },
+ "edges": {
+  "zeros": {
+   "lufs": -28.8,
+   "momentary": -28.8,
+   "peak": -13.5,
+   "rms": -22.8,
+   "crest": 9.3,
+   "dc": -69.2,
+   "dcOfRms": 0.48,
+   "gain": -11.1,
+   "overs": 0,
+   "asDefaults": false
+  },
+  "edge:frequency=0": {
+   "lufs": -28.8,
+   "momentary": -28.8,
+   "peak": -13.5,
+   "rms": -22.8,
+   "crest": 9.3,
+   "dc": -69.2,
+   "dcOfRms": 0.48,
+   "gain": -11.1,
+   "overs": 0,
+   "asDefaults": false
+  },
+  "edge:frequency=1": {
+   "lufs": -13.6,
+   "momentary": -13.6,
+   "peak": -2.3,
+   "rms": -16.9,
+   "crest": 14.7,
+   "dc": -80.4,
+   "dcOfRms": 0.07,
+   "gain": 4.1,
+   "overs": 0,
+   "asDefaults": false
+  },
+  "edge:shape=0": {
+   "lufs": -17.5,
+   "momentary": -17.5,
+   "peak": -2.7,
+   "rms": -16.9,
+   "crest": 14.3,
+   "dc": -71.6,
+   "dcOfRms": 0.19,
+   "gain": 0.2,
+   "overs": 0,
+   "asDefaults": true
+  },
+  "edge:shape=1": {
+   "lufs": -14.1,
+   "momentary": -14.1,
+   "peak": -2,
+   "rms": -14,
+   "crest": 12,
+   "dc": -68.7,
+   "dcOfRms": 0.18,
+   "gain": 3.6,
+   "overs": 0,
+   "asDefaults": false
+  },
+  "edge:low_cut=0": {
+   "lufs": -17.5,
+   "momentary": -17.5,
+   "peak": -2.7,
+   "rms": -16.9,
+   "crest": 14.3,
+   "dc": -71.6,
+   "dcOfRms": 0.19,
+   "gain": 0.2,
+   "overs": 0,
+   "asDefaults": true
+  },
+  "edge:low_cut=1": {
+   "lufs": -40.5,
+   "momentary": -40.5,
+   "peak": -30.2,
+   "rms": -43.1,
+   "crest": 12.9,
+   "dc": -100.4,
+   "dcOfRms": 0.14,
+   "gain": -22.8,
+   "overs": 0,
+   "asDefaults": false
+  },
+  "edge:dry=0": {
+   "lufs": -17.5,
+   "momentary": -17.5,
+   "peak": -2.7,
+   "rms": -16.9,
+   "crest": 14.3,
+   "dc": -71.6,
+   "dcOfRms": 0.19,
+   "gain": 0.2,
+   "overs": 0,
+   "asDefaults": true
+  },
+  "edge:dry=1": {
+   "lufs": -14.5,
+   "momentary": -14.5,
+   "peak": 0,
+   "rms": -12.2,
+   "crest": 12.2,
+   "dc": -49.8,
+   "dcOfRms": 1.32,
+   "gain": 3.2,
+   "overs": 0,
+   "asDefaults": false
+  }
+ },
+ "sweeps": {
+  "frequency": {
+   "zipper": -0.6,
+   "worstEdge": -2.5,
+   "flatTravel": 0,
+   "flatTravelOthersMax": null
+  },
+  "shape": {
+   "zipper": -1,
+   "worstEdge": -4,
+   "flatTravel": 0,
+   "flatTravelOthersMax": null
+  },
+  "low_cut": {
+   "zipper": 0,
+   "worstEdge": 0.4,
+   "flatTravel": 0,
+   "flatTravelOthersMax": null
+  },
+  "dry": {
+   "zipper": -0.2,
+   "worstEdge": -0.7,
+   "flatTravel": 10,
+   "flatTravelOthersMax": null
+  }
+ },
+ "input": {
+  "lufs": -17.7,
+  "momentary": -17,
+  "peak": -2,
+  "rms": -14,
+  "crest": 12.1,
+  "dc": -55,
+  "dcOfRms": 0.89
+ },
+ "dryParameter": "dry",
+ "staticEdge": {
+  "edge": 0.9,
+  "worstEdge": 0.5
+ },
+ "kind": "fx",
+ "core": true,
+ "prepared": null,
+ "source": null,
+ "findings": [
+  {
+   "machine": "ringmod",
+   "sev": 9,
+   "setting": "max",
+   "metric": "aliasing at C6",
+   "value": "0 dB @ 5141 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)"
+  },
+  {
+   "machine": "ringmod",
+   "sev": 9,
+   "setting": "max",
+   "metric": "aliasing at C7",
+   "value": "0 dB @ 2003 Hz",
+   "why": "a partial that does not follow the pitch (folded at Nyquist)"
+  }
+ ]
+}

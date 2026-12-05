@@ -1,0 +1,4 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+"$HOME/Library/Application Support/OPXY-SDK/venv/bin/python3" tools/screens/stock-paths.py "$@" | node tools/screens/stock-paths.mjs

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" stroke-opacity="1" width="480" height="220" viewBox="0 0 480 220"><rect width="480" height="220" fill="black" /><g id="patchboy_panel">
+  
+  <path d="M326 30 L326 212" fill="none" stroke="#2E2E2E" stroke-width="1" stroke-opacity="1" />
+  <path d="M364 88 L456 88 L456 176 L364 176 Z" fill="none" stroke="#2E2E2E" stroke-width="1" stroke-opacity="1" />
+  
+  <path id="patchboy_node_0" transform="matrix(1 0 0 1 640 320)" d="M -44 0 L -32 0.000976562 L -19 0.00195312 L -7 0.00292969 L 6 0.00390625 L 18 0.00488281 L 31 0.00585938 L 44 0.00683594 Z" fill="none" stroke="#F0F0F0" stroke-width="2" stroke-opacity="1" />
+  <path id="patchboy_node_1" transform="matrix(1 0 0 1 640 320)" d="M -44 0 L -32 0.000976562 L -19 0.00195312 L -7 0.00292969 L 6 0.00390625 L 18 0.00488281 L 31 0.00585938 L 44 0.00683594 Z" fill="none" stroke="#F0F0F0" stroke-width="2" stroke-opacity="1" />
+  <path id="patchboy_node_2" transform="matrix(1 0 0 1 640 320)" d="M -44 0 L -32 0.000976562 L -19 0.00195312 L -7 0.00292969 L 6 0.00390625 L 18 0.00488281 L 31 0.00585938 L 44 0.00683594 Z" fill="none" stroke="#F0F0F0" stroke-width="2" stroke-opacity="1" />
+  <path id="patchboy_node_3" transform="matrix(1 0 0 1 640 320)" d="M -44 0 L -32 0.000976562 L -19 0.00195312 L -7 0.00292969 L 6 0.00390625 L 18 0.00488281 L 31 0.00585938 L 44 0.00683594 Z" fill="none" stroke="#F0F0F0" stroke-width="2" stroke-opacity="1" />
+  
+  <circle id="patchboy_node_4" transform="matrix(1 0 0 1 26 182)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_5" transform="matrix(1 0 0 1 26 161)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_6" transform="matrix(1 0 0 1 26 146)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_7" transform="matrix(1 0 0 1 26 134)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_8" transform="matrix(1 0 0 1 26 113)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_9" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_10" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_11" transform="matrix(1 0 0 1 52 182)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_12" transform="matrix(1 0 0 1 52 161)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_13" transform="matrix(1 0 0 1 52 146)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_14" transform="matrix(1 0 0 1 52 134)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_15" transform="matrix(1 0 0 1 52 116)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_16" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_17" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_18" transform="matrix(1 0 0 1 78 182)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_19" transform="matrix(1 0 0 1 78 161)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_20" transform="matrix(1 0 0 1 78 146)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_21" transform="matrix(1 0 0 1 78 137)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_22" transform="matrix(1 0 0 1 78 116)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_23" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_24" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_25" transform="matrix(1 0 0 1 104 182)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_26" transform="matrix(1 0 0 1 104 161)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_27" transform="matrix(1 0 0 1 104 146)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_28" transform="matrix(1 0 0 1 104 134)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_29" transform="matrix(1 0 0 1 104 116)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_30" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_31" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_32" transform="matrix(1 0 0 1 130 182)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_33" transform="matrix(1 0 0 1 130 161)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_34" transform="matrix(1 0 0 1 130 146)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_35" transform="matrix(1 0 0 1 130 137)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_36" transform="matrix(1 0 0 1 130 116)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_37" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_38" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_39" transform="matrix(1 0 0 1 156 182)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_40" transform="matrix(1 0 0 1 156 161)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_41" transform="matrix(1 0 0 1 156 146)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_42" transform="matrix(1 0 0 1 156 134)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_43" transform="matrix(1 0 0 1 156 113)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_44" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_45" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_46" transform="matrix(1 0 0 1 182 182)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_47" transform="matrix(1 0 0 1 182 161)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_48" transform="matrix(1 0 0 1 182 146)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_49" transform="matrix(1 0 0 1 182 134)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_50" transform="matrix(1 0 0 1 182 116)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_51" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_52" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_53" transform="matrix(1 0 0 1 208 182)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_54" transform="matrix(1 0 0 1 208 161)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_55" transform="matrix(1 0 0 1 208 146)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_56" transform="matrix(1 0 0 1 208 134)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_57" transform="matrix(1 0 0 1 208 116)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_58" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_59" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_60" transform="matrix(1 0 0 1 234 182)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_61" transform="matrix(1 0 0 1 234 161)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_62" transform="matrix(1 0 0 1 234 146)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_63" transform="matrix(1 0 0 1 234 134)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_64" transform="matrix(1 0 0 1 234 116)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_65" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_66" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_67" transform="matrix(1 0 0 1 260 182)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_68" transform="matrix(1 0 0 1 260 161)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_69" transform="matrix(1 0 0 1 260 146)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_70" transform="matrix(1 0 0 1 260 137)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_71" transform="matrix(1 0 0 1 260 116)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_72" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_73" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_74" transform="matrix(1 0 0 1 286 182)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_75" transform="matrix(1 0 0 1 286 161)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_76" transform="matrix(1 0 0 1 286 146)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_77" transform="matrix(1 0 0 1 286 134)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_78" transform="matrix(1 0 0 1 286 116)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_79" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_80" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_81" transform="matrix(1 0 0 1 312 182)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_82" transform="matrix(1 0 0 1 312 164)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_83" transform="matrix(1 0 0 1 312 146)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_84" transform="matrix(1 0 0 1 312 137)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_85" transform="matrix(1 0 0 1 312 116)" cx="0" cy="0" r="4" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_86" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_87" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="4" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  
+  <circle id="patchboy_node_88" transform="matrix(1 0 0 1 26 202)" cx="0" cy="0" r="8" fill="#D8D8D8" stroke="#D8D8D8" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_89" transform="matrix(1 0 0 1 52 202)" cx="0" cy="0" r="8" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_90" transform="matrix(1 0 0 1 78 202)" cx="0" cy="0" r="8" fill="#D8D8D8" stroke="#D8D8D8" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_91" transform="matrix(1 0 0 1 104 202)" cx="0" cy="0" r="8" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_92" transform="matrix(1 0 0 1 130 202)" cx="0" cy="0" r="8" fill="#D8D8D8" stroke="#D8D8D8" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_93" transform="matrix(1 0 0 1 156 202)" cx="0" cy="0" r="8" fill="#D8D8D8" stroke="#D8D8D8" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_94" transform="matrix(1 0 0 1 182 202)" cx="0" cy="0" r="8" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_95" transform="matrix(1 0 0 1 208 202)" cx="0" cy="0" r="8" fill="#D8D8D8" stroke="#D8D8D8" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_96" transform="matrix(1 0 0 1 234 202)" cx="0" cy="0" r="8" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_97" transform="matrix(1 0 0 1 260 202)" cx="0" cy="0" r="8" fill="#D8D8D8" stroke="#D8D8D8" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_98" transform="matrix(1 0 0 1 286 202)" cx="0" cy="0" r="8" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_node_99" transform="matrix(1 0 0 1 312 202)" cx="0" cy="0" r="8" fill="#D8D8D8" stroke="#D8D8D8" stroke-width="1" stroke-opacity="1" />
+  
+  <text id="patchboy_text_0" transform="matrix(1 0 0 1 336 50)" fill="#FFFFFF" font-family="UniversNextPro-Light" font-size="20px">C maj</text>
+  <text id="patchboy_text_1" transform="matrix(1 0 0 1 336 70)" fill="#9A9A9A" font-family="UniversNextPro-Light" font-size="10px">C maj</text>
+  <text id="patchboy_text_2" transform="matrix(1 0 0 1 336 186)" fill="#F0F0F0" font-family="UniversNextPro-Light" font-size="10px">bass t2 chord t3</text>
+  <text id="patchboy_text_3" transform="matrix(1 0 0 1 336 204)" fill="#9A9A9A" font-family="UniversNextPro-Light" font-size="10px">7ths drop2</text>
+  
+  <circle id="patchboy_palette_0" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_palette_1" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#3FC8F0" stroke="#3FC8F0" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_palette_2" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#F0D23F" stroke="#F0D23F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_palette_3" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#7BE07A" stroke="#7BE07A" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_palette_4" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#D8D8D8" stroke="#D8D8D8" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_palette_5" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_palette_6" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#FF6A1F" stroke="#FF6A1F" stroke-width="1" stroke-opacity="1" />
+  <circle id="patchboy_palette_7" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2" stroke-opacity="1" />
+  <circle id="patchboy_palette_8" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#5A5A5A" stroke="#5A5A5A" stroke-width="2" stroke-opacity="1" />
+  <circle id="patchboy_palette_9" transform="matrix(1 0 0 1 640 120)" cx="0" cy="0" r="1" fill="#F0F0F0" stroke="#F0F0F0" stroke-width="2" stroke-opacity="1" />
+</g>
+</svg>

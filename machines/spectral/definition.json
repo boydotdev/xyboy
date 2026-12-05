@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "id": "spectral",
+  "name": "Spectral",
+  "parameters": [
+    {
+      "id": "position",
+      "label": "Position",
+      "default": 0.4472,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "spread",
+      "label": "Spread",
+      "default": 0.3333333333333333,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0.5,
+        "maximum": 2
+      },
+      "display": "ratio"
+    },
+    {
+      "id": "focus",
+      "label": "Focus",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "smear",
+      "label": "Smear",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "ott",
+      "label": "OTT",
+      "default": 0.65,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent",
+      "control": 0
+    },
+    {
+      "id": "up",
+      "label": "Up",
+      "default": 0.65,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent",
+      "control": 1
+    },
+    {
+      "id": "down",
+      "label": "Down",
+      "default": 0.8,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent",
+      "control": 2
+    },
+    {
+      "id": "time",
+      "label": "Time",
+      "default": 0.35,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent",
+      "control": 3
+    }
+  ],
+  "presets": {
+    "Clean Freeze": {
+      "position": 0.4472,
+      "spread": 0.3333333333333333,
+      "focus": 0,
+      "smear": 0,
+      "ott": 0.65,
+      "up": 0.65,
+      "down": 0.8,
+      "time": 0.35
+    },
+    "Dry Source": {
+      "position": 0.3162,
+      "spread": 0.3333333333333333,
+      "focus": 0,
+      "smear": 0,
+      "ott": 0,
+      "up": 0,
+      "down": 0,
+      "time": 0.35
+    },
+    "Rim Cannon": {
+      "position": 0.3464,
+      "spread": 0.65,
+      "focus": 0.42,
+      "smear": 0.04,
+      "ott": 0.9,
+      "up": 0.8,
+      "down": 0.95,
+      "time": 0.15
+    },
+    "Hollow Wub": {
+      "position": 0.5916,
+      "spread": 0.14,
+      "focus": 0.3,
+      "smear": 0.18,
+      "ott": 0.85,
+      "up": 0.75,
+      "down": 0.9,
+      "time": 0.3
+    },
+    "Frozen Bell": {
+      "position": 0.469,
+      "spread": 0.25,
+      "focus": 0,
+      "smear": 0.5,
+      "ott": 0.3,
+      "up": 0.3,
+      "down": 0.5,
+      "time": 0.6
+    },
+    "Ghost Tail": {
+      "position": 0.5477,
+      "spread": 0.4,
+      "focus": 0.3,
+      "smear": 0.7,
+      "ott": 0.8,
+      "up": 1,
+      "down": 0.45,
+      "time": 0.8
+    },
+    "Metal Teeth": {
+      "position": 0.5196,
+      "spread": 0.95,
+      "focus": 0.7,
+      "smear": 0.05,
+      "ott": 1,
+      "up": 0.95,
+      "down": 1,
+      "time": 0.12
+    }
+  },
+  "resources": {
+    "voiceCapacity": 4,
+    "sampleAnalysis": 262144,
+    "display": {
+      "stateBytes": 32,
+      "stateAlignment": 4,
+      "paths": 2,
+      "points": 64,
+      "nodes": 54,
+      "texts": 4,
+      "palette": 4
+    }
+  }
+}

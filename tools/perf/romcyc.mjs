@@ -1,0 +1,13 @@
+import { boot, hex } from './harness.mjs';
+import { F, CTRL, initAudio } from './stock.mjs';
+import { busy } from './scene.mjs';
+import { ROM } from '../xyemu/rom.mjs';
+const m = boot(); initAudio(m, { post: false }); busy(m, JSON.parse(process.argv[2] || '{}'));
+const A = 0x080f0000, B = 0x080f0200;
+for (let b = 0; b < 30; b++) m.call(F.render, [CTRL, A, B]);
+const cyc = new Map(); const trap = m.cpu.romTrap;
+m.cpu.romTrap = (pc) => { const c0 = m.cpu.cycles; trap(pc); cyc.set(pc, (cyc.get(pc) || 0) + (m.cpu.cycles - c0)); };
+const N = 20; let tot = 0; for (let b = 0; b < N; b++) tot += m.call(F.render, [CTRL, A, B]).cyc;
+let romtot = 0; for (const [, c] of cyc) romtot += c;
+console.log('total cyc/block', Math.round(tot / N), 'ROM cyc/block', Math.round(romtot / N), `(${(romtot / tot * 100).toFixed(1)}%)`);
+for (const [pc, c] of [...cyc].sort((a, b) => b[1] - a[1]).slice(0, 12)) console.log(hex(pc), (ROM[pc] || ['?'])[0], Math.round(c / N));

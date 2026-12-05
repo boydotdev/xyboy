@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "sdk": "1.1",
+  "kind": "synth",
+  "description": "Your own Serum tables on the OP-XY, in 3D: scan, warp, unison, a filter LFO and a sub.",
+  "identity": {
+    "engine": 43,
+    "page": 91
+  },
+  "sources": [
+    "factory.cpp",
+    "user.cpp"
+  ],
+  "presetDefaults": {
+    "amp": {
+      "attack": 200,
+      "decay": 8192,
+      "sustain": 32767,
+      "release": 9000
+    }
+  }
+}

@@ -1,0 +1,319 @@
+{
+ "machine": "pingpong",
+ "kind": "fx",
+ "router": false,
+ "display": false,
+ "textBytes": 1624,
+ "paths": {
+  "fx.process": {
+   "peak": 32040,
+   "mean": 22189,
+   "min": 20899,
+   "n": 1536,
+   "peakCase": "zeros"
+  },
+  "fx.param-step": {
+   "peak": 22546,
+   "mean": 21730,
+   "min": 20899,
+   "n": 60,
+   "peakCase": "lfo-square-feedback"
+  }
+ },
+ "cases": {
+  "defaults": {
+   "hash": "c35020473aed1b4642cd726c",
+   "peak": 22162,
+   "mean": 21845
+  },
+  "max": {
+   "hash": "c35020473aed1b4642cd726c",
+   "peak": 22115,
+   "mean": 21798
+  },
+  "zeros": {
+   "hash": "faed815c5442fc91f32a3454",
+   "peak": 32040,
+   "mean": 29660
+  },
+  "extreme-size-0.000": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22162,
+   "mean": 21819
+  },
+  "extreme-size-1.000": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22115,
+   "mean": 21770
+  },
+  "extreme-size-0.500": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22115,
+   "mean": 21770
+  },
+  "extreme-fine-0.000": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22168,
+   "mean": 21825
+  },
+  "extreme-fine-1.000": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22162,
+   "mean": 21818
+  },
+  "extreme-fine-0.500": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22162,
+   "mean": 21819
+  },
+  "extreme-feedback-0.000": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22738,
+   "mean": 22393
+  },
+  "extreme-feedback-1.000": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22162,
+   "mean": 21819
+  },
+  "extreme-feedback-0.500": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22162,
+   "mean": 21819
+  },
+  "extreme-dry-0.000": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22162,
+   "mean": 21816
+  },
+  "extreme-dry-1.000": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22162,
+   "mean": 21819
+  },
+  "extreme-dry-0.500": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22162,
+   "mean": 21819
+  },
+  "silence-defaults": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22167,
+   "mean": 22162
+  },
+  "silence-max": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22120,
+   "mean": 22115
+  },
+  "full-scale-defaults": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22167,
+   "mean": 22162
+  },
+  "full-scale-max": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22120,
+   "mean": 22115
+  },
+  "tone-quiet-defaults": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 21892,
+   "mean": 21842
+  },
+  "tone-quiet-max": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 21845,
+   "mean": 21795
+  },
+  "sweep-00": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22168,
+   "mean": 21823
+  },
+  "sweep-01": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22168,
+   "mean": 21822
+  },
+  "sweep-02": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22162,
+   "mean": 21819
+  },
+  "sweep-03": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22162,
+   "mean": 21817
+  },
+  "sweep-04": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22168,
+   "mean": 21824
+  },
+  "sweep-05": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22115,
+   "mean": 21770
+  },
+  "sweep-06": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22162,
+   "mean": 21817
+  },
+  "sweep-07": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22115,
+   "mean": 21775
+  },
+  "sweep-08": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22162,
+   "mean": 21819
+  },
+  "sweep-09": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22168,
+   "mean": 21824
+  },
+  "sweep-10": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22162,
+   "mean": 21815
+  },
+  "sweep-11": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22115,
+   "mean": 21771
+  },
+  "sweep-12": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22115,
+   "mean": 21769
+  },
+  "sweep-13": {
+   "hash": "4fe7b59af6de3b665b67788c",
+   "peak": 22168,
+   "mean": 21826
+  },
+  "sweep-14": {
+   "hash": "c0e375cd6db3e522810ce8c9",
+   "peak": 29676,
+   "mean": 22392
+  },
+  "sweep-15": {
+   "hash": "8b15221731daf524ec81fdb8",
+   "peak": 30438,
+   "mean": 22631
+  },
+  "lfo-square-size": {
+   "hash": "c35020473aed1b4642cd726c",
+   "peak": 22162,
+   "mean": 21451
+  },
+  "lfo-square-fine": {
+   "hash": "c35020473aed1b4642cd726c",
+   "peak": 22168,
+   "mean": 21477
+  },
+  "lfo-square-feedback": {
+   "hash": "c35020473aed1b4642cd726c",
+   "peak": 22738,
+   "mean": 22048
+  },
+  "lfo-square-dry": {
+   "hash": "c35020473aed1b4642cd726c",
+   "peak": 22162,
+   "mean": 21846
+  }
+ },
+ "hotspots": {
+  "process": {
+   "case": "zeros",
+   "calls": 64,
+   "cyclesPerCall": 29662,
+   "functions": [
+    {
+     "function": "pingpong::process",
+     "cycles": 18135,
+     "share": 61.1,
+     "frame": 32,
+     "bytes": 856,
+     "classes": {
+      "call": 679,
+      "stack": 918,
+      "branch": 8205,
+      "mul32": 3,
+      "divide": 15
+     },
+     "divideCallSites": 3,
+     "loops": []
+    },
+    {
+     "function": "pingpong::{anonymous}::tap",
+     "cycles": 11294,
+     "share": 38.1,
+     "frame": 0,
+     "bytes": 138,
+     "classes": {
+      "call": 1152,
+      "branch": 4717,
+      "stack": 256,
+      "mul32": 665
+     },
+     "divideCallSites": 0,
+     "loops": []
+    },
+    {
+     "function": "___udivsi3",
+     "cycles": 192,
+     "share": 0.6,
+     "frame": null,
+     "bytes": 212,
+     "classes": {
+      "branch": 36,
+      "call": 27,
+      "stack": 6
+     },
+     "divideCallSites": 0,
+     "loops": []
+    },
+    {
+     "function": "_pd_fx_process",
+     "cycles": 28,
+     "share": 0.1,
+     "frame": null,
+     "bytes": 60,
+     "classes": {
+      "call": 12,
+      "stack": 6
+     },
+     "divideCallSites": 0,
+     "loops": []
+    },
+    {
+     "function": "___umodsi3",
+     "cycles": 13,
+     "share": 0,
+     "frame": null,
+     "bytes": 12,
+     "classes": {
+      "call": 12,
+      "divide": 5,
+      "stack": 1
+     },
+     "divideCallSites": 1,
+     "loops": []
+    }
+   ]
+  }
+ },
+ "core": true,
+ "source": {
+  "sdk": "74a41be82ae5",
+  "sdkHeaders": "9c7b8ca1fc6c822a",
+  "xyboy": "0dea73c123c2",
+  "dirty": true
+ },
+ "seconds": 0.6
+}

@@ -1,0 +1,150 @@
+#!/bin/bash
+# bin/cycles machines/<id> [--poly N] [--blocks B] [--hz F] [--set v0,v1,...]
+#
+# Real Blackfin cycle counts for an upstream-SDK synth, until #2636's xyemu is
+# adapted to the upstream kit. Compiles engine.cpp + display.cpp with the SDK's
+# native flags (tooling/native.py CXX_FLAGS), links them at the module base with
+# the SDK's divide helpers, and runs render on #2636's instruction-set simulator
+# (tools/xyemu/cpu.mjs). It also renders the same blocks from a host build and
+# reports whether native and host output are bit-identical (the preview WASM is
+# the same C++ through clang). --set takes normalized control values, default
+# the definition's defaults. The cycle model is sim/bfin's (ideal memory, no
+# cache misses); see #2636's docs/emulator.md.
+set -euo pipefail
+machine="${1:?Usage: bin/cycles machines/<id> [--poly N] [--blocks B] [--hz F] [--set v0,v1,...]}"; shift
+poly=8 blocks=100 hz=65.406 set="" output=""
+while [ $# -gt 0 ]; do case "$1" in
+  --out) output=$2; shift 2;; --poly) poly=$2; shift 2;; --blocks) blocks=$2; shift 2;; --hz) hz=$2; shift 2;; --set) set=$2; shift 2;;
+  *) echo "unknown option $1" >&2; exit 2;; esac; done
+support="$HOME/Library/Application Support/OPXY-SDK"
+sdk="${OPEN_XY_SDK:-$HOME/code/open-xy}"
+xyemu="${XYEMU_DIR:-$(cd "$(dirname "$0")/../tools/xyemu" && pwd)}"
+tc="$support/toolchain/bin"
+dir="$(cd "$machine" && pwd)"; id="$(basename "$dir")"
+[ -f "$xyemu/cpu.mjs" ] || { echo "xyemu not found at $xyemu (set XYEMU_DIR)" >&2; exit 1; }
+work="$(mktemp -d "${TMPDIR:-/private/tmp}/cycles-$id.XXXXXX")"; trap 'rm -rf "$work"' EXIT
+flags=$("$support/venv/bin/python3" -c "import sys; sys.path.insert(0, sys.argv[1]); from tooling.native import CXX_FLAGS; print(' '.join(CXX_FLAGS))" "$sdk")
+# A shim gives the callbacks C names, so inline callbacks are emitted too.
+cat > "$work/shim.cpp" <<CPP
+#include "engine.cpp"
+#include "display.cpp"
+extern "C" void cycles_display($id::DisplayState* state, const opxy::draw::Input* input, $id::Frame* frame) { $id::display(*state, *input, *frame); }
+extern "C" void cycles_reset_display($id::DisplayState* state, $id::Frame* frame) { $id::display_reset(*state); for (opxy::u32 i = 0; i < $id::Frame::path_count; ++i) frame->paths[i].key = 0; }
+extern "C" void cycles_initialize($id::Voice* v, $id::Shared* s, opxy::u32 o) { $id::initialize(*v, *s, o); }
+extern "C" void cycles_start($id::Voice* v, $id::Shared* s, opxy::u32 o) { $id::start(*v, *s, o); }
+extern "C" void cycles_render($id::Voice* v, $id::Shared* s, opxy::u32 o, opxy::i32* out, const opxy::i32* p, const opxy::u32* pitch) { $id::render(*v, *s, o, out, p, pitch); }
+CPP
+objects=()
+sources=$("$support/venv/bin/python3" -c "import json, sys; print(' '.join(json.load(open(sys.argv[1] + '/machine.json')).get('sources', [])))" "$dir")
+n=0
+for src in "$work/shim.cpp" "$sdk/sdk/platform/blackfin/memory.cpp" $(for x in $sources; do echo "$dir/$x"; done); do
+  n=$((n + 1))
+  "$tc/bfin-elf-g++" $flags -I"$sdk/sdk/include" -I"$dir" -S "$src" -o "$work/unit$n.s"
+  "$tc/bfin-elf-as" -mcpu=bf707 -o "$work/unit$n.o" "$work/unit$n.s"
+  objects+=("$work/unit$n.o")
+done
+"$tc/bfin-elf-as" -mcpu=bf707 -o "$work/divide.o" "$sdk/sdk/platform/blackfin/divide.s"
+"$tc/bfin-elf-ld" -Ttext=0x8d44a000 -e 0 --no-check-sections -o "$work/mod.elf" "${objects[@]}" "$work/divide.o"
+"$tc/bfin-elf-objcopy" -O binary "$work/mod.elf" "$work/mod.bin"
+"$tc/bfin-elf-objdump" -t "$work/mod.elf" > "$work/syms.txt"
+# Controls: --set, else the definition's defaults.
+params=$("$support/venv/bin/python3" -c "
+import json, sys
+d = json.load(open(sys.argv[1] + '/definition.json'))
+v = [float(x) for x in sys.argv[2].split(',')] if sys.argv[2] else [p['default'] for p in d['parameters']]
+print(' '.join(str(x) for x in (v + [0] * 8)[:8]))" "$dir" "$set")
+cat > "$work/host.cpp" <<CPP
+#include <cstdio>
+#include <cstdlib>
+#include <cmath>
+#include "engine.cpp"
+#include "display.cpp"
+int main(int argc, char** argv) {
+    static $id::Voice v; $id::Shared s{};
+    if (argc < 13) { std::printf("%zu\n", sizeof v); return 0; }
+    int blocks = atoi(argv[1]); double hz = atof(argv[2]);
+    opxy::i32 p[8]; for (int i = 0; i < 8; ++i) p[i] = (opxy::i32)std::lround(atof(argv[3 + i]) * 2147483647.0);
+    $id::initialize(v, s, 1); $id::start(v, s, 1);
+    opxy::u32 pitch[64]; for (int i = 0; i < 64; ++i) pitch[i] = (opxy::u32)std::floor(hz / 44100 * 4294967296.0);
+    FILE* f = fopen(argv[11], "wb"); opxy::i32 out[64];
+    for (int b = 0; b < blocks; ++b) { $id::render(v, s, 1, out, p, pitch); fwrite(out, 4, 64, f); }
+    fclose(f);
+}
+CPP
+clang++ -std=c++11 -O2 -I"$sdk/sdk/include" -I"$dir" "$work/host.cpp" $(for x in $sources; do echo "$dir/$x"; done) -o "$work/host"
+vbytes=$("$work/host")
+"$work/host" "$blocks" "$hz" $params "$work/host.raw" x
+cat > "$work/run.mjs" <<'JS'
+import fs from 'node:fs';
+const [xyemu, work, vbytes, blocks, poly, hz, ...ps] = process.argv.slice(2);
+const { Cpu, SP, RETS } = await import(xyemu + '/cpu.mjs');
+const { Memory } = await import(xyemu + '/memory.mjs');
+const syms = new Map();
+for (const l of fs.readFileSync(work + '/syms.txt', 'utf8').split('\n')) { const t = l.trim().split(/\s+/); if (t.length >= 4) syms.set(t[t.length - 1], parseInt(t[0], 16)); }
+const find = (s) => { for (const [k, v] of syms) if (k.includes(s)) return v; throw new Error('missing ' + s); };
+const BASE = 0x8d44a000, HB = 0x11a00000, HS = 0x80000, STOP = 0xfffffff0;
+const mem = new Memory(); mem.map('module', BASE, 0x80000).u8.set(fs.readFileSync(work + '/mod.bin'), 0); mem.map('harness', HB, HS);
+const cpu = new Cpu(mem); cpu.traps.set(STOP, () => { throw new Error('sentinel'); });
+const top = HB + HS - 64;
+const call = (addr, args) => { const r = cpu.r; const sp = (top - 4 * Math.max(0, args.length - 3) - 12) & ~3;
+  for (let i = 3; i < args.length; i++) mem.write32(sp + 12 + 4 * (i - 3), args[i]);
+  for (let i = 0; i < 3; i++) r[i] = args[i] ?? 0; r[SP] = sp; r[RETS] = STOP; cpu.pc = addr >>> 0;
+  const c0 = cpu.cycles; cpu.run(STOP); return cpu.cycles - c0; };
+let heap = HB; const alloc = (n) => { const a = (heap + 3) & ~3; heap = a + n; return a; };
+const shared = alloc(65536), out = alloc(256), par = alloc(32), pitch = alloc(256);
+ps.forEach((p, i) => mem.write32(par + 4 * i, Math.round(+p * 2147483647)));
+const voices = Array.from({ length: +poly }, () => alloc(+vbytes));
+const fInit = find('_cycles_initialize'), fStart = find('_cycles_start'), fRender = find('_cycles_render');
+voices.forEach((v, i) => { call(fInit, [v, shared, i + 1]); call(fStart, [v, shared, i + 1]); });
+const per = [], raw = [], allRaw = [];
+for (let b = 0; b < +blocks; b++) voices.forEach((v, i) => {
+  const inc = Math.floor(+hz * 2 ** (i / 12) / 44100 * 4294967296) >>> 0;
+  for (let k = 0; k < 64; k++) mem.write32(pitch + 4 * k, inc);
+  per.push(call(fRender, [v, shared, i + 1, out, par, pitch]));
+  const samples = Buffer.from(mem.bytes(out, 256));
+  allRaw.push(samples);
+  if (i === 0) raw.push(samples);
+});
+per.sort((a, b) => a - b);
+const mean = per.reduce((a, b) => a + b, 0) / per.length;
+const rendered = Buffer.concat(raw);
+fs.writeFileSync(work + '/native.raw', rendered);
+fs.writeFileSync(work + '/native-poly.raw', Buffer.concat(allRaw));
+const displayState = alloc(16384), displayInput = alloc(76), frame = alloc(32768);
+ps.slice(0, 4).forEach((p, i) => mem.write32(displayInput + 4 * i, Math.round(+p * 2147483647)));
+ps.forEach((p, i) => mem.write32(displayInput + 36 + 4 * i, Math.round(+p * 2147483647)));
+mem.write32(displayInput + 16, 34); mem.write32(displayInput + 20, 1);
+mem.write32(displayInput + 24, 0); mem.write32(displayInput + 68, 0);
+for (let i = 0; i < 4; i++) mem.write8(displayInput + 32 + i, i);
+call(find('_cycles_reset_display'), [displayState, frame]);  // the device resets at screen init
+call(find('_cycles_display'), [displayState, displayInput, frame]);
+mem.write32(displayInput + 24, 1); mem.write32(displayInput + 68, 1);
+for (let i = 0; i < 12; i++) call(find('_cycles_display'), [displayState, displayInput, frame]);
+fs.writeFileSync(work + '/frame.raw', Buffer.from(mem.bytes(frame, 32768)));
+const same = Buffer.compare(rendered, fs.readFileSync(work + '/host.raw')) === 0;
+console.log(`cycles per voice block: mean ${Math.round(mean)}, p99 ${per[Math.floor(per.length * 0.99)]}, max ${per[per.length - 1]}`);
+console.log(`at 400 MHz: ${(mean / 580499 * 100).toFixed(2)}% of the core per voice, ${(mean * +poly / 580499 * 100).toFixed(1)}% for ${poly} voices`);
+console.log(`native vs host output over ${blocks} blocks: ${same ? 'bit-identical' : 'DIFFERENT'}`);
+process.exit(same ? 0 : 1);
+JS
+if [ -n "$output" ]; then
+  mkdir -p "$output"
+fi
+node "$work/run.mjs" "$xyemu" "$work" "$vbytes" "$blocks" "$poly" "$hz" $params
+
+if [ -n "$output" ]; then
+  cp "$work/native.raw" "$output/native.raw"
+  cp "$work/native-poly.raw" "$output/native-poly.raw"
+  cp "$work/host.raw" "$output/host.raw"
+  cp "$work/frame.raw" "$output/frame.raw"
+  OPEN_XY_SDK="$sdk" "$support/venv/bin/python3" "$(dirname "$0")/../tools/screens/screens.py" render "$dir" "$output/frame.raw" "$output/screen.png"
+  "$support/venv/bin/python3" - "$work/native.raw" "$output/audio.wav" <<'PYWAV'
+import sys, wave, struct
+from pathlib import Path
+raw = Path(sys.argv[1]).read_bytes()
+samples = struct.unpack('<' + 'i' * (len(raw)//4), raw)
+with wave.open(sys.argv[2], 'wb') as w:
+    w.setparams((1, 2, 44100, 0, 'NONE', 'not compressed'))
+    w.writeframes(b''.join(struct.pack('<h', max(-32768, min(32767, x >> 16))) for x in samples))
+PYWAV
+fi

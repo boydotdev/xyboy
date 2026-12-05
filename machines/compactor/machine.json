@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "sdk": "1.4",
+  "kind": "effect",
+  "description": "A peak clipper and limiter for a send: a hard ceiling on every sample, softened by release and lookahead.",
+  "identity": {
+    "effect": 21,
+    "page": 21
+  },
+  "dryParameter": "dry"
+}

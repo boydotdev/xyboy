@@ -1,0 +1,34 @@
+<g id="lab808_panel">
+<path d="M 120 121 L 360 121 Z" fill="none" stroke="#161616" stroke-width="1"/>
+<path d="M 240 25 L 240 217 Z" fill="none" stroke="#161616" stroke-width="1"/>
+<circle cx="240" cy="121" r="44" fill="none" stroke="#161616" stroke-width="1"/>
+<circle cx="240" cy="121" r="88" fill="none" stroke="#161616" stroke-width="1"/>
+<path d="M 152 118 L 152 124 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 237 33 L 243 33 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 174 118 L 174 124 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 237 55 L 243 55 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 196 118 L 196 124 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 237 77 L 243 77 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 218 118 L 218 124 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 237 99 L 243 99 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 240 118 L 240 124 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 237 121 L 243 121 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 262 118 L 262 124 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 237 143 L 243 143 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 284 118 L 284 124 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 237 165 L 243 165 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 306 118 L 306 124 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 237 187 L 243 187 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 328 118 L 328 124 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path d="M 237 209 L 243 209 Z" fill="none" stroke="#262626" stroke-width="1"/>
+<path id="lab808_node_3" transform="matrix(1 0 0 1 640 320)" d="M -32 0 L -31 1 L -30 0 L -29 1 L -28 0 L -27 1 L -26 0 L -25 1 L -24 0 L -23 1 L -22 0 L -21 1 L -20 0 L -19 1 L -18 0 L -17 1 L -16 0 L -15 1 L -14 0 L -13 1 L -12 0 L -11 1 L -10 0 L -9 1 L -8 0 L -7 1 L -6 0 L -5 1 L -4 0 L -3 1 L -2 0 L -1 1 L 0 0 L 1 1 L 2 0 L 3 1 L 4 0 L 5 1 L 6 0 L 7 1 L 8 0 L 9 1 L 10 0 L 11 1 L 12 0 L 13 1 L 14 0 L 15 1 L 16 0 L 17 1 L 18 0 L 19 1 L 20 0 L 21 1 L 22 0 L 23 1 L 24 0 L 25 1 L 26 0 L 27 1 L 28 0 L 29 1 L 30 0 L 31 1 Z" fill="none" stroke="#F0F0F0" stroke-width="1" stroke-linejoin="bevel"/>
+<path id="lab808_node_2" transform="matrix(1 0 0 1 640 320)" d="M -32 0 L -31 1 L -30 0 L -29 1 L -28 0 L -27 1 L -26 0 L -25 1 L -24 0 L -23 1 L -22 0 L -21 1 L -20 0 L -19 1 L -18 0 L -17 1 L -16 0 L -15 1 L -14 0 L -13 1 L -12 0 L -11 1 L -10 0 L -9 1 L -8 0 L -7 1 L -6 0 L -5 1 L -4 0 L -3 1 L -2 0 L -1 1 L 0 0 L 1 1 L 2 0 L 3 1 L 4 0 L 5 1 L 6 0 L 7 1 L 8 0 L 9 1 L 10 0 L 11 1 L 12 0 L 13 1 L 14 0 L 15 1 L 16 0 L 17 1 L 18 0 L 19 1 L 20 0 L 21 1 L 22 0 L 23 1 L 24 0 L 25 1 L 26 0 L 27 1 L 28 0 L 29 1 L 30 0 L 31 1 Z" fill="none" stroke="#F0F0F0" stroke-width="1" stroke-linejoin="bevel"/>
+<path id="lab808_node_1" transform="matrix(1 0 0 1 640 320)" d="M -32 0 L -31 1 L -30 0 L -29 1 L -28 0 L -27 1 L -26 0 L -25 1 L -24 0 L -23 1 L -22 0 L -21 1 L -20 0 L -19 1 L -18 0 L -17 1 L -16 0 L -15 1 L -14 0 L -13 1 L -12 0 L -11 1 L -10 0 L -9 1 L -8 0 L -7 1 L -6 0 L -5 1 L -4 0 L -3 1 L -2 0 L -1 1 L 0 0 L 1 1 L 2 0 L 3 1 L 4 0 L 5 1 L 6 0 L 7 1 L 8 0 L 9 1 L 10 0 L 11 1 L 12 0 L 13 1 L 14 0 L 15 1 L 16 0 L 17 1 L 18 0 L 19 1 L 20 0 L 21 1 L 22 0 L 23 1 L 24 0 L 25 1 L 26 0 L 27 1 L 28 0 L 29 1 L 30 0 L 31 1 Z" fill="none" stroke="#F0F0F0" stroke-width="1" stroke-linejoin="bevel"/>
+<path id="lab808_node_0" transform="matrix(1 0 0 1 640 320)" d="M -32 0 L -31 1 L -30 0 L -29 1 L -28 0 L -27 1 L -26 0 L -25 1 L -24 0 L -23 1 L -22 0 L -21 1 L -20 0 L -19 1 L -18 0 L -17 1 L -16 0 L -15 1 L -14 0 L -13 1 L -12 0 L -11 1 L -10 0 L -9 1 L -8 0 L -7 1 L -6 0 L -5 1 L -4 0 L -3 1 L -2 0 L -1 1 L 0 0 L 1 1 L 2 0 L 3 1 L 4 0 L 5 1 L 6 0 L 7 1 L 8 0 L 9 1 L 10 0 L 11 1 L 12 0 L 13 1 L 14 0 L 15 1 L 16 0 L 17 1 L 18 0 L 19 1 L 20 0 L 21 1 L 22 0 L 23 1 L 24 0 L 25 1 L 26 0 L 27 1 L 28 0 L 29 1 L 30 0 L 31 1 Z" fill="none" stroke="#F0F0F0" stroke-width="1" stroke-linejoin="bevel"/>
+<circle id="lab808_node_4" transform="matrix(1 0 0 1 640 320)" cx="0" cy="0" r="2.6" fill="#F0F0F0" stroke="none"/>
+<circle id="lab808_palette_0" cx="640" cy="100" r="1" fill="#F0F0F0" stroke="#F0F0F0" stroke-width="1" stroke-linejoin="bevel"/>
+<circle id="lab808_palette_1" cx="640" cy="104" r="1" fill="#E77D51" stroke="#E77D51" stroke-width="1" stroke-linejoin="bevel"/>
+<circle id="lab808_palette_2" cx="640" cy="108" r="1" fill="#A9A9A9" stroke="#A9A9A9" stroke-width="1" stroke-linejoin="bevel"/>
+<circle id="lab808_palette_3" cx="640" cy="112" r="1" fill="#707070" stroke="#707070" stroke-width="1" stroke-linejoin="bevel"/>
+<circle id="lab808_palette_4" cx="640" cy="116" r="1" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1" stroke-linejoin="bevel"/>
+</g>

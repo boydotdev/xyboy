@@ -1,0 +1,65 @@
+#!/usr/bin/env node
+// xyscreen web app tool.
+//   bin/xyscreen serve [--port 8462]   serve xyscreen/ on loopback (Web MIDI needs a secure context:
+//                                      127.0.0.1 counts; the tailnet site is served by bin/publish-kit)
+//   bin/xyscreen test [--shots DIR] [--base URL]  vectors + simulator tests (local or published URL)
+//   bin/xyscreen vectors               only the vector test
+// Browser tests use playwright-core from $XYSCREEN_PLAYWRIGHT or a sibling ~/code checkout, and
+// its Chromium (or Google Chrome).
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const APP = path.join(ROOT, 'xyscreen');
+const [cmd = 'help', ...rest] = process.argv.slice(2);
+const arg = (name, dflt) => { const i = rest.indexOf(name); return i >= 0 ? rest[i + 1] : dflt; };
+
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json',
+  '.png': 'image/png', '.woff2': 'font/woff2', '.svg': 'image/svg+xml' };
+
+export function serve(port = 8462) {
+  const server = http.createServer((req, res) => {
+    let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+    if (p.startsWith('/screen/')) p = p.slice(7);          // same paths as the tailnet site
+    if (p.endsWith('/')) p += 'index.html';
+    const file = path.resolve(APP, '.' + p);
+    if (!file.startsWith(APP + path.sep) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); return res.end('not found'); }
+    res.writeHead(200, { 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-cache' });
+    fs.createReadStream(file).pipe(res);
+  });
+  return new Promise(r => server.listen(port, '127.0.0.1', () => r(server)));
+}
+
+function vectors() {
+  return spawnSync(process.execPath, [path.join(APP, 'tests/vectors.test.mjs')], { stdio: 'inherit' }).status === 0;
+}
+
+async function playwright() {
+  const tries = [process.env.XYSCREEN_PLAYWRIGHT, ...['boy-dev', 'chatboy', 'chopboy', 'chordboy'].map(d => path.join(process.env.HOME, 'code', d, 'node_modules/playwright-core'))].filter(Boolean);
+  for (const t of tries) if (fs.existsSync(path.join(t, 'package.json'))) return (await import(pathToFileURL(path.join(t, 'index.mjs')))).default ?? (await import(pathToFileURL(path.join(t, 'index.mjs'))));
+  throw new Error('playwright-core not found: set XYSCREEN_PLAYWRIGHT=/path/to/node_modules/playwright-core');
+}
+
+async function main() {
+  if (cmd === 'serve') {
+    const port = +arg('--port', 8462); await serve(port);
+    console.log(`xyscreen on http://127.0.0.1:${port}/screen/`);
+  } else if (cmd === 'vectors') {
+    process.exit(vectors() ? 0 : 1);
+  } else if (cmd === 'test') {
+    if (!vectors()) process.exit(1);
+    const base = arg('--base');
+    const server = base ? null : await serve(0);
+    const pw = await playwright();
+    const { run } = await import(pathToFileURL(path.join(APP, 'tests/browser.test.mjs')));
+    const ok = await run({ pw, base: base ?? `http://127.0.0.1:${server.address().port}/screen/`, shots: arg('--shots') });
+    server?.close();
+    process.exit(ok ? 0 : 1);
+  } else {
+    console.log(fs.readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n').slice(1, 9).map(l => l.replace(/^\/\/ ?/, '')).join('\n'));
+  }
+}
+main().catch(e => { console.error(e); process.exit(1); });

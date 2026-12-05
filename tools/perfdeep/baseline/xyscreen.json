@@ -1,0 +1,170 @@
+{
+ "machine": "xyscreen",
+ "kind": "mirror",
+ "paths": {
+  "mirror.vector.idle-option-built-in-no-host": {
+   "peak": 35
+  },
+  "mirror.vector.keyframe-maul-start-first-frame": {
+   "peak": 944450
+  },
+  "mirror.vector.rate-limited-present-30-of-60-hz": {
+   "peak": 182
+  },
+  "mirror.vector.static-screen-scan-only": {
+   "peak": 135612
+  },
+  "mirror.vector.busy-ring-no-work-should-reach-ddr": {
+   "peak": 296
+  },
+  "mirror.vector.knob-turn-maul-45-46-typical": {
+   "peak": 220006
+  },
+  "mirror.vector.full-redraw-black-red-all-tiles": {
+   "peak": 663191
+  },
+  "mirror.vector.full-redraw-red-maul-worst-real-screen": {
+   "peak": 955770
+  },
+  "mirror.vector.full-redraw-noise-768-byte-tiles": {
+   "peak": 476714
+  },
+  "mirror.hoover": {
+   "peak": 574282,
+   "mean": 283894,
+   "p95": 419457,
+   "presents": 114,
+   "sent_fps": 58.48,
+   "complete_fps": 58.48
+  },
+  "mirror.lab808": {
+   "peak": 236229,
+   "mean": 195305,
+   "p95": 224628,
+   "presents": 114,
+   "sent_fps": 59.53,
+   "complete_fps": 59.53
+  },
+  "mirror.maul": {
+   "peak": 829531,
+   "mean": 352311,
+   "p95": 805223,
+   "presents": 114,
+   "sent_fps": 25.29,
+   "complete_fps": 24.76
+  },
+  "mirror.patchboy": {
+   "peak": 136430,
+   "mean": 135625,
+   "p95": 135612,
+   "presents": 114,
+   "sent_fps": 0.53,
+   "complete_fps": 0.53
+  },
+  "mirror.reese": {
+   "peak": 501343,
+   "mean": 472600,
+   "p95": 490065,
+   "presents": 114,
+   "sent_fps": 60.06,
+   "complete_fps": 60.06
+  },
+  "mirror.rupture": {
+   "peak": 751907,
+   "mean": 564997,
+   "p95": 713745,
+   "presents": 114,
+   "sent_fps": 59.01,
+   "complete_fps": 57.95
+  },
+  "mirror.viper": {
+   "peak": 385605,
+   "mean": 340627,
+   "p95": 378260,
+   "presents": 114,
+   "sent_fps": 60.06,
+   "complete_fps": 60.06
+  },
+  "mirror.wavefile": {
+   "peak": 467880,
+   "mean": 401171,
+   "p95": 453617,
+   "presents": 114,
+   "sent_fps": 60.06,
+   "complete_fps": 60.06
+  },
+  "mirror.wavestack": {
+   "peak": 377757,
+   "mean": 309440,
+   "p95": 338967,
+   "presents": 114,
+   "sent_fps": 60.06,
+   "complete_fps": 60.06
+  }
+ },
+ "cases": {
+  "mirror:hoover": {
+   "hash": "ff09ec3cee482a8b1e0cd300",
+   "wire": "6c36bc206b4ee02575968e46",
+   "peak": 574282,
+   "mean": 283894
+  },
+  "mirror:lab808": {
+   "hash": "3c75ac52268f481d92a36be9",
+   "wire": "936fed25420ff230a8ee0acd",
+   "peak": 236229,
+   "mean": 195305
+  },
+  "mirror:maul": {
+   "hash": "bf7f037efa69fdb877456aa1",
+   "wire": "9e90628c356c8fe39c2548cb",
+   "peak": 829531,
+   "mean": 352311
+  },
+  "mirror:patchboy": {
+   "hash": "26daa2983d4f2bd3a30b78eb",
+   "wire": "e3d80af162b5aff4d4837f81",
+   "peak": 136430,
+   "mean": 135625
+  },
+  "mirror:reese": {
+   "hash": "afa5d7da134a6705d5500adf",
+   "wire": "9786fca4bc34d00a13b53fa9",
+   "peak": 501343,
+   "mean": 472600
+  },
+  "mirror:rupture": {
+   "hash": "294d273cb34e25074a6736c0",
+   "wire": "7910cff4213ce5a4e5106bd1",
+   "peak": 751907,
+   "mean": 564997
+  },
+  "mirror:viper": {
+   "hash": "b04fe2c73967a0532c4f2c1a",
+   "wire": "8bf84b3dc375d839a402626d",
+   "peak": 385605,
+   "mean": 340627
+  },
+  "mirror:wavefile": {
+   "hash": "442b935b3468c3ee398a7b3e",
+   "wire": "3196bf50f802eaae00fcf3ce",
+   "peak": 467880,
+   "mean": 401171
+  },
+  "mirror:wavestack": {
+   "hash": "54f6e29bb2d1ff67cbd8e2ad",
+   "wire": "c01e908b43042378b0315c81",
+   "peak": 377757,
+   "mean": 309440
+  }
+ },
+ "hotspots": {},
+ "core": false,
+ "source": {
+  "sdk": "74a41be82ae5",
+  "sdkHeaders": "9c7b8ca1fc6c822a",
+  "xyboy": "0dea73c123c2",
+  "dirty": true
+ },
+ "seconds": 42.6
+}

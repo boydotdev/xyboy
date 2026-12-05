@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Viper — Kaleido, ten ways</title>
+<style>
+:root{--paper:#ecebe6;--ink:#121211;--rule:#b8b8b1;--muted:#66665f;--hi:#121211}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+button,select,input{font:inherit}
+button,select{border:1px solid var(--ink);border-radius:0;background:transparent;color:inherit;padding:8px 12px;cursor:pointer}
+button:hover,button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.mono,label,small,.index,.eyebrow,.map,.tag,.axes,.cost{font-family:"SFMono-Regular",Menlo,Consolas,monospace}
+.wrap{max-width:1560px;margin:auto;padding:28px 40px 24px}
+.mast{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink);padding-bottom:12px;font-size:12px;letter-spacing:.1em}
+.mark{display:flex;gap:4px;align-items:center}.mark i{display:block;width:10px;height:10px;border:1.5px solid var(--ink);transform:rotate(45deg)}.mark i:nth-child(2){background:var(--ink)}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:34px;padding:34px 0 28px;align-items:end}
+h1{font-size:clamp(46px,6.2vw,92px);line-height:.9;letter-spacing:-.06em;margin:0;font-weight:500}
+h1 span{color:var(--muted)}
+.intro{font-size:16px;line-height:1.45;max-width:500px}.intro p{margin:0 0 12px}
+.eyebrow{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.desk{position:sticky;top:0;z-index:10;background:var(--paper);border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:12px 0 14px}
+.transport{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.transport .space{flex:1}
+.transport select{background:var(--paper)}
+.status{font-size:11px;display:flex;gap:7px;align-items:center;min-width:130px}
+.led{width:8px;height:8px;transform:rotate(45deg);background:#bbb}.led.on{background:var(--ink)}
+.controls{display:grid;grid-template-columns:repeat(8,1fr);gap:18px;margin-top:12px}
+.control-head{display:flex;justify-content:space-between;align-items:center;font-size:11px;gap:6px}
+.control-head output{color:var(--muted);margin-left:auto}
+.control-head button{font-size:9px;padding:2px 5px;letter-spacing:.04em}
+.control.alt{border-left:1px solid var(--rule);padding-left:14px}
+.control.inspect label{text-decoration:underline;text-underline-offset:3px}
+input[type=range]{width:100%;margin:8px 0 0;accent-color:var(--ink);cursor:pointer}
+.legend{display:flex;gap:22px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin:22px 0 0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 26px;margin-top:20px}
+.study{border-top:1px solid var(--ink);padding-top:10px}
+.study.marked{border-top:4px solid var(--ink);padding-top:7px}
+.card-head{display:flex;align-items:baseline;gap:10px;margin-bottom:4px}
+.index{font-size:12px;color:var(--muted)}
+h2{font-size:24px;font-weight:500;letter-spacing:-.03em;margin:0}
+.card-head button{margin-left:auto;font-size:10px;padding:5px 8px}
+.card-head button+button{margin-left:4px}
+.tag{font-size:10px;letter-spacing:.08em;color:var(--muted);margin:0 0 6px}
+.axes{font-size:10px;color:var(--muted);display:flex;gap:14px;margin:0 0 8px}
+.axes b{color:var(--ink);font-weight:400;letter-spacing:.12em}
+.screen{background:#141413;padding:8px;position:relative;cursor:zoom-in}
+canvas{display:block;width:100%;height:auto;aspect-ratio:480/220;background:#000}
+.blurb{font-size:14px;line-height:1.4;margin:12px 0 8px;min-height:58px}
+.map{font-size:10.5px;line-height:1.55;color:var(--muted);border-top:1px solid var(--rule);padding-top:8px;margin:0;list-style:none;padding-left:0}
+.map b{color:var(--ink);font-weight:500;display:inline-block;min-width:58px}
+.map li.on{color:var(--ink);background:#d9d8d0;outline:2px solid #d9d8d0}
+.map li.dev{margin-top:5px;padding-top:5px;border-top:1px dotted var(--rule)}
+.cost{font-size:10px;color:var(--muted);margin-top:6px}
+.cost.bad{color:#000;font-weight:700}
+.picked{background:#dcdcd4;padding:14px 18px;font-size:14px;margin-top:26px}
+footer{border-top:1px solid var(--ink);margin-top:34px;padding:16px 0;font-size:11px;color:var(--muted);line-height:1.5;display:flex;justify-content:space-between;gap:24px}
+dialog{border:0;background:var(--paper);color:var(--ink);padding:22px;max-width:1120px;width:calc(100vw - 32px)}
+dialog::backdrop{background:#0e0e0de8}
+dialog .modal-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;gap:16px}
+dialog .screen{cursor:default}
+dialog .blurb{min-height:0}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.controls{grid-template-columns:repeat(4,1fr)}.hero{grid-template-columns:1fr}}
+@media(max-width:700px){.desk{position:static}.wrap{padding:18px 16px}.grid{grid-template-columns:1fr}.controls{grid-template-columns:repeat(2,1fr)}.control.alt{border-left:0;padding-left:0}}
+</style></head>
+<body><div class="wrap">
+<div class="mast"><div class="mark"><i></i><i></i><i></i><span style="margin-left:10px">XYBOY · VIPER · BLACK AND WHITE</span></div><span class="mono">TASK 2731 · ROUND 3 · 480 × 220</span></div>
+<div class="hero">
+<h1>Kaleido,<br><span>ten ways.</span></h1>
+<div class="intro">
+<p>Viper plays a white-noise layer's volume with its own bass wave: the noise opens on the wave's upper half, by <i>Floor + Buzz × modulator</i>, and Mod hands that job to an LFO at Rate. Filter now tames only the wave (0 = near-sine, 100 = open), never the noise.</p>
+<p><b>Round 3: ten iterations on the black-and-white Kaleido.</b> All ten keep the ribbon of nested kite facets, the mirrored kaleidoscope and the arrow head. 01 is today's screen taken to white on black. The other nine each change one big thing and give the noise its own picture: a swimming ribbon with a wake, a tunnel that strobes inside, a shard storm, solid prisms the noise cuts into, a two-tailed emblem, needle facets with rays, a wheel, echoes and a frayed silhouette.</p>
+<p class="eyebrow">Concept animations drawn through the device's own rules (fixed artwork that only moves, scales, turns and recolours; ≤ 4 stroke outlines × 64 points). Cycle counts are estimates until the pick is measured.</p>
+</div></div>
+<div class="desk">
+<div class="transport">
+<button id="play" aria-pressed="true">Pause</button>
+<select id="mode" aria-label="Note pattern">
+<option value="loop">Loop: bass, stabs, chord, arp, hold</option>
+<option value="single">Single note, retriggered</option>
+<option value="stabs">Eighth-note stabs</option>
+<option value="chord">Chord C2 G2 C3</option>
+<option value="hold">Hold one note</option>
+<option value="idle">No notes (idle)</option>
+</select>
+<button id="hit">Note (space)</button>
+<button id="chordhit">Chord (C)</button>
+<select id="preset" aria-label="Preset"></select>
+<select id="sweep" aria-label="Sweep a control"><option value="">Sweep: off</option></select>
+<button id="reduced" aria-pressed="false">Reduced motion</button>
+<span class="space"></span>
+<span class="status mono"><span class="led" id="led"></span><span id="notes">—</span></span>
+</div>
+<div class="controls" id="controls"></div>
+</div>
+<div class="legend mono"><span>SNAKE = undulation, travel, coil, head and tail</span><span>SCALE = diamond geometry, tessellation, nesting, keels, shed skin</span><span>◇ inspect a knob: it sweeps, and every card highlights what it moves</span></div>
+<div class="grid" id="grid"></div>
+<div class="picked" id="picked">Nothing marked yet. Mark one study (or several to combine), then reply in the task with the numbers and anything you'd change.</div>
+<footer><span>Each canvas is the OP-XY's 480 × 220 screen with the stock four-value header. Turning an alternate (Tone, Floor, Rate, Filter) shows the alternates in the header for two seconds, as on the device.</span><span>Works offline. No audio. Space = note, C = chord, P = pause, R = reduced motion.</span></footer>
+</div>
+<dialog id="focus"><div class="modal-head"><div><span class="index" id="f-index"></span> <h2 id="f-name" style="display:inline"></h2></div><button id="f-close">Close</button></div>
+<div class="screen"><canvas id="f-canvas" width="960" height="440"></canvas></div><p class="blurb" id="f-blurb"></p><ul class="map" id="f-map"></ul></dialog>

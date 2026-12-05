@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "sdk": "1.4",
+  "kind": "effect",
+  "description": "Haas: one channel of the send up to 0.68 ms late, so the sound leans left or right without an echo.",
+  "identity": {
+    "effect": 23,
+    "page": 21
+  },
+  "dryParameter": "dry"
+}

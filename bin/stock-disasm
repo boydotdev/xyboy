@@ -1,0 +1,37 @@
+#!/usr/bin/env node
+// Inspect a loaded stock-code range without retaining firmware in the checkout.
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {spawnSync} from 'node:child_process';
+import {Bus} from '../tools/xyemu/bus.mjs';
+import {loadLdr, readLdr} from '../tools/xyemu/ldr.mjs';
+const support = path.join(os.homedir(), 'Library/Application Support/OPXY-SDK');
+if (process.argv[2] === '--string' || process.argv[2] === '--address') {
+  const query = Buffer.from(process.argv[3] + '\0');
+  const {blocks} = readLdr(path.join(support, 'private/stock-1.2.0/os.ldr'));
+  const targets = [];
+  if(process.argv[2] === '--address') targets.push(Number(process.argv[3]));
+  else for(const b of blocks) if(b.payload) for(let at=b.payload.indexOf(query); at>=0; at=b.payload.indexOf(query, at+1)) targets.push(b.target+at);
+  for(const addr of targets) {
+    console.log('string', '0x'+addr.toString(16));
+    for(const code of blocks) if(code.payload) for(let i=0;i+8<=code.payload.length;i+=2) {
+      if(code.payload.readUInt32LE(i)===addr) console.log('pointer reference', '0x'+(code.target+i).toString(16));
+      if((code.payload.readUInt16LE(i)&0xffe0)===0xda00 && code.payload.readUInt16LE(i+2)===(addr>>>16) && code.payload.readUInt16LE(i+4)===(addr&65535))
+        console.log('immediate reference', '0x'+(code.target+i).toString(16));
+    }
+  }
+  process.exit(0);
+}
+const [start, end] = process.argv.slice(2).map(Number);
+if (!(end > start && end - start <= 0x100000)) throw new Error('usage: bin/stock-disasm 0xSTART 0xEND');
+const bus = new Bus();
+loadLdr(bus, path.join(support, 'private/stock-1.2.0/os.ldr'));
+const dir = fs.mkdtempSync(path.join(support, 'private/disasm-'));
+try {
+  const file = path.join(dir, 'code.bin');
+  fs.writeFileSync(file, Buffer.from(Array.from({length: end - start}, (_, i) => bus.read8(start + i))));
+  const r = spawnSync(path.join(support, 'toolchain/bin/bfin-elf-objdump'),
+    ['-D', '-b', 'binary', '-m', 'bfin', '--adjust-vma=' + start, file], {stdio: 'inherit'});
+  process.exitCode = r.status ?? 1;
+} finally { fs.rmSync(dir, {recursive: true, force: true}); }

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "sdk": "1.2",
+  "kind": "synth",
+  "description": "A playable 808 built around two sounds: the Chase the Money ring-mod 808 and the deep clipped 808, with punch, clip and ring between them.",
+  "identity": {
+    "engine": 42,
+    "page": 90
+  },
+  "presetDefaults": {
+    "amp": {
+      "attack": 0,
+      "decay": 0,
+      "sustain": 32767,
+      "release": 30000
+    }
+  }
+}

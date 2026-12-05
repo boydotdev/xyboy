@@ -1,0 +1,16 @@
+{
+  "1e859b5": "excluded: task/2626 screen-ABI research on the retired pre-upstream SDK, deliberately not merged; preserved at 1e859b5 on task/2626 (research/README.md: upstream display APIs supersede it)",
+  "ca2d5d8": "excluded: task/2639 Virtual Riot research notes, deliberately not merged; preserved on task/2639 and cited from docs/machines/maul.md; Maul and Rupture (#2640) implement the spec",
+  "6c3e05b:tools/xyemu/cpu.mjs": "superseded by d51b18c: task 2637 'Extends #2636's ISS' (ASTAT flags, Blackfin+ 64-bit forms, 72-bit MAC, system ops); merge bb899ae kept the extended ISS. The missing lines are the flag-less forms of the same instructions; Blackfin+ 32x32 multiply and LSETUP are present",
+  "6c3e05b:tools/xyemu/cli.mjs": "superseded by 3d9b2b9: the 2636 play/compare CLI drove the retired research kit (build/kit.json); merge bb899ae kept 2637's boot CLI and 3d9b2b9 routes bin/xyemu play|compare to bin/cycles on the upstream kit (research/README.md: adapt, do not restore)",
+  "6c3e05b:bin/xyemu": "superseded by 3d9b2b9: bin/xyemu play|compare -> bin/cycles, boot -> tools/xyemu/cli.mjs",
+  "6c3e05b:CLAUDE.md": "superseded by 3d9b2b9: CLAUDE.md rewrite documents bin/xyemu play/compare and docs/emulator.md",
+  "b03ebc3:builder/core.mjs": "superseded by #2652 (open-xy 2ee44bc..68701c2, candidateSelections): the 14-machine recovery cap was replaced by module-text candidate selection with no machine-count limit; merge 7ff000a rewrote the recovery loop around cached variants",
+  "ee10fd2:builder/core.mjs": "rewritten in merge 7ff000a, present at tip: linkKit(kit, selection, layout, replacements, features) and recovery still try each replacement variant and return {replacements}; #2675 added the features argument",
+  "49d988e": "excluded (#2696): task/2689-sdk-primitives is a PROPOSAL, not a lane result: Blackfin builtins/dual-MAC in wavestack/wavefile machine source, which the SDK machine lint forbids (__bfin__/#if/asm). Needs SDK primitives first; kept on its branch for Will",
+  "115258e": "excluded (#2696): task/2690-prep is the asm butterfly kernel leftover; the same change is 3bb25e5 on task/2690, reverted there by 1e2c86e because the SDK lint rejects asm in machine source; proposal kept on task/2690-asm",
+  "cb0218a": "excluded (#2696): task/2691-maul-alias changes sound above C5 (Crush tamed); not merged without Will's OK (A/B WAVs in task 2691's thread)",
+  "fc85cb5:tools/perfdeep/baseline/xyscreen.json": "Superseded source provenance only: e890333 merged Build 8; 0b45648 remeasured the combined SDK 58087ca and restored every Rupture hash/cycle/fps value from fc85cb5. a6c89ad then changed only lab808 measurements and the shared run provenance. Rupture measurements remain identical to fc85cb5; source/seconds fields describe the latest run, not missing behavior.",
+  "59d59f9:VERSION": "Superseded by 2abe0be (0.7.2), afafbae (0.8.0) and 58087ca (0.8.1). VERSION is a single un-terminated line; the hunk auditor also parses the no-newline marker, so it misses this deliberate version succession. Task 2724 keeps the live 0.8.1 version.",
+  "2abe0be:VERSION": "Superseded by afafbae (0.8.0) and 58087ca (0.8.1). VERSION is a single un-terminated line; the hunk auditor also parses the no-newline marker, so it misses this deliberate version succession. Task 2724 keeps the live 0.8.1 version."
+}

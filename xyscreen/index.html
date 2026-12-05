@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>xy/screen</title>
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111'/%3E%3Crect x='6' y='9' width='20' height='10' fill='%23ff5b14'/%3E%3Ccircle cx='10' cy='24' r='2' fill='%23eee'/%3E%3Ccircle cx='16' cy='24' r='2' fill='%23999'/%3E%3Ccircle cx='22' cy='24' r='2' fill='%23555'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg" aria-hidden="true"></div>
+
+<header id="bar">
+  <div class="mark"><b>xy</b><i>/</i>screen <span class="ver">v1</span></div>
+  <div class="seg src" data-seg="source" role="radiogroup" aria-label="source">
+    <button value="device">op-xy</button><button value="sim">sim</button><button value="replay">replay</button>
+  </div>
+  <div id="status"><span class="led"></span><span class="txt">idle</span></div>
+  <div id="readout" aria-live="off">
+    <span><em>fps</em><b data-r="fps">–</b></span>
+    <span><em>lat</em><b data-r="lat">–</b><small>ms</small></span>
+    <span><em>link</em><b data-r="kbps">–</b><small>kB/s</small></span>
+    <span><em>drop</em><b data-r="dropped">0</b></span>
+    <span><em>sync</em><b data-r="resyncs">0</b></span>
+  </div>
+  <div class="actions">
+    <button id="rec" class="act rec" title="record screen + audio to video"><span class="dot"></span><span class="lbl">rec</span><span class="time"></span></button>
+    <button id="png" class="act" title="PNG screenshot (P)">png</button>
+    <button id="gif" class="act" title="GIF clip"><span class="lbl">gif</span><span class="time"></span></button>
+    <button id="sess" class="act" title="record the frame stream to a shareable session file"><span class="lbl">session</span><span class="time"></span></button>
+    <button id="panelBtn" class="act icon" title="settings" aria-label="settings"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<div id="notice" hidden></div>
+
+<main id="stage">
+  <div id="device"></div>
+  <div id="screen">
+    <canvas id="gl" width="480" height="220"></canvas>
+    <div id="scan"></div>
+    <div id="off"><span>xy/screen</span><small></small></div>
+  </div>
+  <canvas id="overlay"></canvas>
+</main>
+
+<footer id="foot">
+  <canvas id="scope" title="click: wave · spectrum · xy"></canvas>
+  <div id="legend"></div>
+  <div id="layer"><button data-layer="play" class="on">play</button><button data-layer="ctrl">ctrl</button><small>tab</small></div>
+</footer>
+
+<aside id="panel" aria-label="settings">
+  <section data-n="01"><h2>link</h2>
+    <div class="row"><label>port</label><select id="port"><option value="">auto (op-xy)</option></select></div>
+    <div class="row"><label>max fps</label><div class="seg" data-seg="maxFps" data-num><button value="15">15</button><button value="30">30</button><button value="60">60</button></div></div>
+    <div class="row"><label>device work</label><div class="seg" data-seg="budget" data-num title="the OP-XY's encode time per sent frame: more = faster full-screen updates, less = lighter on its GUI"><button value="0">2 ms</button><button value="4">4</button><button value="6">6</button><button value="8">8</button></div></div>
+    <div class="row"><label>whole frames</label><label class="tog" title="hold a half-sent screen until it's complete (at most 300 ms)"><input type="checkbox" data-set="whole"><i></i></label></div>
+    <div class="row info"><label>device</label><span id="build">–</span></div>
+    <div class="row info"><label>cost</label><span id="cost">–</span></div>
+    <div class="row sim-only"><label>sim loss</label><input type="range" data-set="simLoss" min="0" max="0.2" step="0.01"><output></output></div>
+    <div class="row sim-only"><label>usb</label><button id="unplug" class="mini">unplug</button><button id="plug" class="mini">plug in</button></div>
+  </section>
+  <section data-n="02"><h2>display</h2>
+    <div class="row"><label>look</label><div class="seg" data-seg="look"><button value="crisp">crisp</button><button value="glow">glow</button><button value="panel">panel</button></div></div>
+    <div class="row"><label>bloom</label><input type="range" data-set="amount" min="0" max="1.5" step="0.05"><output></output></div>
+    <div class="row"><label>scale</label><div class="seg" data-seg="scale"><button value="int">integer</button><button value="fit">fit</button></div></div>
+    <div class="row"><label>view</label><div class="seg" data-seg="view"><button value="screen">screen</button><button value="device">device</button></div></div>
+    <div class="row"><label>notes</label><label class="tog"><input type="checkbox" data-set="notes"><i></i></label></div>
+    <div class="row"><label>colours</label><div class="seg" data-seg="pixel" title="if the device's colours look wrong: bgr swaps red/blue, swap swaps the pixel bytes"><button value="rgb">rgb</button><button value="bgr">bgr</button><button value="swap">swap</button></div></div>
+  </section>
+  <section data-n="03"><h2>audio</h2>
+    <div class="row"><label>input</label><select id="ain"><option value="">auto (op-xy)</option></select></div>
+    <div class="row"><label>listen</label><label class="tog"><input type="checkbox" data-set="monitor"><i></i></label><button id="audioGo" class="mini">connect</button></div>
+    <div class="row"><label>volume</label><input type="range" data-set="volume" min="0" max="1.5" step="0.01"><output></output></div>
+    <div class="row info"><label>audio</label><span id="aState">off</span></div>
+    <div class="row"><label>scope</label><div class="seg" data-seg="scope"><button value="wave">wave</button><button value="spectrum">spec</button><button value="xy">xy</button></div></div>
+  </section>
+  <section data-n="04"><h2>capture</h2>
+    <div class="row"><label>video</label><div class="seg" data-seg="recFormat"><button value="webm">webm</button><button value="mp4">mp4</button></div></div>
+    <div class="row"><label>faceplate</label><label class="tog"><input type="checkbox" data-set="recFace"><i></i></label><label>bg</label><label class="tog"><input type="checkbox" data-set="recBg"><i></i></label></div>
+    <div class="row"><label>height</label><div class="seg" data-seg="recHeight" data-num><button value="720">720</button><button value="1080">1080</button><button value="1440">1440</button></div></div>
+    <div class="row"><label>png</label><div class="seg" data-seg="pngScale" data-num><button value="1">1×</button><button value="2">2×</button><button value="4">4×</button></div></div>
+    <div class="row"><label>gif</label><div class="seg" data-seg="gifScale" data-num><button value="1">1×</button><button value="2">2×</button></div><input type="range" data-set="gifSeconds" min="2" max="20" step="1"><output></output></div>
+  </section>
+  <section data-n="05"><h2>scene</h2>
+    <div class="row"><label>add</label><button class="mini" data-bg="image">image</button><button class="mini" data-bg="video">video</button><button class="mini" data-bg="camera">camera</button><button class="mini" data-bg="screen">screen</button></div>
+    <ul id="sources"></ul>
+    <div class="row"><label>page</label><input type="color" data-set="page"></div>
+    <div id="fx"></div>
+  </section>
+  <section data-n="06"><h2>stream</h2>
+    <div class="row"><label>obs mode</label><label class="tog"><input type="checkbox" data-set="obs"><i></i></label><small class="hint">O</small></div>
+    <div class="row"><label>backdrop</label><div class="seg" data-seg="obsBg"><button value="transparent">clear</button><button value="#00ff00">chroma</button><button value="#000000">black</button></div></div>
+    <div class="row"><input id="obsUrl" readonly><button id="copyUrl" class="mini">copy</button></div>
+  </section>
+  <section data-n="07"><h2>replay</h2>
+    <div class="row"><button class="mini" id="loadSess">open session…</button><input type="file" id="sessFile" accept=".xysession,application/x-xyscreen-session" hidden></div>
+    <div class="row replay-only"><button class="mini" id="rPlay">pause</button><input type="range" id="rPos" min="0" max="1000" value="0"><span id="rTime">0:00</span></div>
+    <div class="row replay-only"><label>speed</label><div class="seg" id="rSpeed"><button value="0.25">¼</button><button value="0.5">½</button><button value="1" class="on">1</button><button value="2">2</button></div></div>
+  </section>
+  <section data-n="08"><h2>keys</h2>
+    <p class="hint">Codes 10–13 (knob presses) are pinned by the RE. The rest are stock key IDs with no confirmed names yet: <b>probe</b> sends one to the device so you can see which physical key it is, then type the code on the right control.</p>
+    <div id="codes"></div>
+    <div class="row"><button class="mini" id="codesReset">reset codes</button></div>
+  </section>
+  <p class="colophon">xyscreen protocol v1 · <span id="appver"></span> · <a href="diag.html" target="_blank">diagnostics</a><br>web midi: chrome / edge · tailnet only</p>
+</aside>
+
+<input type="file" id="bgFile" hidden>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
